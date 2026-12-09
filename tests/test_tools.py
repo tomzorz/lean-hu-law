@@ -5,15 +5,18 @@ Run: python -m unittest discover -s tests
 
 from __future__ import annotations
 
+import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 
 from gen_lean import Fault, Law, Sec, Spot, judge, screen, twice_kind  # noqa: E402
-from model import Link, Unit  # noqa: E402
+from model import Link, ParsedLaw, Unit  # noqa: E402
 from njt_parse import parse, repeals_law  # noqa: E402
+from reading import check  # noqa: E402
 from typography import unpaired  # noqa: E402
 
 PAGE = """
@@ -238,6 +241,29 @@ class TypographyTests(unittest.TestCase):
             at = unpaired(words)
             self.assertIsNotNone(at, words)
             self.assertEqual(words[at], mark, words)
+
+
+class ReadingCheckTests(unittest.TestCase):
+    """A finding stands on its quotes; the beneficiary is optional, and must be one of the named parties."""
+
+    def test_beneficiary_is_kept_when_known_and_dropped_when_not(self) -> None:
+        law = ParsedLaw(id="2099-1-00-00", title="2099. évi I. törvény", edition="2026.12.05.", repealed=False,
+                        amended=False, units=[Unit("SZ1@BE1", "(1)", "A bírság összege legalább tízezer forint.", False)],
+                        links=[])
+        finding = {"kind": "never-applies", "units": ["SZ1@BE1"], "quotes": ["legalább tízezer forint"],
+                   "explanation": "x", "strength": "strong"}
+        with tempfile.TemporaryDirectory() as tmp:
+            laws, readings = Path(tmp) / "laws", Path(tmp) / "first"
+            law.save(laws / "2099-1-00-00.json")
+            readings.mkdir()
+            lines = [finding, {**finding, "benefits": "individual", "who_gains": "pays nothing"},
+                     {**finding, "benefits": "the little man"}]
+            (readings / "2099-1-00-00.001.jsonl").write_text("".join(json.dumps(f) + "\n" for f in lines),
+                                                             encoding="utf-8")
+            kept, dropped = check(laws, readings)
+        self.assertEqual([(f.benefits, f.who_gains) for f in kept], [("", ""), ("individual", "pays nothing")])
+        self.assertEqual(len(dropped), 1)
+        self.assertIn("unknown beneficiary", dropped[0])
 
 
 if __name__ == "__main__":

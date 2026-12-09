@@ -2,7 +2,7 @@
 
 Hungarian law written as Lean 4 data, so that Lean's kernel checks what the text says about its own structure: that every cross-reference names a provision that exists and is in force, and, where one does not, that it does not. Modelled on [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) (CC0), without its Gödel part.
 
-On top of the proved layer sit read layers, done by language models and checked by programs where a program can check them: a reading of seven core Acts for faults of logic and wording, a triage of the reference faults nothing explains, a look at names of bodies that no longer exist, and a sort of brackets and quotation marks that do not pair.
+On top of the proved layer sit read layers, done by language models and checked by programs where a program can check them: a reading of twelve core Acts for faults of logic and wording (with, for the tax and petty-offence Acts, who gains if the text is applied as written), a triage of the reference faults nothing explains, a look at names of bodies that no longer exist, and a sort of brackets and quotation marks that do not pair.
 
 `results/faults.jsonl`, the film and its fonts are stored with Git LFS: install it before cloning, or run `git lfs pull` after.
 
@@ -86,7 +86,7 @@ The 263 unscreened law-repealed faults, which cite a provision of a whole law no
 
 ## Readings for logic and wording
 
-A language model read seven Acts in pieces of about 45,000 characters: the labour code (Mt.), the Fundamental Law, the general administrative procedure Act (Ákr.), the Act on legislation (Jat.), the criminal code (Btk.), the civil code (Ptk.) and the civil procedure code (Pp.). It noted what seemed wrong: a contradiction, a cross-reference that cannot mean what it says, a list joined with the wrong connective, a slip of spelling. `reading.py check` dropped every finding whose quotes were not in the named units word for word. A second reader then tried to refute each finding and weighed it as substance (it can change how the rule applies) or form.
+A language model first read seven Acts in pieces of about 45,000 characters: the labour code (Mt.), the Fundamental Law, the general administrative procedure Act (Ákr.), the Act on legislation (Jat.), the criminal code (Btk.), the civil code (Ptk.) and the civil procedure code (Pp.). It noted what seemed wrong: a contradiction, a cross-reference that cannot mean what it says, a list joined with the wrong connective, a slip of spelling. `reading.py check` dropped every finding whose quotes were not in the named units word for word. A second reader then tried to refute each finding and weighed it as substance (it can change how the rule applies) or form.
 
 The result: 191 confirmed, 34 refuted and 6 unclear. 15 of the confirmed findings are substance. A few examples:
 
@@ -94,6 +94,18 @@ The result: 191 confirmed, 34 refuted and 6 unclear. 15 of the confirmed finding
 - Ptk. 3:124 says "exceeds" 200 where its neighbours say "reaches".
 - Pp. 585. § (3) asks for something "leghamarabb ... hatvan napon belül", which reads as a lower and an upper limit at once.
 - Unclear: Alaptörvény 20. cikk (2) h) sets an eight-year limit that 16. cikk (5) and 22. cikk do not mention.
+
+A third wave read five tax and petty-offence Acts the same way: the personal income tax Act (Szja., 1995. évi CXVII.), the tax procedure Act (Art., 2017. évi CL.), the VAT Act (Áfa., 2007. évi CXXVII.), the Act on duties (Itv., 1990. évi XCIII.) and the petty-offence Act (Szabs. tv., 2012. évi II.). Both readers also said who gains if a finding's text is applied as written: the individual, a business, the state, nobody (any official would read it as meant) or unclear. The second reader judged that on its own and was told to be strict about the individual. The result: 224 confirmed, 27 refuted and 9 unclear; 29 of the confirmed are substance. Seven substance findings read as written favour the individual, and `results/readings.md` lists them first:
+
+- Szja. 17. § (5) joins the two conditions against double relief on rent with "vagy", so a landlord whose own rent elsewhere is reimbursed by the employer meets one of them.
+- Szja. 58. § (10a) says "nem egyéni vállalkozóként vagy nem mezőgazdasági őstermelőként", which anyone not acting in both capacities at once satisfies.
+- Áfa. 257. § (2) is worded as an unconditional exemption from filing a return, while (1) grants it only for a period with no tax to pay.
+- Art. 60. § (3) gives the tax authority sixty more days when fewer than sixty are left, but only inside a sentence that requires the deadline to have passed already.
+- Szabs. tv. 79. § (4) counts a deadline from a request that only (3) involves, but cites (2).
+- Szabs. tv. 133/D. § (1) starts a preclusive deadline from a notice of inadmissibility that no provision creates.
+- Unclear: Art. 2. melléklet I/A 2.2 sets no deadline for reporting the end of a vehicle tax exemption.
+
+Whether any of these would hold before an authority or a court is a lawyer's question. None has been tried.
 
 ## Names of bodies that no longer exist
 
@@ -145,7 +157,7 @@ python -m unittest discover -s tests
 
 python tools/reading.py pieces build/laws data/reading/pieces 2012-1-00-00
 python tools/reading.py check <pieces dir> <findings dir> <checked.jsonl>
-python tools/reading.py report build/laws results/readings.md data/reading/w1-checked.jsonl data/reading/second data/reading/w2-checked.jsonl data/reading/w2/second
+python tools/reading.py report build/laws results/readings.md data/reading/w1-checked.jsonl data/reading/second data/reading/w2-checked.jsonl data/reading/w2/second data/reading/w3-checked.jsonl data/reading/w3/second
 
 python tools/triage.py cases results/faults.jsonl build/laws data/triage/cases.jsonl 2010- 330
 python tools/triage.py cases results/faults.jsonl build/laws data/triage/cases-2.jsonl 2010- 1000 1 data/triage/cases.jsonl

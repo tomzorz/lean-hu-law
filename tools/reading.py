@@ -12,6 +12,7 @@ Usage: reading.py pieces <build/laws> <out dir> <law id>...
 from __future__ import annotations
 
 import json
+import re
 import sys
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -41,6 +42,11 @@ class Finding:
     explanation: str
     strength: str  # "strong": changes who must do what or leaves a rule unworkable; "slip": the meaning is clear
     piece: str  # the piece the reader was given
+    benefits: str = ""  # who gains if the text is applied as written: one of BENEFITS; "" in waves read without it
+    who_gains: str = ""  # what the literal reading lets that party do, pay or avoid
+
+
+BENEFITS = ("individual", "business", "state", "nobody", "unclear")
 
 
 def pieces(law: ParsedLaw) -> list[str]:
@@ -77,12 +83,15 @@ def check(laws_dir: Path, readings: Path) -> tuple[list[Finding], list[str]]:
             try:
                 raw = json.loads(line)
                 finding = Finding(law=law_id, kind=raw["kind"], units=list(raw["units"]), quotes=list(raw["quotes"]),
-                                  explanation=str(raw["explanation"]), strength=str(raw["strength"]), piece=path.stem)
+                                  explanation=str(raw["explanation"]), strength=str(raw["strength"]), piece=path.stem,
+                                  benefits=str(raw.get("benefits", "")), who_gains=str(raw.get("who_gains", "")))
             except (json.JSONDecodeError, KeyError, TypeError) as error:
                 dropped.append(f"{where}: not a finding ({error})")
                 continue
             if finding.kind not in KINDS:
                 dropped.append(f"{where}: unknown kind {finding.kind!r}")
+            elif finding.benefits and finding.benefits not in BENEFITS:
+                dropped.append(f"{where}: unknown beneficiary {finding.benefits!r}")
             elif not finding.units or any(u not in words for u in finding.units):
                 dropped.append(f"{where}: names a unit the law does not have: {[u for u in finding.units if u not in words]}")
             elif not finding.quotes or any(not any(squeeze(q) in words[u] for u in finding.units) for q in finding.quotes):
@@ -103,12 +112,32 @@ def verdicts(folder: Path) -> dict[int, dict[str, str]]:
     return out
 
 
+def cited(law, jhid: str) -> str:
+    """A place as a reader would cite it, with the annex in front for a point of an annex: "2. melléklet 2.2"."""
+    from gen_lean import ANNEX
+
+    printed = law.printed(jhid)
+    if (spot := law.spots.get(jhid)) is None:
+        return printed
+    at = law.secs.index(spot.sec)
+    annex = next((s.unit for s in reversed(law.secs[: at + 1]) if ANNEX.match(s.unit.jhid)), None)
+    if annex is None:
+        return printed
+    head = re.match(r"\s*(\d+(?:/?[A-Z])?\.(?: számú)? melléklet)", annex.words)
+    if printed != jhid:
+        point = printed
+    else:  # a paragraph of the annex with no label of its own: its leading number, or the annex alone
+        number = re.match(r"\s*(\d+(?:\.\d+)*\.?)\s", spot.unit.words)
+        point = number[1] if number else ""
+    return " ".join(p for p in (head[1] if head else annex.jhid, point) if p)
+
+
 def report(laws_dir: Path, waves: list[tuple[Path, Path]]) -> str:
     """Findings as a page to read: confirmed ones that touch substance first, refuted ones only counted."""
     from gen_lean import load_law
 
     laws: dict[str, object] = {}
-    groups: dict[str, list[str]] = {"substance": [], "form": [], "unclear": []}
+    groups: dict[str, list[str]] = {"individual": [], "substance": [], "form": [], "unclear": []}
     counts = {"confirmed": 0, "refuted": 0, "unclear": 0, "not read twice": 0}
     for checked, second in waves:
         judged = verdicts(second)
@@ -122,17 +151,23 @@ def report(laws_dir: Path, waves: list[tuple[Path, Path]]) -> str:
             if verdict["verdict"] == "refuted":
                 continue
             law = laws.setdefault(finding["law"], load_law(laws_dir / f"{finding['law']}.json"))
-            where = "; ".join(law.printed(u) for u in finding["units"])
+            where = "; ".join(cited(law, u) for u in finding["units"])
             quotes = "\n".join(f"> {q}" for q in finding["quotes"])
+            gains = (f"\n\nRead as written, it favours **{verdict['benefits']}**: {verdict.get('who_gains', '')}"
+                     + (" (the second reader left the fault itself unclear)" if verdict["verdict"] == "unclear" else "")
+                     if verdict.get("benefits") else "")
             entry = (f"### {law.name}, {where}\n\n`{verdict['kind']}`\n\n{quotes}\n\n"
-                     f"First reader: {finding['explanation']}\n\nSecond reader: {verdict['reason']}\n")
-            groups["unclear" if verdict["verdict"] == "unclear" else verdict["weight"]].append(entry)
+                     f"First reader: {finding['explanation']}\n\nSecond reader: {verdict['reason']}{gains}\n")
+            group = ("individual" if verdict.get("benefits") == "individual" and verdict["weight"] == "substance"
+                     else "unclear" if verdict["verdict"] == "unclear" else verdict["weight"])
+            groups[group].append(entry)
     head = ("# Readings\n\nFaults two readers found in the text, not proofs. A first reader (a language model) read each "
             "law in pieces and wrote down what seemed wrong; a program dropped every finding whose quotes were not in "
             "the text word for word; a second reader tried to refute each one. The text read is the publisher's "
             "(njt.hu), so a slip of spelling may be the publisher's and not the Magyar Közlöny's.\n\n"
             + ", ".join(f"{v} {k}" for k, v in counts.items()) + ".\n")
-    titles = {"substance": "Confirmed, can change how the rule applies", "unclear": "Unclear to the second reader",
+    titles = {"individual": "Read as written, these favour the individual (the taxpayer, the person fined, the applicant)",
+              "substance": "Confirmed, can change how the rule applies", "unclear": "Unclear to the second reader",
               "form": "Confirmed, the meaning is still clear"}
     return head + "".join(f"\n## {titles[k]} ({len(groups[k])})\n\n" + "\n".join(groups[k]) for k in titles)
 

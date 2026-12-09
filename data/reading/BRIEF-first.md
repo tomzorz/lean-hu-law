@@ -45,12 +45,20 @@ Most pieces of a mature code contain no fault of the first six kinds. Reporting 
 Write one file with the Write tool, at the path your task names, one JSON object a line, no other text:
 
 ```json
-{"kind": "conflicting-figures", "units": ["SZ45@BE2", "SZ45@BE2@POD"], "quotes": ["az a)–e) pontban meghatározott"], "explanation": "The list in (2) has points a) to d) only; the reference to point e) names a point that is not there.", "strength": "slip"}
+{"kind": "conflicting-figures", "units": ["SZ45@BE2", "SZ45@BE2@POD"], "quotes": ["az a)–e) pontban meghatározott"], "explanation": "The list in (2) has points a) to d) only; the reference to point e) names a point that is not there.", "strength": "slip", "benefits": "nobody", "who_gains": ""}
 ```
 
 - `units`: the identifiers of the units the fault rests on, exactly as in the input.
 - `quotes`: the words the fault rests on, copied character for character from those units' words. Each quote must come from a single unit, and must be long enough to be found (a clause, not one word). A program checks every quote against the text and drops the finding if one is not there.
 - `explanation`: in English, two or three sentences: what the text says, and why that is a fault of this kind.
 - `strength`: `strong` if it changes who must do what or leaves a rule unworkable, `slip` if the meaning is still clear.
+- `benefits`: who gains if an authority or a court applied the words exactly as written, instead of what was meant. One of `individual` (a private person: the taxpayer, the person fined or charged with a petty offence, the applicant, the consumer), `business`, `state` (the tax authority, the body imposing a fine, the treasury), `nobody` (the fault changes nothing for anyone, as with most slips), or `unclear`.
+- `who_gains`: one sentence in English on what the literal reading lets that party do, pay or avoid, compared with what was meant: "a person whose fine is under the threshold in (2) can never be ordered to pay it in instalments, although (3) plainly meant to allow it". Leave it empty when `benefits` is `nobody`.
+
+## Who benefits from the literal reading
+
+You are reading tax and petty-offence law, where a fault in the text can let someone pay less, claim a refund, escape a fine or a deadline, or let the authority do more than was meant. For every finding, ask who comes out ahead if the words are applied as written. Look especially for the cases where a private person would: an exemption that reaches further than intended, a deadline or a sanction that cannot be triggered, a condition that can never be met against the person, a reference that leaves a duty pointing at nothing.
+
+This question does not lower the bar. A rule that is generous on purpose, such as a tax allowance you think too broad, is policy, not a fault, and stays out. Report only faults of the kinds above, and then say who the fault favours.
 
 If you find nothing, write an empty file. Then answer with one line: how many findings you wrote.

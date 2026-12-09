@@ -2,9 +2,100 @@
 
 Faults two readers found in the text, not proofs. A first reader (a language model) read each law in pieces and wrote down what seemed wrong; a program dropped every finding whose quotes were not in the text word for word; a second reader tried to refute each one. The text read is the publisher's (njt.hu), so a slip of spelling may be the publisher's and not the Magyar Közlöny's.
 
-191 confirmed, 34 refuted, 6 unclear, 0 not read twice.
+415 confirmed, 61 refuted, 15 unclear, 0 not read twice.
 
-## Confirmed, can change how the rule applies (15)
+## Read as written, these favour the individual (the taxpayer, the person fined, the applicant) (7)
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 17. § (5)
+
+`opposite-of-meant`
+
+> a bérbevett lakással összefüggésben a magánszemély más tevékenységéből származó bevételével szemben költséget nem számol el, vagy az igazoltan megfizetett bérleti díjat számára még részben sem térítették meg
+
+First reader: The deduction of rent paid for a flat rented elsewhere is conditioned on two safeguards against double relief: the person claims no cost for that flat against other income, and the rent was not reimbursed to him. The two are joined by "vagy" (or), so as written either one alone is enough, whereas both are evidently meant to be required ("és").
+
+Second reader: 17. § (5) allows the deduction 'feltéve, hogy' the lease exceeds 90 days 'és' no cost is claimed for the rented flat against other income, 'vagy' the rent was not even partly reimbursed. Each disjunct carries its own negation, so no Hungarian convention turns 'vagy' into 'neither... nor' here; as written either safeguard alone suffices, although both are evidently meant as cumulative anti-double-relief conditions.
+
+Read as written, it favours **individual**: A person who lets his own flat while renting one in another town, with his employer reimbursing that rent, claims no cost for it elsewhere and so satisfies the first branch, letting him deduct rent he never bore from his letting income.
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 58. § (10a)
+
+`opposite-of-meant`
+
+> – nem egyéni vállalkozóként vagy nem mezőgazdasági őstermelőként –
+
+First reader: The flat 25 percent rule is meant for a seller acting neither as a sole entrepreneur nor as a primary producer, but 'nem X-ként vagy nem Y-ként' is satisfied by anyone who is not both at once. Taken literally, a sole entrepreneur (who is 'not acting as a primary producer') or a primary producer (who is 'not acting as a sole entrepreneur') also falls under the rule.
+
+Second reader: 58. § (10a) covers sales made '– nem egyéni vállalkozóként vagy nem mezőgazdasági őstermelőként –'; with a negation on each member, 'vagy' is satisfied by anyone not acting in both capacities at once, so a sole trader or a registered primary producer meets it. The parallel 58. § (10) excludes only sole traders, and the evident aim in (10a) is to exclude both regimes, which needs 'sem ... sem' or 'és'.
+
+Read as written, it favours **individual**: A registered primary producer who gathers wild mushrooms or herbs and sells them to a buyer could have only 25 percent counted as income, taxed by withholding with no other public burden, instead of accounting for that revenue under his primary-producer regime.
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 257. § (1); 257. § (2)
+
+`conflicting-rules`
+
+> a (2) bekezdésben meghatározott adófizetésre kötelezett, akinek (amelynek) az adott adómegállapítási időszakban nincs olyan önadózással megállapítandó fizetendő adója
+> A bevallástételi kötelezettség alól a következők mentesülnek:
+
+First reader: Paragraph (1) exempts the persons defined in (2) from filing a return only for a period in which they have no self-assessed tax payable, no recapitulative-statement transaction and no deduction claimed. Paragraph (2), meant only to list those persons, is itself worded as an unconditional exemption ('a következők mentesülnek'), so for a period in which such a person does owe self-assessed tax, (1) leaves the filing duty in place while (2) removes it.
+
+Second reader: 257. § (1) exempts 'a (2) bekezdésben meghatározott adófizetésre kötelezett' from filing only for a period with no self-assessed tax, no 4/A recapitulative transaction and no deduction claimed, while (2) is worded as a free-standing exemption ('A bevallástételi kötelezettség alól a következők mentesülnek'). Reading (2) as a mere list rescues (1) from redundancy, but the words of (2) still grant an unconditional exemption, so for a period with tax payable the two paragraphs point opposite ways.
+
+Read as written, it favours **individual**: A sole trader under subjective exemption (XIII. Fejezet 1. alcím), or a person making only exempt supplies, who owes reverse-charge VAT in a period, for example on online advertising bought from an EU supplier, could rely on (2) to file no return for that period and escape the default penalty for not filing.
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 79. § (4); 79. § (2); 79. § (3)
+
+`wrong-reference`
+
+> A (2) bekezdésben meghatározott esetben ezt a határidőt attól a naptól kell számítani, amelyen a magánindítványra jogosult a felhívásról tudomást szerzett.
+> A magánindítvány előterjesztésére jogosult nyilatkozatát be kell szerezni, ha a szabálysértési eljárás megindítását követően derül ki
+
+First reader: 79. § (4) counts the deadline from the day the entitled person learns of 'the request' (felhívás) in the case set out in (2). Paragraph (2) only says who may file for a victim of limited or no capacity and involves no request; the case where the authority must obtain the entitled person's statement after proceedings started is (3). The reference must have been meant to point at (3).
+
+Second reader: 79. § (4) second sentence counts the 30 days from the day the entitled person learned of 'the request' in the case of (2), but 79. § (2) only names who may file for a victim with limited or no capacity and involves no request. The only case involving a request to the entitled person is (3), where the authority must obtain the statement after proceedings have started, so the reference is plainly meant for (3).
+
+Read as written, it favours **individual**: Where it emerges mid-proceedings that the offence needs a private motion and the victim has long known who the offender is, the literal reading runs the 30 days from that knowledge, so the motion obtained on the authority's request may be late and the person escapes a fine under 83. § (1) k).
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 133/D. § (1); 133/C. § (6)
+
+`wording-slip`
+
+> a kártalanítást igénylő a határidő lejártát, illetve a kérelem elfogadhatatlanságáról való tájékoztatást követő két hónapon belül
+> Ha a szabálysértési szabályozásért felelős miniszter álláspontja szerint a kérelem nem megalapozott, erről a kártalanítást igénylőt írásban tájékoztatja.
+
+First reader: 133/D. § (1) starts the two-month preclusive deadline for suing from the notice that the request is 'inadmissible' (elfogadhatatlanság), but the notice the minister sends under 133/C. § (6), and the condition in the first half of 133/D. § (1) itself, is that the request is 'not well-founded' (nem megalapozott). No notice of inadmissibility is provided for anywhere in the piece; the intended trigger is clearly the 133/C. § (6) notice.
+
+Second reader: 133/D. § (1) pairs its second condition (the minister finds the request not well-founded) with a trigger, notice of the request's 'elfogadhatatlanság', that no provision provides for: 133/C. § (6) provides a notice that the request is 'nem megalapozott', and 133/C. § (3) a notice on repeated requests. Because the deadline is preclusive, the mismatched trigger can change when a suit is out of time.
+
+Read as written, it favours **individual**: A person claiming compensation for unfounded detention who received the minister's 'not well-founded' notice early could argue the two-month preclusive period never started from that notice and sue up to two months after the five-month period lapses instead.
+
+### 2017. évi CL. törvény az adózás rendjéről, 60. § (3)
+
+`never-applies`
+
+> Ha a részesedés átruházása a határozat meghozatalára nyitva álló határidő letelte után jut az adóhatóság tudomására
+> akkor is meghozhatja, ha a jogvesztő határidő már eltelt, vagy abból hatvan napnál kevesebb van hátra
+
+First reader: The second sentence of (3) grants sixty days from discovery where the authority learns of the share transfer only after the 120-day deadline has expired, and then extends this to the case where fewer than sixty days of the deadline remain. That second branch can never hold, because the sentence's own condition already requires that the deadline has run out; the case meant, discovery shortly before the deadline expires, is left with whatever days remain.
+
+Second reader: The second sentence of 60. § (3) applies only where the authority learns of the transfer after the 120-day preclusive deadline has expired, so its branch 'vagy abból hatvan napnál kevesebb van hátra' can never be met inside that condition. A discovery shortly before expiry, which the branch evidently meant to cover, is left with the remaining days, and a preclusive deadline on the authority is read strictly.
+
+Read as written, it favours **individual**: a person who sold a 25% or larger stake in a company with a large tax debt escapes the 60. § (1) liability if the authority learns of the sale with, say, ten days of the 120-day deadline left and does not decide within those ten days.
+
+### 2017. évi CL. törvény az adózás rendjéről, 2. melléklet 2.; 2. melléklet 2.1; 2. melléklet 2.2
+
+`uncovered-case`
+
+> a változást követő hónap tizenötödik napjáig,
+> a gépjárműadóról szóló 1991. évi LXXXII. törvény 5. § b)–c), e)–f), h), j)–k) pontjában, valamint 13. §-ában írt mentesség fennállásáról és megszűnéséről.
+
+First reader: Point 2 of Part I/A of Annex 2 lists two cases in which the vehicle-tax payer must file a data report. Case 2.1 carries a deadline, the 15th day of the month after the change, but case 2.2 (the start and the end of an exemption) carries none, so the annex's rule on when to file leaves the exemption case without any deadline.
+
+Second reader: In Annex 2 Part I/A point 2, the deadline 'a változást követő hónap tizenötödik napjáig' closes 2.1 with a comma and does not extend to 2.2, and no general deadline for an 'adatbejelentés' (defined in 7. § 1.) appears elsewhere in this Act. Whether a deadline for reporting the start and end of the exemption follows from the vehicle tax Act (1991. évi LXXXII. törvény) itself cannot be checked here.
+
+Read as written, it favours **individual**: A vehicle owner whose exemption (for example the one for a severely disabled person's car under the vehicle tax Act 5. §) ends would have no deadline under this point for reporting it, so a late report could not be fined as late. (the second reader left the fault itself unclear)
+
+## Confirmed, can change how the rule applies (38)
 
 ### 2012. évi I. törvény a munka törvénykönyvéről, 72. § (2) b); 72. § (2) c)
 
@@ -172,7 +263,319 @@ First reader: "leghamarabb" (at the earliest) sets a lower time limit, but "hatv
 
 Second reader: 585. § (3) says the decision may be made 'leghamarabb ... hatvan napon belül', combining an earliest-limit adverb with a within-period (upper) limit; the contrast with 'legkésőbb pedig a perfelvételi szak lezárásával' suggests a lower bound (after sixty days) was meant. The two readings give opposite rules on when the court may decide, so the fault affects application.
 
-## Unclear to the second reader (6)
+### 1990. évi XCIII. törvény az illetékekről, 17. § (3); 17. § (1) h)
+
+`wrong-reference`
+
+> Az (1) bekezdés h) pontja szerinti mentesség esetén a mentességre való jogosultságot az ajándékozottnak kell igazolnia. A támogatás elnyerését igazoló okiratot
+> a mező- és erdőgazdasági földek forgalmáról szóló törvény szerinti földhasználat megszerzése
+
+First reader: 17. § (3) ties the exemption in (1) h) to proof by 'the document showing that the support was won' and has it forwarded with the gift contract. Point h) as it stands exempts acquiring land use under the land-transactions act and mentions no support of any kind, so the support document the paragraph requires has nothing in h) to refer to.
+
+Second reader: 17. § (3) third sentence requires 'a támogatás elnyerését igazoló okirat', but nothing in (3) or in 17. § (1) h) (acquisition of land use under the land-transactions act and the acquisition on its termination) mentions any support; the first sentence of (3) is about halving the duty on farmland gifts and also names no support. The sentence has no antecedent, so what document the recipient must file for the h) exemption cannot be determined from the text.
+
+Read as written, it favours **unclear**: The authority could read the third sentence as demanding a support document that cannot exist for an h) exemption, while the recipient could argue that only the general proof in the second sentence is owed; neither side clearly prevails.
+
+### 1990. évi XCIII. törvény az illetékekről, 21. § (2) b); 21. § (4)
+
+`conflicting-figures`
+
+> ha a vevő a másik lakástulajdonát a vásárlást megelőző öt éven belül vagy a vásárlást követő egy éven belül eladja
+> a vásárlást megelőző három éven belül vagy a vásárlást követő egy éven belül több lakástulajdont vásárol, értékesít
+
+First reader: 21. § (2) b) lets a private buyer pay on the difference in value if the other flat was sold within five years before the purchase, but (4), which sets how the same base is computed when several flats are bought or sold, counts only sales within three years before the purchase. The two windows for the same reduced base disagree, and (4) refers back to the conditions of (2) as 'az előbbi feltételek'.
+
+Second reader: 21. § (2) b) allows the value-difference base when the other flat is sold within five years before the purchase, while 21. § (4), which governs the same base where several flats are bought or sold, uses a three-year window before the purchase and refers back to 'az előbbi feltételek'; (5) and (6) treat (2) and (4) as one scheme. No ordinary reading reconciles the two windows: either (4) narrows the matching sale period to three years or it fails to cover multi-transaction cases with a sale four or five years back.
+
+Read as written, it favours **unclear**: A buyer with several flat transactions whose sale lies three to five years before a purchase gets the reduced base if (2) b) governs and loses it if (4)'s three-year window governs, so who gains depends on which window the authority picks.
+
+### 1990. évi XCIII. törvény az illetékekről, 26. § (18) b) bc); 26. § (18a) b); 26. § (18a) c); 26. § (18a) d)
+
+`conflicting-rules`
+
+> olyan családi mezőgazdasági társaság javára engedi át, amelyben tag, vagy
+> a (18) bekezdés szerinti mezőgazdasági termelőszervezet, erdőbirtokossági társulat, erdőkezelő vagy közeli hozzátartozója javára
+> a (18) bekezdés szerinti mezőgazdasági termelőszervezet, erdőbirtokossági társulat, erdőkezelő vagy közeli hozzátartozója igazolhatóan
+> Ha a vagyonszerző vagy a (18) bekezdés szerinti mezőgazdasági termelőszervezet, családi mezőgazdasági társaság, erdőbirtokossági társulat
+
+First reader: 26. § (18) b) bc) says that letting the farmland to a family agricultural company in which the acquirer is a member is not a breach of the conditions in p) pb) and pc). The sanction in (18a) b) and c), which doubles the duty, excepts only letting to an agricultural producer organisation, a forest association, a forest manager or a close relative, and leaves the family agricultural company out, although the last sentence of (18a) lists it, so the same act is both permitted and sanctioned.
+
+Second reader: 26. § (18) b) bc) declares that letting the farmland to a family agricultural company in which the acquirer is a member breaches neither pb) nor pc) of 26. § (1) p), but the exception clauses in (18a) b) and c), which trigger double duty, name only the producer organisation, forest association, forest manager and close relative, while the last sentence of (18a) does list the family agricultural company. The specific permission in (18) and the sanction text in (18a) b)-c) cannot both be applied literally to that letting.
+
+Read as written, it favours **state**: Applied as written, (18a) b) or c) lets the tax authority charge double duty on a farmer who lets the land to a family agricultural company he belongs to, although (18) b) bc) says this is no breach.
+
+### 1990. évi XCIII. törvény az illetékekről, 73. § (12); 73. § (4)
+
+`wrong-reference`
+
+> a (2) bekezdés a) pontja vagy a (4) bekezdés szerinti módon fizetett illetéket, akkor a készpénzátutalási megbízás feladóvevényével az állami adóhatóságnál kérheti az illeték visszatérítését
+> az eljárási illetéket az eljárás megindítását megelőzően banki átutalással vagy
+
+First reader: 73. § (12) lets a client who paid without starting the procedure in the way set out in (2) a) or (4) claim a refund with the postal receipt of the cash transfer order. Paragraph (4) allows payment only by bank transfer or through the electronic payment system, so a payer under (4) never has such a receipt and the refund route named for him cannot be used.
+
+Second reader: 73. § (12) grants a refund to a client who paid 'a (2) bekezdés a) pontja vagy a (4) bekezdés szerinti módon' without starting the procedure, but requires the postal receipt of a cash transfer order; 73. § (4) allows only bank transfer or the electronic payment system, so a (4) payer can never hold such a receipt. The general refund cases in 80. § (1) do not clearly cover a payment for a procedure never started, so the special route named for (4) payers is unusable as written.
+
+Read as written, it favours **state**: Read literally, the tax authority may refuse the (12) refund to someone who prepaid by bank transfer for an electronic procedure he never started, because he cannot produce a cash-transfer postal receipt.
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 70. § (8b) a); 70. § (8b) b); 70. § (8b) c)
+
+`conflicting-rules`
+
+> évi 1 millió 800 ezer forint, ha a munkavállaló munkaviszonya egész évben fennáll
+> ha a munkavállaló munkaviszonya csak az év egy részében áll fenn
+> az 1 millió 800 ezer forintnak annyiszor egytizenketted része, ahány hónapban a munkavállaló még 35 év alatti életkorban van
+
+First reader: The housing allowance frame in (8b) is given three ways with no rule on which prevails. An employee employed all year who turns 35 in June gets 1.8 million under a) but six twelfths under c); an employee under 35 all year but employed only three months gets a proportional amount under b) but the full twelve twelfths under c), which ignores the length of employment.
+
+Second reader: 70. § (8b) sets the housing frame by a) full-year employment, b) part-year employment pro rata, c) months under 35, and d) death, with no condition on c) and no rule of priority. Lex specialis can let c) govern the employee turning 35, but for a part-year employee who also turns 35 in the year b) and c) give different amounts, and 71. § (1b) only refers back to the frame.
+
+Read as written, it favours **unclear**: An employer can pick the larger frame (a) over c) for an employee turning 35, c) over b) for a part-year employee), but whether that lowers anyone's burden depends on how the excess is taxed, which the Act does not settle here.
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 105. § (1); 105. § (2); 105. § (6)
+
+`term-two-meanings`
+
+> amelynek bejegyzését e rendelkezések hatálybalépését követően kezdeményezték (a továbbiakban: bejegyzett magánalapítvány)
+> vagy a már bejegyzett magánalapítvány részére történő
+> hatálybalépését megelőzően létrejött bizalmi vagyonkezelési jogviszony, bejegyzett magánalapítvány esetében
+
+First reader: Paragraph (1) defines "bejegyzett magánalapítvány" as a private foundation whose registration was initiated after the new provisions took effect. Paragraphs (2) to (6) then use the same term for foundations that already existed before that date ("már bejegyzett", "hatálybalépését megelőzően létrejött ... bejegyzett magánalapítvány"), which is the opposite group. Read with the definition, the transitional rules meant for pre-existing foundations point at new ones, and the market-value acquisition cost in (6) goes to the wrong set of foundations.
+
+Second reader: 105. § (1) defines "bejegyzett magánalapítvány" (a továbbiakban) as a foundation whose registration was initiated after the 2023 LIX amendments took effect, yet (2), (3), (4) speak of "már bejegyzett magánalapítvány" and (5), (6) of a "hatálybalépését megelőzően létrejött ... bejegyzett magánalapítvány", i.e. pre-existing foundations. Applied with the definition, those transitional rules reach an empty or the wrong set of foundations; only by setting the definition aside does one reach the evident intent, so the fault can change which foundations the transitional rules govern.
+
+Read as written, it favours **unclear**: Read with the definition, founders and beneficiaries of foundations registered before the change could argue that the extension of 65/C in (2) to (4) does not reach them, while beneficiaries of those foundations would lose the market-value acquisition cost in (6); the direction depends on which paragraph is applied.
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 7. számú melléklet 2.; 7. számú melléklet 3.
+
+`wrong-reference`
+
+> az illetőséget az e melléklet 7. pont szerint megállapította
+> a kifizető az illetőségét az e melléklet 6. pont szerint megállapította
+
+First reader: Point 2 lets the payer withhold at the treaty rate if it has established residence 'under point 7 of this annex', but point 7 deals with the beneficial-owner declaration; residence and its establishment (including by the Aktv. due-diligence rules) are governed by point 6, which is exactly what the parallel rule in point 3 cites. The reference in point 2 cannot be the one meant.
+
+Second reader: Annex 7 point 2 allows the treaty rate if the payer has established residence "az e melléklet 7. pont szerint", but point 7 only governs the beneficial-owner declaration; establishing residence, including by the Aktv. due-diligence rules, is point 6, which point 3 cites for the parallel zero-withholding case. Literally the second route in point 2 is empty, so a payer relying on point 6 due diligence (not on a certificate attached by the individual) has no textual basis to apply the treaty rate.
+
+Read as written, it favours **state**: Read literally, a payer that fixed a foreign individual's residence through the Aktv. due-diligence route of point 6 must withhold at the domestic rate, so the treasury holds the excess until the individual reclaims it under point 4.
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 20. § (5); 20. § (7); 20. § (1) d)
+
+`wrong-reference`
+
+> dönthet úgy is, hogy nem az (1) bekezdést, hanem a 19. § a) pontját
+> nem az (1) bekezdést, hanem a 19. § a) pontját – az ott meghatározottak szerint – alkalmazza
+> ide nem értve az a)–c) pontokban említett eseteket
+
+First reader: The option in (5), and the deemed option in (7), is meant to let a purchaser under (1) d) give up the d) threshold relief and tax its acquisitions under 19. § a). The text instead switches off the whole of paragraph (1), so for that purchaser the separate exemptions in (1) a)–c), which d) expressly leaves aside, also cease to apply. The reference should be to (1) d), not to paragraph (1).
+
+Second reader: 20. § (5) and (7) let the purchaser named in (1) d) apply 19. § a) "nem az (1) bekezdést", i.e. displace the whole of paragraph (1), although only the d) threshold relief is the subject of the option ((2)-(4) all concern (1) d)). Since the a)-c) exemptions exist only in 20. § (1) (103.-107. § cover supplies, not acquisitions), the literal text removes them too for an opting or deemed-opting purchaser; no ordinary reading narrows "az (1) bekezdést" to its point d).
+
+Read as written, it favours **state**: Literally, the tax authority could charge acquisition VAT for two years to a farmer, exempt taxpayer or non-taxable legal person that opted in (or quoted its EU VAT number) even on acquisitions covered by the (1) a)-c) exemptions, such as margin-scheme goods already taxed in the Member State of dispatch.
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 156. § (7) b) ba); 156. § (2) c); 156. § (6) a); 156. § (6) b)
+
+`conflicting-rules`
+
+> az a), c) vagy d) pontok bármelyike, illetőleg
+> engedélyezett gazdálkodó engedéllyel rendelkezik, vagy
+> számított 12 hónapig jogosult, ha jogosultságát a (2) bekezdésben meghatározott feltételek közül – az a) pont mellett – a b) pont teljesülésére alapítja;
+> a c) vagy d) pont teljesülésére alapítja.
+
+First reader: Under 156. § (2) and (6) the licence for self-assessing import VAT rests on point a) plus any one of the alternatives b), c) or d). Paragraph (7) ba) nonetheless orders revocation whenever "any of" points a), c) or d) is not met, so a licensee who qualified under b) (and holds no c) or d) authorisation), or under c) without d), must have the licence withdrawn at once, contrary to the 12-month and indefinite entitlements granted in (6).
+
+Second reader: 156. § (2) and (6) make a) plus any one of b), c) or d) sufficient, and (6) grants 12 months or an indefinite period on that basis, yet (7) b) ba) orders revocation if "az a), c) vagy d) pontok bármelyike" does not hold. The phrase "az engedély megadását követően" softens the case of a b)-holder who never had c) or d), but not that of a holder who met both c) and d) and later loses one of them while the other still suffices: the words then require revocation contrary to (6) b).
+
+Read as written, it favours **state**: Read literally, the customs authority must revoke the import-VAT self-assessment licence of a holder who loses its c) or d) authorisation even though the other alternative condition still supports the licence under (6).
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 4. számú melléklet 17.; 4. számú melléklet 24.
+
+`wrong-reference`
+
+> az értékesítő köteles – a 24. pontban említett eset kivételével – megküldeni
+> A kiraktározási okmányhoz csatolni kell a kiraktározó által a kiraktározandó termékre nyújtott adóbiztosítékról [19. pont] szóló igazolást is.
+
+First reader: Point 17 exempts 'the case mentioned in point 24' from the seller's duty to send copies of the invoice for goods sold inside the tax warehouse. Point 24 mentions no case at all: it only requires the certificate of the tax security to be attached to the removal document, so the exception points at a provision that cannot be the one meant.
+
+Second reader: Annex 4 point 17 exempts 'a 24. pontban említett eset', but point 24 describes no case, only that the certificate of tax security [19. pont] must be attached to the removal document. The case meant (most likely the 18/b removal by the last seller, whose invoice is presented under point 25) cannot be identified with certainty, so literally the exception is empty.
+
+Read as written, it favours **state**: Read literally the exception covers nothing, so the customs authority can hold every seller of goods in the tax warehouse to sending invoice copies, including in the case the drafter meant to exempt.
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 47. § (2); 48. § (2)
+
+`conflicting-rules`
+
+> A kizárásról hivatalból vagy bejelentésre a szabálysértési hatóságnál a kifogásolt személy közvetlen felettese, bíró esetében a bíróság elnöke dönt.
+> A kizárás indokoltságáról a szabálysértési hatóság vezetője dönt.
+
+First reader: For the disqualification of a member of the petty-offence authority, 47. § (2) gives the decision to the challenged person's direct superior, while 48. § (2), in the subtitle on disqualifying authority members, gives it to the head of the authority. Where the direct superior is not the head, the two rules name different decision-makers for the same decision and cannot both be followed.
+
+Second reader: 47. § (2), among the general rules on disqualification, gives the decision at a petty-offence authority to the challenged person's direct superior (with (2a) covering the head of the authority), while 48. § (2), under the subtitle on disqualifying a member of the authority, gives the decision on the same question to the head of the authority. Reading 48. § (2) as lex specialis would empty the express 'a szabálysértési hatóságnál' branch of 47. § (2), and reading it as limited to the 48. § (1) ground is not supported by its wording, so where the superior is not the head the two rules name different deciders.
+
+Read as written, it favours **unclear**: Neither side gains a clear advantage; at most a person proceeded against could argue under 47. § (4) that a refusal to disqualify was made by the wrong official.
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 53. § (1); 53. § (3)
+
+`uncovered-case`
+
+> vagy az általa, törvényes képviselője vagy nagykorú hozzátartozója által írásban meghatalmazott nagykorú személy
+> a meghatalmazást az általa vagy a törvényes képviselője által meghatalmazott képviselőtől az eljárás során bármikor megvonhatja
+
+First reader: Under (1) a representative may be authorised by the person proceeded against, by the legal representative, or by an adult relative. Paragraph (3) lets the person withdraw the authorisation only from a representative authorised by the person or by the legal representative, so a representative authorised by an adult relative falls into neither branch, and nothing lets the person revoke that mandate.
+
+Second reader: 53. § (1) admits a representative authorised by the person, by the legal representative or by an adult relative, but 53. § (3) lets the person withdraw a mandate only from a representative authorised by himself or by the legal representative. No other provision in the section or the Act lets the person dismiss a relative's appointee, and 53. § (1a) concerns only the form of mandates in the disposal register.
+
+Read as written, it favours **nobody**: No listed party gains; read literally the person proceeded against simply loses the power to remove a representative an adult relative appointed.
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 252. § (5); 252. § (4); 252. § (4a)
+
+`wrong-reference`
+
+> A (4) bekezdésben meghatározott cselekmény miatt 2012. április 15. napján folyamatban lévő büntetőeljárás megszüntetésével
+> azon szabálysértéseket, amelyek 2012. április 15-től közigazgatási bírsággal sújtandó szabályszegés hatálya alá esnek
+> amelyek a Büntető Törvénykönyvről szóló 1978. évi IV. törvény 138/A. §-ának
+
+First reader: Paragraph (5) governs pending criminal proceedings that are terminated and sent on for petty-offence proceedings, and it ties them to the acts of (4). But (4) covers acts that were petty offences and became administrative-fine matters, for which no criminal proceeding runs; the acts that stopped being crimes under the old Btk. 138/A. § are those of (4a). The reference therefore points at the wrong paragraph.
+
+Second reader: 252. § (5) governs criminal proceedings pending on 15 April 2012 and their transfer for petty-offence proceedings, but ties them to the acts of (4), which are petty offences turned into administrative-fine matters under the Kkt. amendment and were never the subject of criminal proceedings. The acts decriminalised under old Btk. 138/A. § a) are those of (4a), so (5) as written has no cases to apply to and its transfer and evidence rules miss the cases they were written for.
+
+Read as written, it favours **unclear**: A person whose criminal case for a (4a) act was pending on 15 April 2012 could contest the transfer and the use of the criminal evidence, but whether that would succeed depends on the Act's general evidence rules and on cases long since closed.
+
+### 2017. évi CL. törvény az adózás rendjéről, 26. § (4a); 26. § (2)
+
+`wrong-reference`
+
+> rendelkezett a 19. § (2) bekezdés a)–c) pontjában meghatározott feltételek fennállása időtartamának bármelyik napján
+> egymillió forintot, a legnagyobb adóteljesítménnyel rendelkező adózók esetében kettő millió forintot meghaladó adótartozással jogutód nélkül szűnt meg
+
+First reader: Paragraph (4a) exempts from the tax-payment security persons linked to a company with more than 25% state ownership, measuring past state ownership on any day while "the conditions in 19. § (2) a)–c)" stood. The security in 26. § is triggered by the different conditions of 26. § (2) (a ceased company with a debt above one million forints), so the reference should be to 26. § (2); where the debt was between one and five million, the 19. § (2) conditions never stood and the exemption can never be met for a ceased company.
+
+Second reader: 26. § (4a) is copied from 23. § (1), where the window 'a 19. § (2) bekezdés a)–c) pontjában meghatározott feltételek fennállása' fits; in 26. § the security is triggered by 26. § (2) (a company ceased with a debt over one million forints), whose conditions differ in threshold and timing. For a ceased state-owned company with a debt between one and five million forints the 19. § (2) conditions never stood and current state ownership is impossible, so the exemption cannot apply.
+
+Read as written, it favours **state**: the tax authority can impose a tax-payment security on a company because its officer or member was linked to a formerly state-owned company that ceased with a debt between one and five million forints, although (4a) meant to exempt such links.
+
+### 2017. évi CL. törvény az adózás rendjéről, 25. § (7); 25. § (3); 25. § (1)
+
+`wrong-reference`
+
+> tizenöt napnál nem régebbi igazolást állított ki az (1) bekezdés szerint
+> az igazolással kimentett akadályon kívül további akadály is fennáll
+> amelyen az akadály megjelölésén túl a kimentés tényét is feltünteti
+> nem áll fenn olyan, a 19. § (2) bekezdésében meghatározott akadály
+
+First reader: Paragraph (7) protects a company whose officer or member, for whom an obstacle would exist, holds a fresh certificate, unless there is a further obstacle besides "the obstacle excused by the certificate". A certificate under (1) attests that no obstacle exists; only the certificate under (3) records an obstacle and its successful excuse, so (7) should cite (3), not (1).
+
+Second reader: 25. § (1) certifies that no obstacle exists, while only the certificate under 25. § (3) records an obstacle together with its excuse, and 25. § (4)-(5) treat the two as distinct; (7) speaks of a person 'for whom an obstacle would exist' and of 'the obstacle excused by the certificate', which only a (3) certificate can be, yet it cites (1). As written (7) adds little to (6) and leaves holders of (3) certificates without protection.
+
+Read as written, it favours **state**: the authority may refuse a tax number or proceed under 24. § (2) against a company whose officer holds a fresh 25. § (3) certificate recording an excused obstacle, since (7) literally protects only holders of (1) certificates.
+
+### 2017. évi CL. törvény az adózás rendjéről, 78. § (8); 78. § (6a)
+
+`wrong-reference`
+
+> Az (1)–(6) bekezdésben foglalt kötelezettség az iratok eredeti példányára
+> annak a naptári évnek az utolsó napjától számított tíz évig kell megőriznie
+
+First reader: Paragraph (8) says which version of a document (the original, or a certified electronic copy) the retention duties of (1)–(6) attach to. The range (1)–(6) ends before the inserted paragraph (6a), which imposes a ten-year retention duty on the same kind of documents, so (6a) is left without the rule on originals that every other retention duty in the section carries.
+
+Second reader: 78. § (8) fixes that the retention duties of '(1)-(6)' attach to the original or a certified electronic copy, and its second sentence bars requesting an original whose keeping no rule requires; the later-inserted (6a) ten-year duty lies outside that range. For the years in which only (6a) applies, nothing requires the original or a certified copy, which the range plainly should have covered.
+
+Read as written, it favours **business**: a taxpayer with treaty-covered income could keep only an uncertified copy for the years beyond the limitation period, and the authority could not demand the original then.
+
+### 2017. évi CL. törvény az adózás rendjéről, 107. § (1b); 107. § (1) a); 107. § (1a)
+
+`wrong-reference`
+
+> köteles bármely az (1) bekezdés a)–d) pontjában bekövetkezett adat változását
+> az üzemeltetés megkezdését, legkésőbb az üzemeltetés megkezdését megelőző napon,
+> a felügyeleti szolgáltató részére évente, az adott év október 31. napjáig elektronikus úton bejelenteni:
+
+First reader: Paragraph (1b) obliges the holder of the operating site to report to the supervisory provider any change in the data of '(1) a)–d)'. Paragraph (1) a)–d) lists events the operator reports to the tax authority (start, suspension, termination of operation), not data held by the site holder; the data that the site holder reports to the supervisory provider are listed in (1a) a)–d) (address, registration number, AFE number, operator). The reference points at the wrong paragraph.
+
+Second reader: 107. § (1b) obliges the holder of the operating site to report to the supervisory provider changes of 'data' in '(1) a)-d)', but (1) a)-d) list the operator's events reported to the tax authority, while the site holder's data reported to the supervisory provider are those in (1a) a)-d). (1c) also ties (1a) and (1b) together, confirming that (1a) was meant.
+
+Read as written, it favours **business**: a site holder could argue it need not report changes in the site address, the machine's registration or AFE number, or the operator, because the cited points list no such data.
+
+### 2017. évi CL. törvény az adózás rendjéről, 132. § (10); 132. § (12); 132. § (12) a)
+
+`conflicting-rules`
+
+> a (3) bekezdés szerinti sávok szerint
+> A (10) bekezdés szerinti adatszolgáltatási kötelezettsége során az állami adó- és vámhatóság a következő sávok szerint adatot szolgáltat
+> a félmillió eurónak megfelelő forintösszeget meghaladó, de az egymillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom
+
+First reader: Paragraph (10) orders the data supply under (10) to follow the bands of (3), which start at EUR 10,000. Paragraph (12) gives a different set of bands for the same data supply, starting at EUR 500,000. The two cannot both be followed; under (12) an aid between the thresholds of (10) (EUR 10,000 or 100,000) and EUR 500,000 falls into no band at all.
+
+Second reader: 132. § (10) orders the data supply to follow 'a (3) bekezdés szerinti sávok' (from EUR 10,000), while (12) prescribes different bands for the same (10) data supply, starting above EUR 500,000. The two cannot both be followed, and under (12) aid between the (10) thresholds and EUR 500,000 has no band.
+
+Read as written, it favours **business**: a beneficiary of the excise-duty aid with aid between EUR 10,000 or 100,000 and EUR 500,000 could have its aid left out of publication if (12) is followed.
+
+### 2017. évi CL. törvény az adózás rendjéről, 132. § (4); 132. § (6) a)
+
+`uncovered-case`
+
+> elsődleges mezőgazdasági termeléssel foglalkozó kedvezményezettek esetében a kedvezmény összege jogcímenként a tízezer eurónak megfelelő forintösszeget
+> a hatvanezer eurónak megfelelő forintösszeget meghaladó, de a félmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom
+
+First reader: Paragraph (4) requires data on aid to primary agricultural producers above EUR 10,000, and (6) says the data are supplied by bands. The lowest band in (6) starts above EUR 60,000, so an aid between EUR 10,000 and 60,000 must be reported but falls into no band.
+
+Second reader: 132. § (4) requires data on aid to primary agricultural producers above EUR 10,000, and (6) says the data are supplied by bands whose lowest starts above EUR 60,000. Aid between EUR 10,000 and 60,000 must be reported but fits no band, unlike (1) and (3) where the threshold and the lowest band match.
+
+Read as written, it favours **business**: a primary producer whose aid is between EUR 10,000 and 60,000 escapes the publication that (4) meant to cover.
+
+### 2017. évi CL. törvény az adózás rendjéről, 132. § (7); 132. § (9) a)
+
+`uncovered-case`
+
+> feltéve, hogy az adózó által érvényesített kedvezmény összege jogcímenként a tízezer eurónak megfelelő forintösszeget meghaladja
+> a harmincezer eurónak megfelelő forintösszeget meghaladó, de a kettőszázezer eurónak megfelelő forintösszeget meg nem haladó támogatástartalom
+
+First reader: Paragraph (7) requires data on fisheries aid above EUR 10,000, and (9) says the data are supplied by bands. The lowest band in (9) starts above EUR 30,000, so an aid between EUR 10,000 and 30,000 must be reported but falls into no band.
+
+Second reader: 132. § (7) requires data on fisheries aid above EUR 10,000, and (9) says the data are supplied by bands whose lowest starts above EUR 30,000. Aid between EUR 10,000 and 30,000 must be reported but fits no band.
+
+Read as written, it favours **business**: a fisheries beneficiary whose aid is between EUR 10,000 and 30,000 escapes the publication that (7) meant to cover.
+
+### 2017. évi CL. törvény az adózás rendjéről, 160. § (1)
+
+`opposite-of-meant`
+
+> az általános szabályok alapján számított késedelmi pótlék százötven százalékának háromszázhatvanötöd része
+
+First reader: The provision sets the daily late-payment surcharge for a risky taxpayer as one 365th of 150% of the surcharge 'computed under the general rules'. The surcharge under the general rules is already a daily charge, so dividing it again by 365 yields a charge far below the ordinary one, whereas the surrounding sections (161 §) show that risky taxpayers were meant to bear heavier, not lighter, consequences.
+
+Second reader: 209. § (1) already defines the general surcharge as a daily charge (one 365th of the base rate plus 5 points), so 160. § (1)'s 'one 365th of 150% of the surcharge computed under the general rules' divides by 365 twice. No ordinary reading makes 'késedelmi pótlék' mean the annual rate here, and the context of 160-161. § (heavier consequences for risky taxpayers) shows 150% of the ordinary daily surcharge was meant.
+
+Read as written, it favours **business**: A taxpayer rated risky (a registered company, VAT group or VAT-registered person) that is assessed a tax difference in an audit would owe a daily surcharge of 150/365 percent of the ordinary one instead of 150 percent of it.
+
+### 2017. évi CL. törvény az adózás rendjéről, 194. § (2); 193. § b) bb)
+
+`opposite-of-meant`
+
+> az (1) bekezdés szerinti értesítést és tájékoztatást elektronikus kapcsolattartás útján küldi meg az adózónak
+> nem felel meg a ba) alpontban meghatározott feltételnek
+
+First reader: Paragraph (2) concerns taxpayers under 193. § b) bb), who by definition have no registered electronic identification and so cannot use 'elektronikus kapcsolattartás'; the rest of (2) and (3) show that the channel meant is e-mail ('elektronikus levélcímen való kapcsolattartás'). As written, the notice must go through the one channel these taxpayers lack.
+
+Second reader: 194. § (2) applies to taxpayers under 193. § b) bb), who by definition have no registered e-identification, yet orders the notice to be sent 'elektronikus kapcsolattartás útján'; 193. § a) defines e-mail contact expressly as a channel different from 'elektronikus kapcsolattartás'. The rest of 194. § (2) and (3) (the authority's e-mail address, the choice to be sent by e-mail) shows e-mail was meant, but the words name the channel these taxpayers cannot use.
+
+Read as written, it favours **unclear**: As written the authority cannot lawfully deliver the notice, which a requesting taxpayer could use to contest the forfeiting 15-day deadline in 194. § (3), while the authority could point out that the deadline runs from the arrival of the request regardless of the notice.
+
+### 2017. évi CL. törvény az adózás rendjéről, 245. § (1c); 245. § (1c) a); 245. § (1c) b); 245. § (2); 245. § (1b)
+
+`uncovered-case`
+
+> tízszerese a tizenkét napra elrendelt üzletlezárás esetén,
+> húszszorosa a harminc napra elrendelt üzletlezárás esetén.
+> harminc, majd minden további esetben hatvan nyitvatartási nap
+> az (1c) bekezdésben meghatározott összegű, határozatban előírt, üzletzárást kiváltó bírságot is befizeti
+
+First reader: Paragraph (1b) lets the taxpayer avoid a shop closure by paying the closure-replacing fine 'in the amount set in (1c)', without limiting this to any closure length. Paragraph (1c) sets that amount only for 12-day and 30-day closures, while (2) orders 60-day closures for the third and later repetitions, so a 60-day closure falls into no branch of (1c) and the buy-out amount for it is undetermined.
+
+Second reader: 245. § (1b) bars closure for any taxpayer who pays the closure-replacing fine 'in the amount set in (1c)', without limiting the buy-out to any closure length; (1c) gives multiples only for 12-day and 30-day closures, while (2) orders 60 open days for the third and later repetitions. No other provision of 245. § sets an amount or excludes 60-day closures from (1b), so the buy-out amount for those is undetermined.
+
+Read as written, it favours **unclear**: A shop facing a 60-day closure either has no payable amount and so cannot use the buy-out (to the authority's advantage) or could argue that the twentyfold 30-day multiple is the most the text ever demands; which reading wins is open.
+
+## Unclear to the second reader (14)
 
 ### Magyarország Alaptörvénye (2011. április 25.), 16. cikk (5); 16. cikk (5) a); 16. cikk (5) b); 20. cikk (2) g); 20. cikk (2) h)
 
@@ -245,7 +648,113 @@ First reader: The first sentence of 3:95 (1) requires every founder to sign the 
 
 Second reader: 3:95 (1) does use 'társasági szerződést' in the proxy sentence while 3:94 makes it only one kind of létesítő okirat, and 3:331 (2) shows the cooperative counterpart naming the alapszabály. Whether this is a slip or a deliberate scope (the sentence speaks of 'a tag', fitting the multi-member contract) cannot be settled from the text, and general agency rules outside this Part may allow proxy signing of the other documents anyway.
 
-## Confirmed, the meaning is still clear (176)
+### 1990. évi XCIII. törvény az illetékekről, 26. § (2g); 26. § (1a) f) fb); 26. § (2h)
+
+`wrong-reference`
+
+> családi otthonteremtési kedvezmény vagy családok otthonteremtési kamattámogatása teljes összegét bármely okból visszafizette
+> kedvezményes kölcsön (a továbbiakban: CSOK Plusz kölcsön) felhasználásával történő megszerzése
+> a családi otthonteremtési kedvezményben vagy CSOK Plusz kölcsönben részesülő egészségi állapotára
+
+First reader: The exemption in (1a) f) is granted for acquisitions using the family home-creation allowance (fa) or a CSOK Plus loan (fb). Paragraph (2g), which withdraws the exemption when the benefit is repaid, names 'the f) exemption-giving' allowance or 'családok otthonteremtési kamattámogatása', a benefit f) never mentions, and does not name the CSOK Plus loan, although (2h), the exception to (2g), speaks of the CSOK Plus loan.
+
+Second reader: 26. § (2g) and (2h) and 86. § (4) consistently use 'családok otthonteremtési kamattámogatása', which 26. § (1a) f) does not define, while fb) defines 'CSOK Plusz kölcsön'; the CSOK Plus loan is an interest-subsidised loan, so the term very plausibly names the interest subsidy of that loan, and (2h)'s mention of the CSOK Plus loan supports that reading. Whether the term covers the CSOK Plus subsidy depends on the terminology of 518/2023 Korm. rendelet, which is not in front of me, so the claimed gap cannot be settled from this Act.
+
+Read as written, it favours **unclear**: Only if 'családok otthonteremtési kamattámogatása' were read as not covering the CSOK Plus interest subsidy would a buyer exempted under (1a) f) fb) who must repay that subsidy keep the duty exemption; the ordinary reading points the other way. (the second reader left the fault itself unclear)
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 67/C. § (6); 67/C. § (7)
+
+`conflicting-figures`
+
+> az adóévben, vagy az azt megelőző bármely évben bevallott, kriptoeszközzel végrehajtott ügyletből származó veszteségnek
+> az adóévben, vagy az azt megelőző két évben bevallott, kriptoeszközzel végrehajtott ügyletből származó jövedelem adója, csökkentve az adóévet megelőző bármelyik évről szóló adóbevallásban
+
+First reader: Paragraphs (5) and (6) let crypto losses of any earlier year be offset, but the cap in (7) counts only the tax on crypto income of the current and the two preceding years, while still deducting tax equalisation already claimed in any earlier year. The periods disagree inside one rule: equalisation claimed in years outside the two-year window is subtracted from a cap that never included the tax it was set against.
+
+Second reader: 67/C. § (5)-(6) allow equalisation for crypto losses of any earlier year, while (7) caps it at the tax on crypto income of the current and two preceding years less equalisation claimed in any earlier year. The text is coherent and applicable as written; whether subtracting old equalisation from a three-year window was intended or is a mismatch of periods depends on legislative intent not visible in the Act.
+
+Read as written, it favours **state**: Applied as written, the tax authority can reduce a long-standing crypto trader's cap by equalisation he claimed years ago against tax that lies outside the current three-year window. (the second reader left the fault itself unclear)
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 362. § (3); 362. § (5); 362. § (2)
+
+`conflicting-figures`
+
+> Az adóalany az Art. 52. §-a szerinti bevallási kötelezettségét először a 2025. január 1-jét magában foglaló adómegállapítási időszakára vonatkozóan teljesítheti a 184. § (2) bekezdés b) vagy c) pontja szerint
+> benyújtott bevallását az elektronikus felületen 2024. július 1-jétől helyesbítheti önellenőrzéssel
+> a jogelőd által kizárólag ezen az elektronikus felületen a 2025. január 1-jét megelőző nappal végződő adómegállapítási időszakra vonatkozóan benyújtott bevallását
+
+First reader: Paragraph (3) says a return can first be filed under 184. § (2) b) or c) for the period that includes 1 January 2025, so no such return can exist before early 2025. Yet (5) allows correcting such returns from 1 July 2024, and (2) presupposes a return filed on that interface for a period ending before 2025; the dates in (2) and (5) disagree with the start date fixed in (3).
+
+Second reader: 362. § (3) and (4) set 2025 as the first period for Art. 52. § and 53. § returns under 184. § (2) b) or c), while (5) allows self-revision from 1 July 2024 and (2) presupposes interface returns for a period ending before 2025. A permission dated earlier than any return it can apply to is a dead letter rather than a conflict, and whether some return outside Art. 52-53 could be filed on the interface for 2024 depends on the Art., which is not before me; the dates look like leftovers of a postponement.
+
+Read as written, it favours **nobody**:  (the second reader left the fault itself unclear)
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 142. § (3); 142. § (6)
+
+`conflicting-figures`
+
+> A meg nem fizetett pénzbírság helyébe hatezerötszáz forintonként hat óra közérdekű munkát kell meghatározni.
+> egy óra ledolgozott közérdekű munka ezer forintnak felel meg
+
+First reader: 142. § (3) converts an unpaid fine into community work at six hours per 6,500 forints, i.e. about 1,083 forints an hour. When the work is broken off, 142. § (6) converts the hours already worked back into money at 1,000 forints an hour. The two rates for the same conversion disagree, so the remainder computed under (6) does not match the hours left under (3).
+
+Second reader: 142. § (3) converts an unpaid fine at six hours per 6,500 forints and 142. § (6) credits hours already worked at 1,000 forints when the work is broken off, so the two rates differ. Both rules can be applied without contradiction, and a less favourable credit for someone who defaults under 144. § (17) may be a policy choice rather than a slip left over from a change of the rate in (3); which it is cannot be settled from the text.
+
+Read as written, it favours **state**: The body converting the fine credits a defaulter only 1,000 forints per hour worked, so a larger remainder is turned into detention than the unworked hours under (3) would correspond to. (the second reader left the fault itself unclear)
+
+### 2017. évi CL. törvény az adózás rendjéről, 19. § (2a) a); 19. § (2) a) ab)
+
+`uncovered-case`
+
+> a (2) bekezdés a) pont aa) és ab) alpontja szerinti esetben az adótartozás folyamatos fennállásának száznyolcvanadik napját megelőző háromszázhatvanadik napon
+> adótartozással jogutód nélkül szűnt meg
+
+First reader: Paragraph (2a) a) times the officer's or member's link to the other taxpayer from the 180th day of continuous existence of the tax debt, and applies that test to case ab) as well as aa). But ab) (the other taxpayer ceased without successor with a debt above the threshold) has no 180-day continuity condition, so where that debt never stood continuously for 180 days there is no 180th day, and the case falls under neither the refusal condition nor any other rule.
+
+Second reader: 19. § (2a) a) times the link for both aa) and ab) from the 360th day before 'the 180th day of continuous existence' of the debt, while 19. § (2) a) ab) sets no 180-day continuity condition. One reading computes that day hypothetically from the start of the debt (start minus 181 days) even if the debt never reached 180 days, which keeps ab) working; the other says the day does not exist and the refusal ground cannot be met. Which reading a court would take is a real dispute of interpretation.
+
+Read as written, it favours **business**: a newly registering company whose officer or member was linked to a company that ceased with a debt above the threshold that had stood for less than 180 days could argue that no refusal under ab) is possible. (the second reader left the fault itself unclear)
+
+### 2017. évi CL. törvény az adózás rendjéről, 12. § (1) c); 12. § (2)
+
+`uncovered-case`
+
+> kényszertörlési eljárás esetén a kényszertörlési eljárás kezdő időpontjától a vezető tisztségviselő, vezető tisztségviselő hiányában – ha a kényszertörlési eljárást végelszámolás előzte meg – a volt végelszámoló teljesíti
+> kényszertörlési eljárás esetén a vezető tisztségviselővel vagy a volt végelszámolóval szemben kell megállapítani
+
+First reader: Point c) assigns the tax obligations of a company in compulsory strike-off to its officer, and, if there is none, to the former liquidator only where voluntary liquidation preceded. A company in strike-off with no officer and no preceding voluntary liquidation, a case that plainly arises, falls into neither branch, so no one is named to perform its obligations or to bear the default and procedural fines of (2).
+
+Second reader: 12. § (1) c) and (2) name only the officer or, after a prior voluntary liquidation, the former liquidator, so a company in compulsory strike-off with neither has no named person in this Act; the company itself stays the obligee under 9. §. Whether someone else acts for such a company (for instance its members) depends on the Ctv. rules on compulsory strike-off, which are not in view.
+
+Read as written, it favours **business**: members and former officers of a company struck off without an officer and without prior liquidation face no default or procedural fine under 12. § (2) for its unfiled returns. (the second reader left the fault itself unclear)
+
+### 2017. évi CL. törvény az adózás rendjéről, 104. § (2); 104. § (1)
+
+`uncovered-case`
+
+> a végrehajtási eljáráshoz szükséges megkeresések tekintetében nyolc nap, a kockázatelemzési eljáráshoz, illetve az ellenőrzési eljáráshoz szükséges megkeresések tekintetében tizenöt nap
+> vagy bűnüldözési, nyomozó hatósági tevékenysége végzéséhez, továbbá a pénzügyi információs egységként működő hatóság feladatainak végzéséhez
+
+First reader: Paragraph (1) covers electronic requests for enforcement, risk analysis, audit, criminal investigation and financial intelligence unit purposes, and (2) sets the deadline for answering 'the requests under (1)' by purpose. Requests for criminal investigation or FIU tasks fall into none of the branches of (2), so they have no deadline.
+
+Second reader: 104. § (2) sets deadlines only for enforcement, risk-analysis and audit requests, not for the criminal-investigation and FIU requests that (1) also covers. That may be a gap or a deliberate choice to leave those requests to the criminal procedure and anti-money-laundering laws, which are not in view.
+
+Read as written, it favours **business**: a bank or payment institution answering a criminal-investigation or FIU request through this channel is bound by no deadline under 104. § (2). (the second reader left the fault itself unclear)
+
+### 2017. évi CL. törvény az adózás rendjéről, 272. § (1); 272. § (2)
+
+`conflicting-figures`
+
+> a levont forrásadóból átutalt 75% adó fogadására
+> az átutalt adót 25%-kal kiegészített összegben
+
+First reader: Paragraph (1) says the source state transfers 75% of the withheld tax, and (2) has the authority credit 'the transferred tax supplemented by 25%'. The 75 and 25 are plainly meant to make up the whole withheld tax, but the words apply the 25% to the transferred amount, which gives 75% x 1.25 = 93.75% of the withheld tax rather than 100%.
+
+Second reader: 272. § (1) speaks of the '75% adó' transferred out of the withheld source tax, and (2) credits 'az átutalt adót 25%-kal kiegészített összegben' without naming the base of the 25%. Read against (1), the 25% can be taken as 25% of the withheld tax (giving 100%), which is an ordinary reading in context; read with the transferred amount as base it gives 93.75%, so the result depends on an interpretive choice the text does not settle.
+
+Read as written, it favours **state**: Under the base-on-the-transfer reading the authority credits the private beneficial owner only 93.75% of the tax withheld abroad, so the treasury keeps 6.25% of it. (the second reader left the fault itself unclear)
+
+## Confirmed, the meaning is still clear (371)
 
 ### 2010. évi CXXX. törvény a jogalkotásról, 16/A. § (3); 16/A. § (3) c)
 
@@ -2072,3 +2581,2417 @@ Second reader: 631. § (1) 10. cites the representative actions directive as '20
 First reader: Every other non-final item of the enumeration in 631. § (2) ends with a comma before the next item; points 4, 8, 13 and 14 end with no punctuation although further items follow. The list's punctuation is broken, the meaning is unaffected.
 
 Second reader: In 631. § (2), points 4, 8, 13 and 14 end with no comma although further items follow, while every other non-final point ends with a comma and point 15 carries the common predicate 'végrehajtását szolgálja'. Punctuation slip only.
+
+### 1990. évi XCIII. törvény az illetékekről, 5. § (1) t)
+
+`wording-slip`
+
+> 2015. évi CCXIV. törvény szerinti Kárrendezési Alap.
+
+First reader: Point t) of 5. § (1) ends with a full stop, as if it closed the list, but point u) follows it. The punctuation is wrong; the meaning is clear.
+
+Second reader: 5. § (1) t) ends with a full stop while u) (HUN-REN) follows it; the earlier points end with commas. Point u) was evidently appended without fixing the punctuation of t); the list remains clear.
+
+Read as written, it favours **nobody**: The stray full stop cannot be used to cut u) out of the list, since u) plainly continues it.
+
+### 1990. évi XCIII. törvény az illetékekről, 16. § (1) j)
+
+`wording-slip`
+
+> az örökhagyó testvére által megszerzett örökrész.
+
+First reader: Point j) of 16. § (1) ends with a full stop although point k) follows, and k), the last point, ends with a semicolon. The punctuation of the list is reversed; the meaning is clear.
+
+Second reader: 16. § (1) j) ends with a full stop and k), the last point, ends with a semicolon, the reverse of the list's pattern (a) to i) end with semicolons). The meaning of the exemptions is unaffected.
+
+Read as written, it favours **nobody**: No one could argue k) falls outside the list because of the punctuation.
+
+### 1990. évi XCIII. törvény az illetékekről, 17. § (1) x)
+
+`wording-slip`
+
+> szerinti ingyenes átruházáson alapuló tulajdonszerzés.
+
+First reader: Point x) of 17. § (1) ends with a full stop, as if it closed the list, but points z) and zs) follow. The punctuation is wrong; the meaning is clear.
+
+Second reader: 17. § (1) x) ends with a full stop while z) and zs) follow, and zs) also ends with a full stop. The punctuation is inconsistent but the list is plainly one list.
+
+Read as written, it favours **nobody**: The full stop after x) gives no one a credible argument that z) and zs) are not exemptions.
+
+### 1990. évi XCIII. törvény az illetékekről, 17. § (1a) d)
+
+`wording-slip`
+
+> a dolgozói üzletrészként, dolgozói részvényként személyi jövedelemadót nem viselő módon a társas vállalkozástól megszerzett üzletrész, részvény.
+
+First reader: Point d) of 17. § (1a) ends with a full stop, as if it closed the list, but point e) follows. The punctuation is wrong; the meaning is clear.
+
+Second reader: 17. § (1a) d) ends with a full stop while e) follows (a) to c) end with commas). Point e) was appended later without adjusting d); the exemption in e) is clear, and 17. § (5) applies it by reference.
+
+Read as written, it favours **nobody**: Point e) is applied by 17. § (5), so nobody can rely on the punctuation to exclude it.
+
+### 1990. évi XCIII. törvény az illetékekről, 26. § (18) a) ae)
+
+`wording-slip`
+
+> földön fennálló a tulajdonjognak, vagyoni értékű jognak
+
+First reader: The article stands after the participle phrase instead of before it: it should read 'a földön fennálló tulajdonjognak'. The meaning is clear.
+
+Second reader: 26. § (18) a) ae) reads 'földön fennálló a tulajdonjognak', with the article misplaced after the participle phrase; correct Hungarian is 'a földön fennálló tulajdonjognak'. The meaning is not in doubt.
+
+Read as written, it favours **nobody**: The misplaced article changes nothing anyone could rely on.
+
+### 1990. évi XCIII. törvény az illetékekről, 26. § (1a) e); 26. § (1a) g)
+
+`wording-slip`
+
+> földhasználat megszerzése, és annak megszüntetésével bekövetkező vagyonszerzés.
+> egyszemélyes korlátolt felelősségű társaság vagy egyéni cég általi megszerzése.
+
+First reader: Points e) and g) of 26. § (1a) end with a full stop, as if each closed the list, but further points (f), and h) and i)) follow them. The punctuation is wrong; the meaning is clear.
+
+Second reader: 26. § (1a) e) ends with a full stop although f) follows, and g) ends with a full stop although h) and i) follow; the other points end with semicolons. Later points were appended without adjusting the punctuation; the exemption list is clear.
+
+Read as written, it favours **nobody**: The full stops give no credible argument that f), h) or i) are outside the exemption list.
+
+### 1990. évi XCIII. törvény az illetékekről, 45. § (1a)
+
+`wording-slip`
+
+> a kisgyermekkel otthon lévők szövetkezete a korlátolt felelősségű társaság
+
+First reader: A comma is missing between two items of the list of exempt entities, so 'a kisgyermekkel otthon lévők szövetkezete' runs straight into 'a korlátolt felelősségű társaság'. The meaning is still clear.
+
+Second reader: 45. § (1a) lists the exempt registrations with commas but has none between 'a kisgyermekkel otthon lévők szövetkezete' and 'a korlátolt felelősségű társaság'. No reading makes the two a single phrase; it is a missing comma.
+
+Read as written, it favours **nobody**: Both entity types are plainly exempt; the missing comma helps or hurts no one.
+
+### 1990. évi XCIII. törvény az illetékekről, 57. § (1) r); 57. § (1) z)
+
+`wording-slip`
+
+> valamint a megelőző távoltartás elrendelésére irányuló nemperes eljárások.
+> valamint 17/A–17/B. §-a szerinti bírósági eljárás.
+
+First reader: Points r) and z) of 57. § (1) end with a full stop, as if each closed the list, but points s) to w) and zs) follow them. The punctuation is wrong; the meaning is clear.
+
+Second reader: 57. § (1) r) and z) end with full stops while s) to w) and zs) follow; the list otherwise mixes semicolons and commas. The exemptions remain clear.
+
+Read as written, it favours **nobody**: Nobody can rely on the full stops to drop the later points from the exemption list.
+
+### 1990. évi XCIII. törvény az illetékekről, 76. § (1)
+
+`wording-slip`
+
+> az járási hivatalnál beszerzett készpénz-átutalási megbízás útján
+
+First reader: The definite article 'az' stands before a word beginning with a consonant; it should be 'a járási hivatalnál'. The meaning is clear.
+
+Second reader: 76. § (1) reads 'az járási hivatalnál'; the article before a consonant-initial word must be 'a', and this is the only such occurrence in the Act, evidently left over from an earlier vowel-initial office name. The meaning is clear.
+
+Read as written, it favours **nobody**: The wrong article changes nothing anyone could rely on.
+
+### 1990. évi XCIII. törvény az illetékekről, 86. § (2)
+
+`wording-slip`
+
+> annak a naptári évének az utolsó napjától számított 5 év elteltével évül el
+
+First reader: 'naptári évének' carries a possessive suffix that has no possessor; it should be 'annak a naptári évnek', as in (1) and (4). The meaning is clear.
+
+Second reader: 86. § (2) reads 'annak a naptári évének az utolsó napjától ... melyben', where the possessive -e has no possessor; (1) and (4) of the same section use the correct 'annak a naptári évnek', and (3) bb) uses 'évének' only where a possessor ('véglegessé válása') precedes it. The limitation rule is clear.
+
+Read as written, it favours **nobody**: The superfluous suffix does not shift the limitation period for anyone.
+
+### 1990. évi XCIII. törvény az illetékekről, 91. § (1a); 91. § (1)
+
+`wrong-reference`
+
+> az átruházó fél az (1) bekezdésben említett nyomtatványon nyilatkozik arról
+> az adóhatóság informatikai rendszerében vagy papíralapon az adó- és vámhatósághoz teszi meg
+
+First reader: 91. § (1a) has the transferor declare 'on the form mentioned in paragraph (1)', but (1) mentions no form: it has the declarations made in the tax authority's IT system or on paper. The reference points at nothing, though the declaration meant is clear enough.
+
+Second reader: 91. § (1a) has the transferor declare 'az (1) bekezdésben említett nyomtatványon', but 91. § (1) speaks only of declarations made in the tax authority's IT system or on paper and mentions no form. A careful reader takes it to mean the declaration made under (1), so the meaning survives.
+
+Read as written, it favours **nobody**: No transferor could avoid the declaration by pointing out that (1) names no form, since the declaration channel of (1) is obvious.
+
+### 1990. évi XCIII. törvény az illetékekről, 99/A. § (1); 99/A. §
+
+`wording-slip`
+
+> kezdeményezett közigazgatási hatósági és bírósági eljárásokban kell alkalmazni
+> valamint módosított 67. § (2) bekezdését a módosítások hatálybalépését követően indult eljárásokban kell alkalmazni
+
+First reader: Two different sections both carry the number 99/A. §, one on the 2010. évi CXXIII. törvény amendments and one on the 2010. évi CXXVI. törvény amendments. A reference to 99/A. § cannot say which is meant; each section's own text is clear.
+
+Second reader: Two consecutive sections carry the number 99/A. §: one (with (1) and (2)) on the 2010. évi CXXIII. törvény amendments, the other on the 2010. évi CXXVI. törvény amendments. Each text is clear on its own, but a citation of '99/A. §' is ambiguous.
+
+Read as written, it favours **nobody**: Both are transitional rules with clear content, so the duplicate number gives no party a usable argument.
+
+### 1990. évi XCIII. törvény az illetékekről, 99/X. §
+
+`wording-slip`
+
+> azokban az illetékügyben kell alkalmazni, melyekben
+
+First reader: The plural demonstrative 'azokban' and relative 'melyekben' frame a singular noun, 'illetékügyben'; it should be 'illetékügyekben'. The meaning is clear.
+
+Second reader: 99/X. § reads 'azokban az illetékügyben ..., melyekben', pairing plural 'azokban' and 'melyekben' with the singular noun; it should be 'illetékügyekben'. The transitional rule is clear.
+
+Read as written, it favours **nobody**: The number mismatch does not change which cases the rule covers.
+
+### 1990. évi XCIII. törvény az illetékekről, 103. § (2) b)
+
+`wording-slip`
+
+> 2201/2003/EK tanácsi rendelet (39, 51. cikk)
+
+First reader: The article numbers are ordinals and each needs its period, as in point c) ("6., 24. és 25. cikk"); here "39" lacks it. The articles meant (39 and 51) are still clear.
+
+Second reader: 103. § (2) b) reads '(39, 51. cikk)'; ordinal numerals written in digits each take a period, as in c) '(6., 24. és 25. cikk)' of the same paragraph, so it should be '39., 51. cikk'. The articles meant are clear.
+
+Read as written, it favours **nobody**: The missing period changes nothing anyone could rely on.
+
+### 1990. évi XCIII. törvény az illetékekről, 2. melléklet
+
+`wording-slip`
+
+> 16. d) a határátlépési igazolvány, kiállítása
+
+First reader: Item IX.16 of Annex 2 puts a comma between the document and its own possessed noun "kiállítása", splitting the phrase "the issue of the border-crossing card". The comma is a leftover with no function; the exempt procedure is still clear.
+
+Second reader: Annex IX. point 16 now reads only 'd) a határátlépési igazolvány, kiállítása', points a) to c) having been repealed; the comma separates the possessor from its own possessed noun, which orthography does not allow, and with a single remaining item there is no list for a closing common predicate. The exempt procedure, issuing the border-crossing card, is clear.
+
+Read as written, it favours **nobody**: The stray comma gives no one a basis to dispute the exemption.
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 4. d)
+
+`wording-slip`
+
+> db) a da) alpontban nem tartozó esetben
+
+First reader: Sub-point db) refers to cases "not belonging in sub-point da)", using the inessive "alpontban" with "tartozó", which requires "a da) alpont alá nem tartozó". The meaning, cases not covered by da), is still clear.
+
+Second reader: 3. § 4. d) db) reads 'a da) alpontban nem tartozó esetben'; 'tartozik' takes the illative or 'alá' ('alpontba/alpont alá tartozó'), so the inessive is wrong Hungarian. The meaning, cases outside da), is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 24.
+
+`wording-slip`
+
+> az adós által a kölcsönnyújtónak (betételhelyezőnek) vagy az igénybe vett kölcsön (elfogadott betét) használatáért
+
+First reader: The definition of interest says the sum paid by the debtor "to the lender, or for the use of the loan"; the "vagy" sets the recipient of the payment against its purpose as if they were alternatives, though both describe the same payment. The intended meaning, what the debtor pays the lender for the use of the loan, is still clear.
+
+Second reader: 3. § 24. defines interest as paid 'a kölcsönnyújtónak (betételhelyezőnek) vagy az igénybe vett kölcsön ... használatáért'; the recipient and the purpose describe one payment, so the 'vagy' is misplaced and read literally would make any payment to the lender interest. The rest of the definition (időarányosan, használatáért, kockázatáért) makes the meaning plain.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 43. b)
+
+`wording-slip`
+
+> álláskeresők támogatásában a szociális igazgatásról és szociális ellátásokról szóló törvény alapján aktív korúak ellátásában részesült
+
+First reader: Point b) names two alternative benefits under two different Acts (job-seekers' support and benefit for persons of active age) with no conjunction or comma between them, so the sentence reads as if the second Act governed the first benefit. The intended "or" is still clear.
+
+Second reader: 3. § 43. b) runs 'álláskeresők támogatásában a szociális igazgatásról ... szóló törvény alapján aktív korúak ellátásában részesült' with no comma or conjunction, so the two benefits under two Acts are fused. The parallel alternatives in a) to c) and the two separate 'törvény alapján' phrases show an 'or' is meant.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 19.; 42.
+
+`wording-slip`
+
+> még nem osztott nyereséget és nem egyesülés vagy szétválás útján jött létre;
+> valamint a mezőgazdasági kisüzemek fejlesztéséhez nyújtandó támogatások;
+
+First reader: Every definition in this list of numbered points ends with a full stop, but definitions 19 and 42 end with a semicolon. A punctuation slip with no effect on meaning.
+
+Second reader: Among the numbered definitions of 3. §, only 19. and 42. end in a semicolon; every other numbered point (e.g. 18., 20., 24., 41.) ends with a full stop. No effect on meaning.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 7. § (1) m)
+
+`wording-slip`
+
+> amelyet egyébként az összevont adólapba kellene beszámítani
+
+First reader: Point m) speaks of income that would otherwise have to be counted into the "összevont adólap" (consolidated tax sheet); the term used throughout the Act is "összevont adóalap" (consolidated tax base). A missing syllable; the meaning is clear.
+
+Second reader: 7. § (1) m) says 'összevont adólapba'; 'adólap' occurs nowhere else in the Act, which everywhere uses 'összevont adóalap'. A dropped syllable, meaning clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 7. § (1) d)
+
+`wording-slip`
+
+> amennyiben azt a társadalmi szervezet, a köztestület az alapszabálya alapján
+
+First reader: Point d) names the provider of the service as "egyesület, köztestület" at its start and again in its closing clause, but its condition refers to "a társadalmi szervezet", a term the point does not otherwise use. The condition plainly means the same association, so this is a leftover term rather than a change of subject.
+
+Second reader: 7. § (1) d) names the provider as 'egyesület, köztestület' at the start and in the closing proviso, but the condition says 'a társadalmi szervezet, a köztestület'. A leftover of the older term; the same association is plainly meant.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 7. § (1) w)
+
+`wording-slip`
+
+> amely nem haladja meg a termék szolgáltatás független féltől történő megszerzésekor
+
+First reader: Earlier in the same point the pair is written "termék, szolgáltatás"; here the comma between "termék" and "szolgáltatás" is missing, so the two nouns run together. The meaning (a product or service) is clear.
+
+Second reader: 7. § (1) w) first writes 'termék, szolgáltatás' and later 'a termék szolgáltatás független féltől történő megszerzésekor' without the comma. Punctuation slip; the pair is clearly meant.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 7. § (1) zs)
+
+`opposite-of-meant`
+
+> szellemi termék gazdasági társaság részére nem vagyoni hozzájárulásként történő szolgáltatása esetén a vagyoni hozzájárulásnak a létesítő okiratban meghatározott értéke
+
+First reader: The condition requires the intellectual product to be supplied to the company "as a non-property contribution" (nem vagyoni hozzájárulásként), yet the amount excluded is "the value of the property contribution" (a vagyoni hozzájárulásnak ... értéke) set in the deed of foundation. The words contradict each other within the point; what is evidently meant is a non-cash property contribution (nem pénzbeli vagyoni hozzájárulás), and read literally the condition excludes exactly the case the second half describes.
+
+Second reader: 7. § (1) zs) conditions the exclusion on supply 'nem vagyoni hozzájárulásként' yet excludes 'a vagyoni hozzájárulásnak a létesítő okiratban meghatározott értéke' at the person 'a vagyoni hozzájárulást teljesítő'; the condition contradicts the rest of the point. The point itself twice describes a property contribution with a deed value, and 61. § (1) uses 'nem pénzbeli hozzájárulás' for the same construction, so a non-cash property contribution is evidently meant and a careful reader recovers it.
+
+Read as written, it favours **nobody**: Literally the exclusion would be empty, which would favour the tax authority, but the point's own second half makes the intended in-kind contribution obvious.
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 12/C. § (8)
+
+`wording-slip`
+
+> vagy az magánszemély által adóhatósági közreműködés nélkül elkészített bevallás
+
+First reader: The definite article before the consonant-initial "magánszemély" must be "a", not "az". A one-letter slip; the meaning is clear.
+
+Second reader: 12/C. § (8) reads 'vagy az magánszemély által'; before a consonant the article is 'a'. One-letter slip.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 20093
+
+`wording-slip`
+
+> ide nem értve a 13. § b) pont szerint esetet
+
+First reader: "szerint esetet" lacks the adjectival suffix: the phrase needs "szerinti esetet" (the case under point b)). The reference also omits the paragraph, since point b) sits in 13. § (1). The case meant is still clear.
+
+Second reader: 12/D. § lead-in reads 'a 13. § b) pont szerint esetet'; the attributive form 'szerinti' is required. 13. § has only a numbered paragraph (1) in force, so the omission of '(1) bekezdés' is a lesser imprecision; the case meant is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 22. § (1)
+
+`wording-slip`
+
+> azzal, hogy az adóévben elszámolt elhatárolt veszteség legfeljebb az elhatárolt veszteség nélkül számított őstermelésből származó jövedelem 50 százalékáig érvényesíthető, az ezt meghaladó költséget (a továbbiakban: elhatárolt veszteség) elhatárolhatja
+
+First reader: The proviso on the 50 percent cap was inserted between "bevétele összegéig" and "az ezt meghaladó költséget", so "ezt" now stands next to the 50 percent of income rather than the revenue it refers to. The proviso also uses "elhatárolt veszteség" before the parenthesis that defines it. The intended rule (costs above revenue may be carried forward) is still recognisable.
+
+Second reader: In 22. § (1) the 50 percent proviso sits between 'bevétele összegéig elszámolhatja' and 'az ezt meghaladó költséget (a továbbiakban: elhatárolt veszteség)', so 'ezt' now follows the 50 percent clause and the proviso uses 'elhatárolt veszteség' before its definition. The structure of (1) and (2)-(5) still makes clear that costs above revenue are carried forward.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 28. § (2)
+
+`wording-slip`
+
+> kivéve, ha a biztosító teljesítése a 1. számú melléklet 6. pont 6.6. alpontja alapján
+
+First reader: Before "1." (read "egy") the article must be "az", as the same unit writes earlier ("az 1. számú mellékletnek"). A one-letter slip.
+
+Second reader: 28. § (2) writes 'a 1. számú melléklet' though '1.' is read 'egy' and needs 'az', as the same paragraph writes 'az 1. számú mellékletnek'. One-letter slip.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 28. § (8) b)
+
+`wording-slip`
+
+> azzal, hogy, elsőként a legrégebben jóváírt összegek kifizetését
+
+First reader: A stray comma follows the conjunction "hogy", splitting it from the clause it introduces. A punctuation slip with no effect on meaning.
+
+Second reader: 28. § (8) b) reads 'azzal, hogy, elsőként'; the comma after 'hogy' separates the conjunction from its clause and is wrong. No effect on meaning.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 44/A. § (3); 44/A. § (1) b) ba)
+
+`wrong-reference`
+
+> az önkéntes kölcsönös biztosítópénztár az (1) bekezdés ca) pontjában említett lekötött összegnek a lekötéstől számított 24 hónap eltelte előtti feltöréséről
+> összeg 10 százaléka a lekötés adóévében
+
+First reader: Paragraph (3) makes the fund report the breaking, before 24 months, of the locked-up sum "mentioned in point ca) of paragraph (1)", but paragraph (1) has only points a) and b), and the locked-up sum is in sub-point ba), as paragraph (4) correctly cites. The reference names a point that does not exist (and the same sentence repeats its subject, "az önkéntes kölcsönös biztosítópénztár").
+
+Second reader: 44/A. § (3) cites 'az (1) bekezdés ca) pontjában említett lekötött összeg', but (1) has only a) and b), and the 24-month lock-up is in (1) b) ba), as (4) cites correctly; the sentence also repeats its subject. The kind is a wrong reference, not conflicting figures, and since ba) is the only locked-up sum in (1) any reader identifies the intended target.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 44/A. § (2)
+
+`wording-slip`
+
+> A pénztár végelszámolása, felszámolása, tevékenységének felfüggesztésének esetén
+
+First reader: "felfüggesztésének esetén" stacks two possessive suffixes; the phrase needs "felfüggesztése esetén", matching the other nouns in the list. The meaning (in case of the suspension of its activity) is clear.
+
+Second reader: 44/A. § (2) reads 'tevékenységének felfüggesztésének esetén', a double possessive; 'felfüggesztése esetén' is required, matching 'végelszámolása, felszámolása'. Meaning clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 13822; 33. §
+
+`wrong-reference`
+
+> a 32–33. § rendelkezéseinek figyelembevételével kell meghatározni
+
+First reader: 31. § says the tax on the consolidated base is set from the computed tax taking 32. § and 33. § into account, but 33. § is repealed and has no words in this piece. The range reaches a section that no longer exists; only 32. § is left to apply.
+
+Second reader: 31. § says the tax is set 'a 32–33. § rendelkezéseinek figyelembevételével', but 33. § has no text in force; only 32. § remains. A stale reference left after repeal, harmless because the repealed section contains nothing to apply.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 29/A. § (3) d)
+
+`wording-slip`
+
+> a rokkantsági járadékban részesülő magánszemély a c)–d) pont szerinti esetben azzal, hogy
+
+First reader: Point d) runs the item "a rokkantsági járadékban részesülő magánszemély" straight into a proviso that governs both c) and d), with no punctuation between them, so the proviso reads as part of item d). The meaning (one of the household members chosen by them counts as entitled in the cases of c) and d)) is still clear.
+
+Second reader: 29/A. § (3) d) runs 'a rokkantsági járadékban részesülő magánszemély a c)–d) pont szerinti esetben azzal, hogy' with no separator, so the common closing proviso reads as part of d); elsewhere (e.g. 3. § 43. c)) such a closing proviso is at least set off by a comma. The self-reference to 'c)–d)' shows it governs both points.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 44/D. § (2); 44/D. § (3)
+
+`wording-slip`
+
+> Ha a magánszemély adóalapja adójának az adókedvezmények levonása után fennmaradó része
+> a magánszemély összevont adóalapja adójának az adókedvezmények levonása után fennmaradó részét megváltoztatja
+
+First reader: Paragraph (2) speaks of the tax on the person's 'adóalapja' left after the tax credits, while paragraph (3) of the same section, and 44/E, name the same quantity as the tax on the 'összevont adóalapja'. The word 'összevont' is missing in (2); the context shows the same consolidated-base figure is meant.
+
+Second reader: 44/D. § (2) says 'a magánszemély adóalapja adójának', while (3) of the same section, 44/A. § (1) and 44/E. § (1) all say 'összevont adóalapja adójának'. Since 44/A-44/C already limit each transfer to the consolidated-base tax, the missing 'összevont' changes nothing.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 49/B. § (12); 49/B. § (6) d)
+
+`wording-slip`
+
+> ha a cserére visszaadott tárgyi eszközre, szellemi termékre az egyéni vállalkozó a kisvállalkozási kedvezményt érvényesítette
+> (a továbbiakban: kisvállalkozói kedvezmény)
+
+First reader: The allowance defined in (6) d) is the 'kisvállalkozói kedvezmény', and (12) is about that allowance, but the exclusion for assets received in exchange under warranty speaks of the 'kisvállalkozási kedvezmény', a name the section never defines. The context shows the kisvállalkozói kedvezmény is meant.
+
+Second reader: 49/B. § (12) refers to 'a kisvállalkozási kedvezményt', a name used nowhere else in the Act, while (6) d) defines 'kisvállalkozói kedvezmény' and (12) itself is about that allowance in its other sentences. The intended allowance is obvious from (12)'s own first sentences.
+
+Read as written, it favours **nobody**: A sole trader could argue the warranty-replacement bar never bites because no 'kisvállalkozási kedvezmény' exists, but no official would accept that given (12)'s own wording.
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 49/B. § (8) b)
+
+`wording-slip`
+
+> ha az (1)–(5) bekezdés rendelkezései szerint megállapított bevételnek a 4. és 11. számú melléklet szerint elszámolt költséget nem haladja meg
+
+First reader: The subject 'bevételnek' is in the dative, which leaves 'nem haladja meg' without a proper subject; it should read 'bevétel'. The meaning, revenue not exceeding the costs, is still clear.
+
+Second reader: 49/B. § (8) b) reads 'ha ... bevételnek a ... költséget nem haladja meg, vagy a meghaladó része nem éri el'; the dative 'bevételnek' belongs to the second alternative ('a bevételnek a meghaladó része') and leaves the first without a subject. The meaning, revenue not exceeding cost, is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 49/B. § (19) a)
+
+`wording-slip`
+
+> az adóév napjainak (a tevékenységet megkezdő, illetőleg megszüntető egyéni vállalkozó esetében az adóévben fennálló tevékenység naptári napjainak számával történő elosztásával két tizedesre kerekítve
+
+First reader: The parenthesis opened before 'a tevékenységet megkezdő' is never closed, so the closing words 'számával történő elosztásával' fall inside it. The intended reading, dividing by the number of days in the year or of the activity, is still clear.
+
+Second reader: 49/B. § (19) a) opens a parenthesis before 'a tevékenységet megkezdő' and never closes it. The divisor (days of the year, or of activity for starters and closers) is still clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 49/B. § (17); 57. § (2) e)
+
+`wording-slip`
+
+> A kisvállalkozói kedvezmény és a kis- és középvállalkozások adókedvezménye szempontjából
+> kisvállalkozások adókedvezményével kapcsolatban keletkezett adófizetési kötelezettségét
+
+First reader: Paragraph (17) names a 'kis- és középvállalkozások adókedvezménye', while everywhere else in this piece the allowance under annex 13 is called the 'kisvállalkozások adókedvezménye'. The headcount rule plainly means that allowance.
+
+Second reader: 49/B. § (17) says 'a kis- és középvállalkozások adókedvezménye', whereas 49. §, 49/A. §, 49/B. § (9), 54. § (3) and 57. § name the annex 13 allowance 'kisvállalkozások adókedvezménye'. The same allowance is plainly meant.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 53. § (2) a)
+
+`wording-slip`
+
+> mezőgazdasági, erdőgazdálkodási, (ÖVTJ’24 01, 02) bányászati (ÖVTJ’24 05-től 09-ig) tevékenység
+
+First reader: The comma stands before the code bracket instead of after it, so the codes 01, 02 attach to 'bányászati' rather than to agriculture and forestry. The other items show the pattern of activity followed by its own codes, so the meaning is clear.
+
+Second reader: 53. § (2) a) reads 'mezőgazdasági, erdőgazdálkodási, (ÖVTJ’24 01, 02) bányászati'; the comma belongs after the code bracket, as the pattern of the other items (activity followed by its code) shows. Meaning clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 62. § (4); 62. § (4) 5.
+
+`conflicting-figures`
+
+> ha az átruházás a megszerzés évében vagy az azt követő öt évben történik
+> 0 százaléka a megszerzés évét követő ötödik és további évben
+
+First reader: The lead-in of 62. § (4) limits the sliding scale to transfers in the year of acquisition or the five following years, yet item 5 sets 0 percent for the fifth 'and further' years. A transfer in the sixth or a later year falls outside the lead-in, so (4) does not apply to it and the income stays the full amount computed under (1)–(3), against the 0 percent item 5 names for it.
+
+Second reader: 62. § (4) applies only 'ha az átruházás a megszerzés évében vagy az azt követő öt évben történik', yet its item 5 sets 0 percent for 'a megszerzés évét követő ötödik és további évben', so the 'további' years fall outside the lead-in. Item 5 states the intended outcome expressly, so a careful reader recovers that sales after the fifth year carry no income.
+
+Read as written, it favours **nobody**: Literally the tax authority could tax the full gain on a sale in the sixth or a later year, but item 5's express 0 percent makes that reading untenable.
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 63. § (8); 63. § (8) b); 63. § (8) c)
+
+`wrong-reference`
+
+> A 60. § (1) bekezdését és a 61. § (1)–(2) bekezdését az olyan ingatlanlízing-ügylet esetében
+> a 62. § (2) bekezdés alkalmazásában megszerzésre fordított összegnek minősül
+
+First reader: The lead-in of 63. § (8) says it modifies 60. § (1) and 61. § (1)–(2), but its points b) and c) modify the cost rules of 62. § (1) and (2); 61. § (1)–(2) define revenue and none of the points touches them. The reference to 61. § cannot be the one meant; 62. § is.
+
+Second reader: 63. § (8) says it modifies 60. § (1) and 61. § (1)–(2), but its points b) and c) expressly modify 62. § (1) a) and 62. § (2), and no point touches the revenue rules of 61. § (1)–(2). Because the points name their targets, the lead-in's error does not obscure the rule.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 62. § (2) d)
+
+`wording-slip`
+
+> helyi önkormányzattól vásárolt lakás estében
+
+First reader: 'estében' is a misspelling of 'esetében'; the meaning is clear.
+
+Second reader: 62. § (2) d) reads 'lakás estében'; the word is 'esetében'. Misspelling, meaning clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 65. § (7); 65. § (8) b)
+
+`wording-slip`
+
+> abból az (6) bekezdés rendelkezésének végrehajtásához
+> az (6) bekezdés szerint milyen összegű levonás történt
+> az értékpapír megszerzésre fordított értékeként
+
+First reader: The article before '(6)' (read 'hat') should be 'a', not 'az', in both units, and 'megszerzésre' should be 'megszerzésére' to match the possessive form used throughout the section. The meaning is clear.
+
+Second reader: 65. § (7) and (8) b) write 'az (6) bekezdés'; '(6)' is read 'hat' and takes 'a'. The second claim fails: 'az értékpapír megszerzésre fordított értéke' is grammatical, with 'az értékpapír' as possessor of 'értéke' and 'megszerzésre fordított' as an attribute, matching the Act's term 'megszerzésre fordított összeg'.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 67. § (9) c) cc)
+
+`wording-slip`
+
+> a nyugdíj-előtakarékossági számla megszűntetése nélkül rendelkezik adóköteles kifizetésről
+
+First reader: 'megszűntetése' is a misspelling of 'megszüntetése' (termination), the form 67/B. § (10) a) uses ('megszünteti'). The meaning is clear.
+
+Second reader: 67. § (9) c) cc) writes 'megszűntetése'; the correct verb is 'megszüntet', the form used everywhere else in the Act (e.g. 'megszünteti', 'megszüntetése'). Misspelling, meaning clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 71. § (1b)
+
+`wording-slip`
+
+> a 70. § (8b) bekezdésben meghatározott lakáscélú keretösszeget meg nem haladó része
+
+First reader: The sentence says the 'része' (part) not exceeding the housing frame is a fringe benefit, but names no noun whose part it is; the support ('támogatás') is missing before 'része'. The meaning is clear.
+
+Second reader: 71. § (1b) ends 'lakáscélú hitel törlesztéséhez adott, a ... keretösszeget meg nem haladó része', leaving 'része' without a possessor noun (the support). The 'lakhatási támogatás címén' earlier in the sentence makes the meaning clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 72. § (2); 72. § (4) d)
+
+`wording-slip`
+
+> az osztalékadóelőleg alapján keletkező kamatkedvezményből származó jövedelmet
+> az osztalékelőlegnek az a része
+
+First reader: The interest benefit arises on an interim dividend (osztalékelőleg), as the same sentence's opening and (4) d) show, but the text says 'osztalékadóelőleg', an advance of dividend tax. The meaning is clear from the context.
+
+Second reader: 72. § (2) speaks of interest benefit arising 'az osztalékadóelőleg alapján', but the same sentence opens with 'osztalékelőleg kifizetésének adóévére' and 72. § (4) d) treats the osztalékelőleg itself as the claim. The sentence only fixes the date of determination, so the slip does not change the amount.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 73. § (4); 73. § (5)
+
+`wording-slip`
+
+> akinek a termőföld bérbeadásból származó jövedelme kizárólag kifizetőtől származik
+> Ha a magánszemélynek termőföld bérbeadásból olyan bevétele
+
+First reader: 'bérbeadásból' lacks the possessive suffix and should read 'bérbeadásából', as elsewhere in 73. §. The meaning is clear.
+
+Second reader: 73. § (4) and (5) write 'termőföld bérbeadásból', while (4) itself also writes 'a termőföld bérbeadásából'; without the possessive suffix (or a compound 'termőföld-bérbeadásból') the phrase is wrong. Meaning clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 77/C. § (1c)
+
+`wording-slip`
+
+> az (1a) bekezdésben foglalt feltételeknek az programban részt vevő kapcsolt vállalkozás
+
+First reader: The definite article before a consonant-initial word must be "a", so "az programban" should read "a programban". The meaning is still clear.
+
+Second reader: 77/C. § (1c) reads 'az programban részt vevő'; before a consonant the article is 'a'. One-letter slip.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 77/C. § (4)
+
+`wording-slip`
+
+> kedvezményezett magánszemély nevéről, adóazonosító számáról és levelezései címéről
+
+First reader: "levelezései címéről" is a misspelling of "levelezési címéről", the form used for the same data item elsewhere in the same paragraph and in (2). The meaning is still clear.
+
+Second reader: 77/C. § (4) reads "levelezései címéről", while the same paragraph ("levelezési címéről" for the organiser) and 77/C. § (2) use "levelezési cím"; "levelezései" is not a correct form of the adjective. The data item meant is obvious.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 77/A. § (9) b) bb)
+
+`wording-slip`
+
+> tanácsi irányelvben felsorolt jogi formában működik, és az említett irányelvekben meghatározott adó alanya
+
+First reader: The point names one directive in the singular ("irányelvben") and then refers back to it as "az említett irányelvekben" in the plural, although only one directive has been mentioned. The meaning is still clear.
+
+Second reader: 77/A. § (9) b) bb) names a single directive ("tanácsi irányelvben") and then refers back to "az említett irányelvekben" in the plural; nothing else in b) mentions a second directive. The reference is plainly to the one merger directive.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 77/A. § (2) k)
+
+`wording-slip`
+
+> szövetkezet részére történő átruházása ellenében részjegyet szerez a szövetkezetben.
+
+First reader: Point k) closes with a full stop, as if it ended the enumeration, yet points l) and m) follow in the same list of alternatives introduced by "ha a magánszemély"; the other points end with a semicolon. The meaning is still clear.
+
+Second reader: 77/A. § (2) k) ends with a full stop although l) and m) follow as further alternatives under the same opening "ha a magánszemély" (l) also ends with a full stop, a) to j) with semicolons). The punctuation is irregular, but the opening words make every point an alternative, so nothing turns on it.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 84/G. § (3) b)
+
+`wording-slip`
+
+> (így különösen az eseti, a rendkívüli, a soron kívül díj)
+
+First reader: "a soron kívül díj" uses the adverb where the adjective is needed; it should read "a soron kívüli díj", parallel to "az eseti" and "a rendkívüli". The meaning is still clear.
+
+Second reader: 84/G. § (3) b) lists "az eseti, a rendkívüli, a soron kívül díj"; the adverb "soron kívül" cannot stand as an attribute of "díj", the adjective "soron kívüli" is required. The examples of extra premiums are clear regardless.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 83. § (11)
+
+`wording-slip`
+
+> a közjegyzői irodára, a közjegyzőre, illetve a közjegyző iroda tagjára is alkalmazni kell
+
+First reader: The same sentence names "a közjegyzői irodára" and then its member as "a közjegyző iroda tagjára", dropping the adjectival suffix; it should read "a közjegyzői iroda tagjára". The meaning is still clear.
+
+Second reader: 83. § (11) writes "a közjegyzői irodára" and then "a közjegyző iroda tagjára" in the same sentence, parallel to "végrehajtói iroda tagjára" and "ügyvédi iroda tagjára"; the adjectival "-i" is missing. The intended entity is obvious.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 84. § (4)
+
+`wording-slip`
+
+> 13. számú melléklet 12. pont b) alpontja a az Európai Unió működéséről
+
+First reader: The text repeats the definite article as "a az" before "Európai Unió"; one of the two articles is superfluous. The meaning is still clear.
+
+Second reader: 84. § (4) reads "12. pont b) alpontja a az Európai Unió működéséről szóló szerződés"; Hungarian does not stack two articles, one article serves the whole attributive phrase (compare 84/G. § (5a) "e törvénynek az adózással összefüggő ... törvénnyel megállapított 8. §-át"). Harmless doubling.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, a)
+
+`wording-slip`
+
+> a 3. §-nak a az egyes gazdasági és pénzügyi tárgyú törvények
+
+First reader: The text repeats the definite article as "a az" before the title of the amending Act; one article is superfluous. The meaning is still clear.
+
+Second reader: 84/K. § a) reads "a 3. §-nak a az egyes gazdasági és pénzügyi tárgyú törvények ... módosított 17. pontja"; the Act's own pattern (84/G. § (5a)) uses a single article before the inserted Act title. The doubled article is a slip with no effect on meaning.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 84/A. § (4) e) eb)
+
+`wording-slip`
+
+> azzal, hogy e bekezdése rendelkezésének alkalmazása esetén
+
+First reader: "e bekezdése" carries a stray possessive suffix; the self-reference used elsewhere in the paragraph is "e bekezdés rendelkezésének". The meaning is still clear.
+
+Second reader: 84/A. § (4) e) eb) writes "e bekezdése rendelkezésének"; with the demonstrative "e" the possessive suffix has no possessor, and the correct self-reference is "e bekezdés rendelkezésének". The reference to the paragraph itself is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 84/Y. § (5)
+
+`wording-slip`
+
+> az elismert munkavállalói értékpapír-juttatási programok nyilvántartásában szereplő munkáltatói értékpapír-juttatási programok keretében
+
+First reader: The sentence names the register of "munkavállalói értékpapír-juttatási programok" and then calls the programs in it "munkáltatói értékpapír-juttatási programok", a term not used for them anywhere else; the same programs are meant. The meaning is still clear.
+
+Second reader: 84/Y. § (5) speaks of the register of "elismert munkavállalói értékpapír-juttatási programok" and then of "munkáltatói értékpapír-juttatási programok" in that register; 84/Y. § (4) and 77/C. § only know the "munkavállalói" programme. Only the registered programmes can be meant, so the variant label does not change the scope.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 89. § (7)
+
+`wording-slip`
+
+> E törvények az egyes adótörvények és más kapcsolódó törvények
+
+First reader: The paragraph opens with "E törvények" where the parallel paragraphs read "E törvénynek"; the plural nominative makes no grammatical sense here. The meaning is still clear.
+
+Second reader: 89. § (7) opens "E törvények az egyes adótörvények ... törvénnyel megállapított 13. számú melléklet 9. pontja"; the possessor needs "E törvénynek" (the singular dative-genitive used in the Act's other transitional paragraphs), and a plural nominative has no place in the sentence. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 89. § (8)
+
+`wording-slip`
+
+> módosításáról szóló 2016. LXVI. törvénnyel megállapított
+
+First reader: The citation of the amending Act omits "évi": it should read "2016. évi LXVI. törvénnyel", as in every other paragraph of the section. The meaning is still clear.
+
+Second reader: 89. § (8) cites "2016. LXVI. törvénnyel" without "évi", while (7) cites the same Act correctly as "2016. évi LXVI. törvénnyel". The Act meant is unambiguous.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 1. számú melléklet 1.10.
+
+`wording-slip`
+
+> a menedékjogról szóló törvény végrehajtásról szóló kormányrendeletben
+
+First reader: The title of the decree is garbled: "a menedékjogról szóló törvény végrehajtásról" lacks the possessive and should read "végrehajtásáról". The meaning is still clear.
+
+Second reader: Annex 1 point 1.10 reads "a menedékjogról szóló törvény végrehajtásról szóló kormányrendeletben"; the possessive construction requires "végrehajtásáról". The decree meant is identifiable.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 1. számú melléklet 6.7.
+
+`opposite-of-meant`
+
+> (kivéve, ha e törvény ettől eltérően nem rendelkezik)
+
+First reader: The proviso of 6.7 sets the rule aside "kivéve, ha e törvény ettől eltérően nem rendelkezik", that is, except where the Act does not provide otherwise. With the double negation the rule is excluded in the ordinary case where no other provision departs from it. The surrounding drafting formula ("ha e törvény eltérően nem rendelkezik") shows the meaning is the reverse: the rule applies unless the Act provides otherwise.
+
+Second reader: Annex 1 point 6.7 says "(kivéve, ha e törvény ettől eltérően nem rendelkezik)", which taken literally excludes the rule exactly when no other provision departs from it; it is a contamination of "hacsak ... nem" and "kivéve, ha ... eltérően rendelkezik", not a recognised expletive negation. Since a rule that applied only where the Act said otherwise would be meaningless, every official reads it as "unless the Act provides otherwise".
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 1. számú melléklet 4.38.
+
+`wording-slip`
+
+> ágazati szakmai kutatási és tudományos tevékenység támogatásának elősegítésért
+
+First reader: "támogatásának elősegítésért" lacks the possessive suffix; it should read "elősegítéséért". The meaning is still clear.
+
+Second reader: Annex 1 point 4.38 reads "tevékenység támogatásának elősegítésért"; the possessive construction needs "elősegítéséért". The purpose of the scholarship is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 1. számú melléklet 4.48.
+
+`wording-slip`
+
+> e tevékenységéből származó jövedelmének az éves minimálbér felét meg nem haladó rész;
+
+First reader: The possessive construction "jövedelmének ... rész" is broken; it should read "része", as in the parallel 4.26 ("jövedelmének az éves minimálbér felét meg nem haladó része"). The meaning is still clear.
+
+Second reader: Annex 1 point 4.48 reads "jövedelmének az éves minimálbér felét meg nem haladó rész;" where the genitive "jövedelmének" requires the possessed form "része". The exempt amount is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 1. számú melléklet
+
+`wording-slip`
+
+> az alapítvány céljainak megvalósítása érdekében adott juttatás.
+
+First reader: Point b) of 3.8 ends with a full stop, as if it closed the list, yet point c) follows as a further item of the same enumeration; a) ends with a semicolon. The meaning is still clear.
+
+Second reader: Annex 1 point 3.8 b) ends with a full stop although c) follows as a further item under the same opening "a köztársasági elnök által alapított" (a) and c) end with semicolons). Pure punctuation; the list is clearly three alternatives.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 1. számú melléklet 8.47.
+
+`wording-slip`
+
+> a jövedéki adóról szóló 2016. évi LXVIII. évi törvény
+
+First reader: The citation repeats "évi" after the Act number ("2016. évi LXVIII. évi törvény"); the correct form is "2016. évi LXVIII. törvény". The meaning is still clear.
+
+Second reader: Annex 1 point 8.47 cites "a jövedéki adóról szóló 2016. évi LXVIII. évi törvény" with a second "évi" after the number. The Act cited is unambiguous.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 1. számú melléklet 7.26.
+
+`wording-slip`
+
+> valamint a magánalapítvány vagyon
+
+First reader: "a magánalapítvány vagyon" lacks the adjectival suffix; the term used for the foundation's assets is "magánalapítványi vagyon". The meaning is still clear.
+
+Second reader: Annex 1 point 7.26 reads "a magánalapítvány vagyon"; two nouns side by side need either the adjective "magánalapítványi vagyon" (used in 105. § (3) and 65/C. § (11)) or a possessive "vagyona". The foundation's assets are clearly meant.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 5. számú melléklet 3. 3.3. f)
+
+`wording-slip`
+
+> a vállalkozói jövedelem szerinti adózás alkalmazó egyéni vállalkozó esetében
+
+First reader: The object of 'alkalmazó' lacks its accusative ending: it should read 'adózást alkalmazó'. The meaning (an individual entrepreneur who applies entrepreneurial-income taxation) is still clear.
+
+Second reader: Annex 5 I.3.3 f) reads "a vállalkozói jövedelem szerinti adózás alkalmazó egyéni vállalkozó"; the object of "alkalmazó" needs the accusative "adózást", as in I.5.1 a) ("vállalkozói jövedelem szerinti adózást"). Meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 5. számú melléklet 4. 4.1. a); 5. számú melléklet 5. 5.1. b)
+
+`wording-slip`
+
+> az általános forgalmi levonására nem jogosult
+> az általános forgalmi levonására nem jogosult
+
+First reader: Both conditions speak of 'az általános forgalmi levonása', dropping the noun 'adó': the deduction meant is that of the value added tax ('általános forgalmi adó levonása'). The meaning is clear from context.
+
+Second reader: Annex 5 I.4.1 a) and I.5.1 b) both read "az általános forgalmi levonására", dropping "adó"; "általános forgalmi" is an adjective with nothing to qualify. Only the VAT deduction can be meant.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 5. számú melléklet 2.
+
+`wording-slip`
+
+> a szolgálatásteljesítésből származó, általános forgalmi adót is tartalmazó tartozást
+
+First reader: 'szolgálatásteljesítésből' is a misspelling of 'szolgáltatásteljesítésből' (supply of services), the word used in the parallel rule for receivables in II.1. The meaning is clear.
+
+Second reader: Annex 5 II.2 reads "szolgálatásteljesítésből", a misspelling of "szolgáltatásteljesítésből", which II.1 uses for the parallel receivables. Meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 5. számú melléklet 5. d)
+
+`wording-slip`
+
+> a jog átruházásra tekintettel megszerzett bevétel
+
+First reader: The possessive construction is broken: 'a jog átruházásra' should be 'a jog átruházására' (income received in respect of the transfer of the right). The meaning is still clear.
+
+Second reader: Annex 5 II.5 d) lists "a jog átruházásra tekintettel megszerzett bevétel"; with "a jog" as possessor the noun must be "átruházására" (the list's own preceding item says "a jog átruházásának"). Meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 5. számú melléklet 13.
+
+`conflicting-figures`
+
+> 200 ezer forintnál alacsonyabb értékű használatba vett tárgyi eszközök
+> a 200 ezer forintnál nem magasabb értékű használatba vett tárgyi eszközöket az áfát tartalmazó beszerzési ár 50 százalékos értékén
+
+First reader: The inventory grouping lists assets in use worth less than 200 thousand forints, while the valuation rules in the same unit cover assets in use worth not more than 200 thousand forints. An asset worth exactly 200 thousand forints is to be valued in the inventory but belongs to none of the listed groups.
+
+Second reader: Annex 5 II.13 groups the inventory under "200 ezer forintnál alacsonyabb értékű használatba vett tárgyi eszközök" but values "a 200 ezer forintnál nem magasabb értékű használatba vett tárgyi eszközöket"; the expensing threshold in Annex 11 ("ha az a 200 ezer forintot nem haladja meg") and the cessation rule in Annex 10 ("200 ezer forintot meg nem haladó") are inclusive, so an asset of exactly 200 000 Ft is outside the grouping but inside the valuation. The valuation sentence and the cessation rule make clear it is to be inventoried, so no one could rely on the gap.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 5. számú melléklet 10.
+
+`wording-slip`
+
+> A magánszemély az 200 ezer forintot meg nem haladó készlet selejtezéséről
+
+First reader: The definite article before the figure 200 (read 'kétszáz') should be 'a', not 'az'; the same 'az 200' recurs elsewhere in this annex. The meaning is unaffected.
+
+Second reader: Annex 5 II.10 (and II.4, III) writes "az 200 ezer forint"; the article before a numeral follows its pronunciation ("kétszáz"), so "a 200" is required, as II.13 has it. No effect on meaning.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 6. számú melléklet 7.
+
+`wording-slip`
+
+> a költségeket fel kell osztani 2. pontban meghatározottak szerint
+
+First reader: The definite article before the reference is missing ('a 2. pontban'), as it appears in the parallel point 5 ('a 2. pontban meghatározottak szerint'). The meaning is clear.
+
+Second reader: Annex 6 point 7 reads "fel kell osztani 2. pontban meghatározottak szerint"; a numbered unit reference in running text takes the article ("a 2. pontban"), as the Act writes it everywhere else. Meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 11. számú melléklet
+
+`wording-slip`
+
+> annak a földterületnek az értékét, amelyekhez a vállalkozó vásárlás útján jutott
+
+First reader: The relative pronoun is plural ('amelyekhez') while its antecedent is singular ('annak a földterületnek'); it should be 'amelyhez'. The meaning is clear.
+
+Second reader: The Földterület entry reads "annak a földterületnek az értékét, amelyekhez a vállalkozó vásárlás útján jutott"; the singular correlative "annak a földterületnek" requires the singular relative "amelyhez". Meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 11. számú melléklet; 11. számú melléklet
+
+`wording-slip`
+
+> f) Nem anyagi javak
+> f) Az egyéni vállalkozó a következő tárgyi eszközök értékcsökkenési leírásának meghatározása érdekében
+
+First reader: Within point 3 of chapter II, after e) the lettering gives two separate subpoints both marked f): one on intangible assets and one on tangible assets written off over their expected years of use (with fa)–fe)). A reference to 'point 3 f)' cannot tell which of the two is meant.
+
+Second reader: Annex 11 II.3 has two consecutive subpoints both lettered f) ("Nem anyagi javak" and the tangible assets with fa) to fe)), after e) and before point 4. It is a lettering error rather than conflicting figures; a reference to "3. pont f)" would be ambiguous, but the subpoints' own contents keep each rule clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 11. számú melléklet 5.
+
+`wrong-reference`
+
+> a II. fejezetben említett nyilvántartás vezetése mellett
+> a hivatkozott pontban meghatározott átalány címén egyébként elszámolt költség ezzel az összeggel növelhető
+
+First reader: Point III.5 refers back to 'the point referred to' for the lump-sum depreciation, but the unit has cited only chapter II as a whole, not any point; the lump sum is in II.4 a). The cross-reference points at no point, though the intended target is recoverable from context.
+
+Second reader: Annex 11 III.5 refers to "a hivatkozott pontban meghatározott átalány" though the unit has cited only "a II. fejezet" (and "az 1. pont", which defines no lump sum). The only lump-sum depreciation in chapter II is II.4 a), so the target is recoverable without doubt.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 11. számú melléklet 11.
+
+`wording-slip`
+
+> a Tbj. szerint megállapodás alapján fizetett egészségügyi szolgáltatás biztosítására kötött megállapodás alapján fizetett járulék
+
+First reader: The phrase 'megállapodás alapján fizetett' is doubled: the contribution is described as paid under an agreement for health services concluded under an agreement and paid. The meaning (contribution paid under a health-service agreement) is clear.
+
+Second reader: Annex 11 IV.11 reads "a Tbj. szerint megállapodás alapján fizetett egészségügyi szolgáltatás biztosítására kötött megállapodás alapján fizetett járulék", doubling "megállapodás alapján fizetett" so that the health service itself is "paid under an agreement"; IV.9 and IV.10 state the same idea once. The contribution meant is clear.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 11. számú melléklet; 11. számú melléklet 2.
+
+`wording-slip`
+
+> A HR 8443 31, 8443 32, 8471 8528 42; 8528 52, vtsz. alá tartozó
+> a HR 8443 31, 8443 32, 8471 8528 42; 8528 52, 8530, 8537 vtsz.-okból
+
+First reader: In both lists of tariff numbers the separator between 8471 and 8528 42 is missing and a semicolon stands inside the list ('8471 8528 42; 8528 52,'), so the list is broken punctuation-wise. The headings meant (8471, 8528 42, 8528 52) are still recognisable.
+
+Second reader: Annex 11 II.2 l) and II.3 da) 2. both read "8471 8528 42; 8528 52," with no separator between 8471 and 8528 42 and a stray semicolon inside the list (l) also ends with "8528 52, vtsz."). The headings are still recognisable as 8471, 8528 42 and 8528 52.
+
+Read as written, it favours **nobody**: 
+
+### 1995. évi CXVII. törvény a személyi jövedelemadóról, 11. számú melléklet
+
+`wording-slip`
+
+> ideértve a távközlési hálózat vezetékest is
+
+First reader: 'vezetékest' is not a word form; the phrase should read 'vezetékeit' or 'vezetékét' (including the lines of the telecommunications network). The meaning is clear.
+
+Second reader: The Annex 11 II.3 b) table row reads "Elektromos vezetékek, ideértve a távközlési hálózat vezetékest is"; "vezetékest" is not a valid form, the possessed accusative "vezetékeit" is meant. The rate's scope is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 8/B. § (7)
+
+`wording-slip`
+
+> a fennmaradó csoportos adóalanysághoz csatlakozni kívánó személyek
+
+First reader: 'adóalanysághoz' is a misspelling of 'adóalanyisághoz' (group taxation), the term used everywhere else in 8. § and 8/B. §. The meaning is clear.
+
+Second reader: 8/B. § (7) reads "csoportos adóalanysághoz", while 8. § and 8/B. § otherwise use only "adóalanyiság"; "adóalanyság" is not a well-formed derivative of "adóalany" and occurs nowhere else in the Act. The meaning (group taxation) is plain from context.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 8. § (2) a)
+
+`wording-slip`
+
+> és tagok önálló adóalanyisága
+
+First reader: The definite article is missing before 'tagok' ('és a tagok önálló adóalanyisága'), although the same sentence defines 'tag vagy tagok' as a term and uses it with the article elsewhere. The meaning is clear.
+
+Second reader: 8. § (2) a) defines "tag vagy tagok" and refers to these specific members, yet says "és tagok önálló adóalanyisága" with a zero article, while 8. § (2) b) and the rest of the section say "a tagok". A definite reference without the article is a drafting slip; the meaning is unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 20. § (2) a)
+
+`wrong-reference`
+
+> a d) pontban említett termékek Közösségen belüli beszerzése ellenértékének
+
+First reader: Paragraph (2) has only points a) and b), yet its point a) refers to 'the d) point' without naming a paragraph, which by the usual drafting convention means a point of the same paragraph. The acquisitions meant are those in (1) d), as the opening words of (2) show.
+
+Second reader: 20. § (2) has only points a) and b), so the bare "a d) pontban" in (2) a) breaks the rule that a point reference without a paragraph means the same paragraph. The opening words of (2) ("Az (1) bekezdés d) pontja") make the intended (1) d) obvious to any reader.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, b)
+
+`wording-slip`
+
+> amelyet a Magyar Honvédség, és ezek polgári állománya részére
+
+First reader: Point b) names only one body, the Hungarian Defence Forces, but refers back to it with the plural 'ezek' ('their civilian staff'), a remnant of point a), which lists two bodies. It should read 'annak polgári állománya'; the meaning is clear.
+
+Second reader: 23. § b) names only "a Magyar Honvédség" but continues "és ezek polgári állománya", copying the plural from a), which lists the ministry and the Defence Forces. The plural has no plural antecedent; the meaning (the Defence Forces' civilian staff) is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 85/A. § (9)
+
+`wording-slip`
+
+> az az Adóig. vhr. változásbejelentésre vonatkozó rendelkezéseit kell alkalmazni
+
+First reader: The definite article is doubled: "az az Adóig. vhr.". The meaning (apply the change-notification rules of the implementing decree) is still clear.
+
+Second reader: 85/A. § (9) reads "az az Adóig. vhr. változásbejelentésre vonatkozó rendelkezéseit"; no demonstrative is intended (20. § (4) uses the same phrase with one article), so the article is doubled. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, c); d)
+
+`wording-slip`
+
+> a 82. § (3) bekezdésében említett adómérték esetében 15,25 százalékot
+> a 82. § (4) bekezdésében említett adómérték esetében 0 százalékot kell alkalmazni.
+
+First reader: Point c) ends with no comma and no conjunction although point d) follows and closes the sentence, so the list of rates is broken where d) was added. The meaning of each rate is still clear.
+
+Second reader: In 83. § points a) and b) end with a comma but c) ends with nothing before d), which closes the shared predicate "kell alkalmazni"; the separator before the last item is missing. Each rate is still unambiguous.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 85. § (1) p) pd); 85. § (1) q)
+
+`wording-slip`
+
+> az együttműködő közösségnek rendelkezésre bocsátania.
+> a hatósági engedéllyel végzett sérült- vagy betegszállítás, a speciálisan e célra felszerelt közlekedési eszközökben.
+
+First reader: The list of exemptions in 85. § (1) continues to point q), but subpoint pd) closes with a full stop instead of a semicolon, as if p) were the last point. The meaning is still clear.
+
+Second reader: 85. § (1) opens "Mentes az adó alól:" and its points end in semicolons, but sub-point pd) ends with a full stop although point q) follows. It is a leftover from adding q); the exemption in q) is still plainly part of the list.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 93. § (1) g) gc); 93. § (1) g) gd); 93. § (1) n)
+
+`wording-slip`
+
+> végzett védelmi feladat ellátásában vesz részt.
+> nem értékesíti tovább ellenérték fejében az importált terméket.
+> a hő- vagy hűtési energia hő- vagy hűtési hálózaton keresztüli importja.
+
+First reader: The list of import exemptions in 93. § (1) runs on to points h) and o), but subpoints gc) and gd) and point n) each close with a full stop instead of a semicolon, as if the list ended there. The meaning is still clear.
+
+Second reader: 93. § (1) is a semicolon-separated list under "Mentes az adó alól:", yet gc), gd) and n) end with full stops although h) and o) follow. The later points are still evidently part of the list.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 94. § (2) k); 94. § (2) l)
+
+`wording-slip`
+
+> szerint megállapított adóalap nem tartalmazza.
+> a Vámmentességi-rendelet II. címének V. fejezete alatt szabályozott termék importja.
+
+First reader: Point k) of 94. § (2) closes with a full stop although point l) follows it in the same list. The meaning is still clear.
+
+Second reader: 94. § (2) lists non-exempt imports separated by semicolons, but k) ends with a full stop and l) follows. The meaning of l) as a further item is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 108. § (6) c) ca)
+
+`wording-slip`
+
+> nemzetközi szerződésben meghatározottak termékek, szolgáltatások árába (díjába) rendszerint belefoglalt közvetett adók alóli mentesség személyében megilleti
+
+First reader: The phrase "meghatározottak termékek" is ungrammatical; a word such as "szerint a" is missing between them (the treaty's provisions grant the exemption from indirect taxes included in prices). The definition of an international organisation's official is still clear.
+
+Second reader: 108. § (6) c) ca) reads "nemzetközi szerződésben meghatározottak termékek, szolgáltatások árába", which is ungrammatical; words such as "szerint a" are missing. The definition of the official is still recoverable.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 107. § (1) d) db); 107. § (1) e)
+
+`wording-slip`
+
+> végzett védelmi feladat ellátásában vesznek részt.
+> az azt kísérő polgári állomány használatára vagy éttermük, kantinjuk ellátására szolgál.
+
+First reader: The list of exemptions in 107. § (1) continues to points e) and f), but subpoint db) and point e) each close with a full stop instead of a semicolon. The meaning is still clear.
+
+Second reader: 107. § (1) is a semicolon-separated list, but db) and e) end with full stops although e) and f) follow. The later points are clearly still part of the exemption list.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 125. § (2) d)
+
+`wording-slip`
+
+> a 88. § szerinti választási jogával úgy élt, hogy a bérbeadást adókötelessé tette
+
+First reader: Point d) of 125. § (2) ends with no semicolon although points e) to j) follow, unlike every other point of the list. The meaning is still clear.
+
+Second reader: 125. § (2) d) ends "adókötelessé tette" with no punctuation, while every other point of the list ends with a semicolon and e)-j) follow. The meaning is unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, a)
+
+`wording-slip`
+
+> termék beszerzéséhez, szolgáltatás igénybevételéhez kapcsolódóan egy másik adóalany rá áthárított
+
+First reader: Point a) of 120. § ends with no punctuation although points b) to e) follow, each closed by a semicolon. The meaning is still clear.
+
+Second reader: 120. § a) ends "rá áthárított" without the semicolon that closes b), c) cb) and d); the list continues to e). The meaning is unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 137. § (2)
+
+`wording-slip`
+
+> ha az adóalany kérelemére az adószámának törlését követően
+
+First reader: "kérelemére" is a misspelling of "kérelmére" (at his request). The meaning is still clear.
+
+Second reader: 137. § (2) writes "kérelemére"; the possessive of "kérelem" is "kérelmére", as everywhere else in the Act (e.g. 156. § (1), 95. § (3)). The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 158. § (2)
+
+`wording-slip`
+
+> ha a 147. §-ban említett esetben az adófizetésére kötelezett egyúttal belföldön nyilvántartásba vett adóalany is
+
+First reader: The Act's fixed term is "adófizetésre kötelezett" (person liable to pay tax), as in (1) of the same section; here it is written "adófizetésére kötelezett" with a stray possessive. The meaning is still clear.
+
+Second reader: 158. § (2) writes "az adófizetésére kötelezett", a possessive form with no possessor, where the Act's fixed term is "adófizetésre kötelezett" (as in 89/A. § and 156. § (1)). The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 158/A. § (5)
+
+`wording-slip`
+
+> A e §-ban foglalt rendelkezések nem terjednek ki
+
+First reader: The article before the vowel-initial "e" should be "Az", as everywhere else in the Act ("Az e §-ban"). The meaning is still clear.
+
+Second reader: 158/A. § (5) opens "A e §-ban"; before a vowel-initial word the article must be "az", and the Act elsewhere writes "Az e §". The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, q)
+
+`wording-slip`
+
+> a „különbözet szerinti szabályozás – gyűjteménydarabok és régisek” kifejezések közül
+
+First reader: The mandatory invoice wording for the margin scheme spells "régisek" where the same point and the XVI. Fejezet speak of "régiség" (antiques); the plural is "régiségek". The meaning is still clear.
+
+Second reader: 169. § q) prescribes the invoice phrase "gyűjteménydarabok és régisek"; "régisek" is not a Hungarian word, and the same point says "régiség", whose plural is "régiségek". Any official would accept the correct spelling, so no one can rely on the typo.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 168. § (2)
+
+`wording-slip`
+
+> amely megfelel 170. §-ban meghatározott feltételeknek
+
+First reader: The definite article before the section reference is missing ("a 170. §-ban"), unlike every other reference in the text. The meaning is still clear.
+
+Second reader: 168. § (2) reads "megfelel 170. §-ban meghatározott feltételeknek", omitting the article that the Act uses before every section reference ("a 170. §-ban"). The reference is still unambiguous.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 142. § (1) j); 142. § (1) k)
+
+`wording-slip`
+
+> amennyiben az nem tartozik a XVI. Fejezet szerinti különös rendelkezések hatálya alá.
+> az adóalany-kereskedő által teljesített 34. § (1) bekezdés a) pontja szerinti termékértékesítés esetében
+
+First reader: Point j) of 142. § (1) closes with a full stop although point k) follows in the same list. The meaning is still clear.
+
+Second reader: 142. § (1) is a semicolon-separated list, but j) ends with a full stop although k) follows. k) is still plainly a further case of reverse charge.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 153/B. § (1) d); 153/B. § (1) e)
+
+`wording-slip`
+
+> a jogosult személyes rendelkezésére áll a 98. § (5) bekezdés szerinti esetben.
+> a pénzvisszatérítést teljesíti a 77. § (4a) bekezdése szerinti esetben.
+
+First reader: Point d) of 153/B. § (1) closes with a full stop although point e) follows in the same list. The meaning is still clear.
+
+Second reader: 153/B. § (1) points a)-c) end with semicolons, but d) ends with a full stop although e) follows. The meaning of e) as a further case is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 176. § (1) d); 176. § (2) b)
+
+`wording-slip`
+
+> a 159. § (2) bekezdés c) és d) pontjában említett esetektől eltérő esetben kerül sor.
+> továbbá az i) pontban megjelölt helyett az ellenérték pénzben kifejezett összegének feltüntetése kötelező.
+
+First reader: In 176. § (1) point d) and in 176. § (2) point b) the point closes with a full stop although a further point e) or c) follows in the same list. The meaning is still clear.
+
+Second reader: 176. § (1) d) and 176. § (2) b) end with full stops although (1) e) and (2) c) follow in the same lists, the other points ending with semicolons. Both later points are clearly part of their lists.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 191. § (1) c); 191. § (1) d)
+
+`wording-slip`
+
+> a tárgy naptári évben a tényadatok alapján a 188. § (1) bekezdésének b) pontjában említett feltétel nem teljesül.
+> a tárgy naptári év hátralévő részére az alanyi adómentességet nem kívánja alkalmazni.
+
+First reader: Point c) of 191. § (1) closes with a full stop although point d) follows as a further ground on which the exemption ends. The meaning is still clear.
+
+Second reader: 191. § (1) a) and b) end with semicolons, but c) ends with a full stop although d) follows as a further ground of termination. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 193. § (1) g); 193. § (1) h)
+
+`wording-slip`
+
+> termék importja esetében.
+> új közlekedési eszköz 89. § (1) és (2) bekezdés szerinti értékesítése esetében.
+
+First reader: Point g) of 193. § (1) closes with a full stop although point h) follows in the same list of cases. The meaning is still clear.
+
+Second reader: 193. § (1) g) does end with a full stop although h) follows in the same list; the usual trace of a point appended later without changing the old closing punctuation. Point h) is plainly part of the same list under the lead-in of (1), so no reader is misled.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 195/K. § (6); 195/K. § (5); 195/H. § (1)
+
+`wrong-reference`
+
+> az adóalany a 195/H. § (1) bekezdés szerinti választási joggal
+> a 195/G. § (1) bekezdés szerinti választási joggal
+> A 195/G. § (1) bekezdése szerinti választási jog gyakorlása esetén
+
+First reader: 195/K. § (6) bars the taxpayer from 'the right of choice under 195/H. § (1)', but the right to choose the exemption is created by 195/G. § (1); 195/H. § (1) only fixes the day from which an exercised choice takes effect. The parallel bar in (5) correctly cites 195/G. § (1), so (6) points at the wrong provision.
+
+Second reader: 195/K. § (6) bars 'a 195/H. § (1) bekezdés szerinti választási jog', but the right of choice is created by 195/G. § (1); 195/H. § (1) only fixes when the exercised 195/G choice takes effect, and the parallel (5) cites 195/G. § (1). Because 195/H. § (1) itself speaks of 'a 195/G. § (1) bekezdése szerinti választási jog gyakorlása', the right meant is unmistakable, so an authority would not let the bar fall away.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 195/H. § (2)
+
+`wording-slip`
+
+> az adókijátszás és adóelkerülés érdekében az (1) bekezdés szerinti 35 munkanapnál hosszabb időre van szükség az ellenőrzések elvégzéséhez
+
+First reader: The text says the longer period is needed 'for the purpose of tax evasion and avoidance', where what is plainly meant is 'to prevent tax evasion and avoidance' (a word such as 'megakadályozása' is missing). The meaning is still clear from context.
+
+Second reader: 195/H. § (2) reads 'az adókijátszás és adóelkerülés érdekében', literally 'for the purpose of tax evasion and avoidance'; 'X érdekében' means in the interest of X, so a word such as 'megelőzése' is missing. The purpose (preventing evasion, Héa-irányelv 284. cikk) is obvious and the rule's effect does not depend on it.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 198. § (1); 198. § (1) c)
+
+`wording-slip`
+
+> E fejezet alkalmazásában mezőgazdasági tevékenység:
+> az a) és b) pont alá tartozó termékek értékesítése, szolgáltatások nyújtása után kompenzációs felár megtéríttetésére tarthat igényt.
+
+First reader: The lead-in defines 'mezőgazdasági tevékenység' by a list whose points a) and b) are noun phrases naming activities, but point c) is a clause with the verb 'tarthat igényt' and no subject, which does not fit the list. The intended sense (the taxpayer may claim the compensation surcharge on those supplies) is still clear.
+
+Second reader: 198. § (1) c) is a clause with the finite verb 'tarthat igényt' and no subject or relative pronoun, so it does not fit the lead-in 'mezőgazdasági tevékenység:' that a) and b) complete as noun phrases. The intended sense (supplies under a) and b) on which the compensation surcharge may be claimed) is recoverable from the chapter.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, d)
+
+`wording-slip`
+
+> az érintett közösségi tagállamnak azon joga vonatkoznak
+
+First reader: The singular subject 'azon joga' takes the plural verb 'vonatkoznak'; the parallel point in 216. § d) reads 'azon joga vonatkozik'. The agreement is broken but the meaning is clear.
+
+Second reader: 229. d) reads 'az érintett közösségi tagállamnak azon joga vonatkoznak': singular subject 'joga' with plural verb, whereas c) of the same section has 'azon joga vonatkozik'. Plain agreement error with no effect on meaning.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, c)
+
+`wording-slip`
+
+> megjelenési formájának (rúd, lemez vagy érme), súlyának vagy tisztaságának megváltozatására irányul
+
+First reader: 'megváltozatására' is a misspelling of 'megváltoztatására' (changing the form, weight or purity of the gold). The intended word is obvious.
+
+Second reader: 240. c) has 'megváltozatására', which is not a Hungarian word; 'megváltoztatására' is meant. The intended word is unambiguous.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 249. § (4)
+
+`wording-slip`
+
+> Az adó-visszatérítettési kérelemben közölt információkat
+
+First reader: 'adó-visszatérítettési' is a misspelling of the chapter's term 'adó-visszatéríttetési kérelem', used in every other paragraph of 249. §. The meaning is still clear.
+
+Second reader: 249. § (4) writes 'adó-visszatérítettési kérelem' while (1), (3) and (5) and the defined term in (1) use 'adó-visszatéríttetési kérelem'; the (4) form is a misspelling, not an orthographic variant. The term meant is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 253/R. § (3); 253/R. § (2)
+
+`wording-slip`
+
+> Ha a közvetítőt a (2) bekezdés szerinti választása alapján az állami adóhatóság ilyen minőségében nyilvántartásba vette, az adóalanyt ezen döntése a választása évét követő második naptári év végéig köti.
+> a közvetítő választhat, hogy melyik állandó telephelye szerinti tagállamban kéri
+
+First reader: 253/R. § is about the intermediary: the choice of Member State in (2) is the intermediary's, and (3) speaks of the intermediary's registration, yet it says the decision binds 'az adóalany' (the taxable person). The sentence was copied from the parallel 253/H. § (4), 253/I. § (4) and 253/Q. § (4), where the chooser is the taxable person; here 'a közvetítőt' is meant.
+
+Second reader: 253/R. § (3) makes the choice in (2) the intermediary's ('Ha a közvetítőt ... választása alapján ... nyilvántartásba vette') yet says it binds 'az adóalanyt', a sentence evidently copied from 253/H. § (4), 253/I. § (4) and 253/Q. § (4); the közvetítő is defined in 253/O. § (2) b) as a person, not as the taxable person. Since no taxable person made any choice in (2), only the intermediary can be meant, and no authority would read the bind as attaching to nobody.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 253/T. § (4) d)
+
+`wording-slip`
+
+> a közvetítő részére az (7) bekezdés b) pontja alapján megállapított közvetítői azonosító számot
+
+First reader: The definite article before '(7)' should be 'a' (read 'hetedik'), not 'az'. The reference itself is clear.
+
+Second reader: 253/T. § (4) d) reads 'az (7) bekezdés'; '(7)' is read 'hetedik', which takes the article 'a'. Article mismatch only; the reference to (7) b) is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 257. § (4)
+
+`wording-slip`
+
+> ideértve azt az az esetet is, ha a 12/C. § (2) bekezdése szerint jár el
+
+First reader: The article 'az' is doubled ('azt az az esetet'). The meaning is unaffected.
+
+Second reader: 257. § (4) reads 'ideértve azt az az esetet is', a doubled article. Meaning unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 283. § (2); 262. § (1) a)
+
+`wrong-reference`
+
+> A Horvát Köztársaságban gazdasági céllal letelepedett adóalanyokat az Áfa tv. XVIII. Fejezetében szabályozott adó-visszatéríttetési jog
+> az általános forgalmi adóról szóló 1992. évi LXXIV. törvény (a továbbiakban: Áfa tv.)
+
+First reader: 262. § (1) a) defines 'Áfa tv.' as the repealed 1992 VAT Act, but 283. § (2), a rule for Croatia's 2013 accession, ties the refund right of Croatian taxpayers to 'the Áfa tv. XVIII. Fejezet'. The refund right meant is the one in Chapter XVIII of this Act, as the second sentence of the same paragraph shows by citing 251/B. § (2) b) of this Act.
+
+Second reader: 262. § (1) a) defines 'Áfa tv.' as the repealed 1992 Act, and the 'Ahol más jogszabály az Áfa tv.-t említi' rule in 262 covers only other legal acts, so 283. § (2) literally ties the Croatian refund limit to a repealed Act's Chapter XVIII. The provision's subject (2013 accession), the reference in its second sentence to 251/B. § (2) b) of this Act and the impossibility of a 1992 Act governing 2013 refunds make it obvious that Chapter XVIII of this Act is meant.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 282. § (4) b)
+
+`wording-slip`
+
+> azt az adóalanykényt eljáró személy
+
+First reader: 'adóalanykényt' is a misspelling of 'adóalanyként' (acting as a taxable person). The meaning is clear.
+
+Second reader: 282. § (4) b) has 'adóalanykényt', a misspelling of 'adóalanyként'. The meaning is plain.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 275. § (6)
+
+`wording-slip`
+
+> A (5) bekezdésben említett átállításig
+
+First reader: The article before '(5)' should be 'Az' (read 'ötödik'), not 'A'. The reference itself is clear.
+
+Second reader: 275. § (6) begins 'A (5) bekezdésben'; '(5)' is read 'ötödik', which takes 'Az'. Article mismatch only.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 260. § (1) j); 260. § (1) k)
+
+`wording-slip`
+
+> ezek előállításának, adóigazgatási azonosításra alkalmasságának feltételeit.
+> a nyugtatár működésére vonatkozó szabályokat;
+
+First reader: Point j) of 260. § (1) ends with a full stop, as if it closed the list, but points k) to m) follow it. The punctuation is wrong; the scope of the authorisation is still clear.
+
+Second reader: 260. § (1) j) closes with a full stop while k), l) and m) follow under the same lead-in, the usual trace of points appended later. The scope of the authorisation is not in doubt.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 366. §
+
+`wrong-reference`
+
+> Az Áfa tv. 173. § (1) bekezdésében foglalt rendelkezéseket teljesítettnek kell tekinteni
+
+First reader: This section is itself part of the VAT Act (2007. évi CXXVII. törvény), yet it refers to that Act by the abbreviation 'Áfa tv.' as if it were another statute, where every neighbouring transitional section says 'e törvény'. The meaning (173. § (1) of this Act) is still clear.
+
+Second reader: 366. § speaks of 'Az Áfa tv. 173. § (1) bekezdés', but within this Act 'Áfa tv.' is defined in 262. § (1) a) as the repealed 1992 Act, so literally the deeming rule points at another statute. The same sentence then cites '173. § (1) bekezdés e) pontja' (GTIN on receipts) of this Act, so the provision meant is obvious.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 3. számú melléklet II.
+
+`wording-slip`
+
+> rész: szolgálatások
+
+First reader: The heading of Part II of Annex 3 reads 'szolgálatások' (services rendered as duties), a misspelling of 'szolgáltatások', which is the word used for the same part of Annex 3/A and in the annex title. The meaning is clear.
+
+Second reader: The heading of Part II of Annex 3 reads 'szolgálatások' where 'szolgáltatások' is meant, as in the annex title ('termékek, szolgáltatások') and the list content. Misspelling only.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 4. számú melléklet 30.; 4. számú melléklet 16.
+
+`wording-slip`
+
+> 1 példányát pedig vámhatóság köteles megőrizni
+> 1 példányát pedig a vámhatóság köteles megőrizni
+
+First reader: Point 30 drops the definite article before 'vámhatóság', while the parallel point 16 for the entry document has 'a vámhatóság'. The meaning is clear.
+
+Second reader: Annex 4 point 30 reads '1 példányát pedig vámhatóság köteles megőrizni' without the article, while the parallel point 16 and the next sentence of point 30 have 'a vámhatóság'. Missing article only.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 1. számú melléklet 5. c)
+
+`wording-slip`
+
+> mintha azok a Ciprus területéről kiindulóan
+
+First reader: The text puts the definite article before the bare country name 'Ciprus' ('a Ciprus területéről'), which is ungrammatical; either 'Ciprus területéről' or 'a Ciprusi Köztársaság területéről' was meant. The meaning is clear.
+
+Second reader: Annex 1 point 5 c) reads 'mintha azok a Ciprus területéről', putting the article before the articleless country name, whereas a) and b) use long forms that take it ('az Egyesült Királyság', 'a Francia Köztársaság'). In standard Hungarian 'Ciprus területéről' takes no article; the meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 3. számú melléklet; ME3/A
+
+`wording-slip`
+
+> kizárólag elektronikus fizetési lehetőség biztosított.”
+> Desszert jellegű sajtkészítmény 1806-ból 2106-ból”
+
+First reader: Both tables end with a closing quotation mark that has no opening mark, evidently left over from the amending Act's quoted text. The meaning is unaffected.
+
+Second reader: The Annex 3 Part II table (unit 12195) ends with 'biztosított.”' and the Annex 3/A table (unit 10333) with '2106-ból”', each a closing quotation mark with no opening one, left over from the amending Act. No effect on meaning.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 6. számú melléklet
+
+`wording-slip`
+
+> 26. Nemesfém- vagy nemesfémmel platírozott fémtörmeléke és hulladéka és -törmelék;
+> 8112 92 21-ből”
+
+First reader: Row 26 of Annex 6 is grammatically broken ('fémtörmeléke és hulladéka és -törmelék': possessive forms with no possessor and a dangling hyphenated word), and the table ends with a closing quotation mark that has no opening one. The goods meant are still identifiable from the tariff number 7112.
+
+Second reader: Row 26 of the Annex 6 table reads 'Nemesfém- vagy nemesfémmel platírozott fémtörmeléke és hulladéka és -törmelék', with possessive forms lacking a possessor and a dangling '-törmelék', and the table ends with an unmatched '”' after '8112 92 21-ből'. The goods are identified by tariff number 7112, so the scope is not in doubt.
+
+Read as written, it favours **nobody**: 
+
+### 2007. évi CXXVII. törvény az általános forgalmi adóról, 8/A. számú melléklet 4.
+
+`wording-slip`
+
+> Szerbia Köztársaság
+
+First reader: The state is named 'Szerbia Köztársaság', mixing the short name 'Szerbia' with the long form, which is 'Szerb Köztársaság'; the other entries use correct long forms ('Svájci Államszövetség', 'Norvég Királyság'). The meaning is clear.
+
+Second reader: Annex 8/A point 4 names 'Szerbia Köztársaság', mixing the short name with a long form; the official long form is 'Szerb Köztársaság', in line with the neighbouring 'Svájci Államszövetség', 'Norvég Királyság' and 'Török Köztársaság'. The state meant is unmistakable.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 29. § (2) d); 29. § (2) g)
+
+`wording-slip`
+
+> a sajtószabadságról és a médiatartalmak alapvető szabályairól szóló törvény szerinti médiatartalom-szolgáltató.
+> szerinti szexuális szolgáltatásra felajánlkozás.
+
+First reader: In the list of definitions in 29. § (2), points d) and g) end with a full stop although the list continues with further points, whose neighbours end with a comma or semicolon. The punctuation is broken but the meaning is clear.
+
+Second reader: In 29. § (2) points d) and g) end with a full stop while e), f) and h) follow in the same list of definitions, whose other points end with a comma or semicolon. Pure punctuation; the definitions are unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 78. § (1); 81. § (1)
+
+`wording-slip`
+
+> a helyszíni bírság kiszabására jogosult szerv vagy személy általi észlelelés
+> A szabálysértési hatóság részéről eljáró személy észlelelése vagy tudomása alapján
+
+First reader: 'észlelelés' / 'észlelelése' repeats a syllable; the word meant is 'észlelés', which 81. § (1) itself uses a few words later. The meaning is clear.
+
+Second reader: 78. § (1) has 'általi észlelelés' and 81. § (1) has 'észlelelése', a doubled syllable; 81. § (1) itself uses the correct 'észlelés' later in the same sentence. The meaning is not in doubt.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 82/J. § (2) c)
+
+`wording-slip`
+
+> a közvetítő eljárás megindulásának és befejezésének időpontját
+
+First reader: The report must state the start and end of 'a közvetítő eljárás' (the mediator's procedure); everywhere else the term is 'közvetítői eljárás' (mediation procedure). A missing suffix; the meaning is clear.
+
+Second reader: 82/J. § (2) c) says 'a közvetítő eljárás' while points a), b) and d) of the same list and the rest of the Act use the term 'közvetítői eljárás'. The form is grammatical Hungarian but departs from the defined term; the procedure meant is obvious.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 82/J. § (2); 82/J. § (2) e)
+
+`wording-slip`
+
+> A jelentés tartalmazza
+> ha a megállapodás a sértett magatartása miatt nem volt teljesíthető.
+
+First reader: The list says the report contains items a) to e); points a) to d) are noun phrases, but e) is a bare conditional clause with no object ('azt, hogy' or 'annak tényét' is missing), so it does not complete the sentence. The meaning (the report records that the agreement could not be performed because of the victim's conduct) is clear.
+
+Second reader: 82/J. § (2) opens 'A jelentés tartalmazza' and points a) to d) supply noun-phrase objects, but e) is a bare conditional clause 'ha a megállapodás ... nem volt teljesíthető' without 'azt, hogy' or similar, so it does not complete the sentence. The intended content of the report is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 77. § (1) h); 83. § (1) j)
+
+`wording-slip`
+
+> hogy a kiskorú távolmaradásában vétlen.
+> a közvetítő a közvetítői eljárás eredményes lefolytatásáról tájékoztatta a szabálysértési hatóságot vagy a bíróságot.
+
+First reader: Point h) of 77. § (1) and point j) of 83. § (1) end with a full stop although further points (i), and k) to m)) follow in the same enumeration, which otherwise uses commas. Punctuation slip; the lists are still clear.
+
+Second reader: 77. § (1) h) ends with a full stop although i) follows, and 83. § (1) j) ends with a full stop although k) to m) follow; the other points of both lists end with commas. Punctuation only.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 105. § (2); 109. §; 110. § (1)
+
+`opposite-of-meant`
+
+> A kifogásban egyértelműen meg kell jelölni, hogy a bíróság az ügyet tárgyaláson bírálja el.
+> a kifogásban nem kérték az ügy tárgyaláson történő elbírálását
+> ha a kifogásban a jogosult kifejezetten kérte az ügy tárgyaláson történő elbírálását
+
+First reader: 105. § (2) as written requires every objection to state that the court is to decide the case at a hearing. 109. § and 110. § (1) show that a hearing is optional and held only where the objection expressly asks for one; the meant rule is that a request for a hearing, if made, must be stated unambiguously. The words impose as a mandatory content element what the surrounding text treats as a choice.
+
+Second reader: The last sentence of 105. § (2) literally requires every objection to state that the court will decide at a hearing, while 109. § and 110. § (1) and (6) treat the hearing as held only where the objection expressly requests one and provide for objections that do not. Those provisions make the intended rule (a hearing request, if made, must be explicit) clear to any reader, so the slip does not change how objections are handled.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 89. § (1); 89. § (1) e)
+
+`wording-slip`
+
+> A szabálysértési hatóság, illetve a bíróság hivatalos iratának az érintett személy részére történő átadása (kézbesítés)
+> elektronikus úton a Dáptv. szerinti hivatalos elérhetőségre
+
+First reader: The sentence opening 89. § (1) lists the ways of service in points a) to e) but never gets a predicate (such as 'történik'), and point e) ends with no punctuation. The meaning, that service takes place in one of the listed ways, is clear.
+
+Second reader: 89. § (1) gives a subject ('a ... hivatalos iratának ... átadása (kézbesítés)') and the list a) to e) but no predicate, and e) ends without any punctuation before (2) begins. The meaning, that service takes place in one of the listed ways, is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 99. § (7) b); 99. § (7) a)
+
+`wording-slip`
+
+> a harmadik, illetve az azt követő, kötelező mértékű helyszíni bírsággal sújtandó szabálysértés elkövetése az ahhoz rendelt kötelező mértékű helyszíni bírság háromszorosát kell kiszabni.
+> a második, kötelező mértékű helyszíni bírsággal sújtandó szabálysértés elkövetése esetén az ahhoz rendelt
+
+First reader: Point b) of 99. § (7) lacks 'esetén' after 'elkövetése', which point a) has, so the clause makes 'the commission' the object of 'must impose'. The meaning (treble the fine for the third and later offence) is clear.
+
+Second reader: 99. § (7) b) reads 'szabálysértés elkövetése az ahhoz rendelt ... háromszorosát kell kiszabni', missing the 'esetén' that a) has, so the clause has no grammatical link to the predicate. The trebling rule is clear from the parallel with a).
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 99/A. § (1)
+
+`wording-slip`
+
+> hivatalból eljárva megállapítja„ hogy a döntés
+
+First reader: A low opening quotation mark stands where the comma before 'hogy' belongs. Punctuation slip; the meaning is clear.
+
+Second reader: 99/A. § (1) has 'megállapítja„ hogy', a low opening quotation mark in place of the comma before the 'hogy' clause. Punctuation only.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 100. § (1); 99. § (9)
+
+`wording-slip`
+
+> ennek hiányában a üzemben tartó címére kell postai úton
+> de az nem haladhatja meg az hatvanötezer forintot
+
+First reader: The definite article does not agree with the following sound: 'a üzemben tartó' should be 'az üzemben tartó', and 'az hatvanötezer' should be 'a hatvanötezer'. The meaning is clear.
+
+Second reader: 100. § (1) has 'a üzemben tartó' and 99. § (9) has 'az hatvanötezer forintot'; Hungarian orthography requires 'az' before a vowel and 'a' before a consonant. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 119. § (1); 119. § (2); 120. § (1)
+
+`conflicting-rules`
+
+> azonban az eljárás alá vont személy vagy képviselője annak kézhezvételétől számított nyolc napon belül kérheti tárgyalás tartását
+> Ha az eljárás alá vont személy nem kérte tárgyalás tartását, a döntés jogerőre emelkedik és végrehajtható.
+> továbbá, ha az eljárás alá vont személy vagy képviselője a 119. § (1) bekezdése szerint tárgyalás tartását kérte
+
+First reader: 119. § (1) and 120. § (1) let either the person or the representative request a hearing, and 120. § (1) then obliges the court to hold one. 119. § (2) makes the decision final whenever the person himself did not request a hearing, so where only the representative asked, the decision is both final and due for a hearing. The finality rule was plainly meant to cover the case where nobody entitled asked.
+
+Second reader: 119. § (1) and 120. § (1) let the person or the representative request a hearing and 120. § (1) obliges the court to hold one on such a request, while 119. § (2) makes the decision final whenever the person did not request it. The wording is inconsistent, but 120. § (1) expressly governs the representative's request and the representative acts for the person under 53. § (1), so a court cannot in good faith treat the decision as final when the representative asked in time.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 128. § (1) c)
+
+`wording-slip`
+
+> a fiatalkorú elkövető törvényes képviselője, gondozója.
+
+First reader: Point c) of 128. § (1) ends with a full stop although point d) (the prosecutor) follows in the same list. Punctuation slip; the list is clear.
+
+Second reader: 128. § (1) c) ends with a full stop although d) (the prosecutor) follows in the same list of persons entitled to seek a retrial. Punctuation only.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 139. § (1b) a); 139. § (1b) b)
+
+`wording-slip`
+
+> az elfogás helye szerinti illetékes rendőrségi fogdában kell megkezdeni, ha az elkövető büntetés-végrehajtási intézetbe történő előállítására,
+> ha az elkövető büntetés-végrehajtási intézetbe történő átszállítására a büntetés-végrehajtási intézet hivatali munkarendjén kívül kerülne sor
+
+First reader: Point a) of 139. § (1b) breaks off after 'ha az elkövető büntetés-végrehajtási intézetbe történő előállítására,' with no predicate, so its condition is never completed. Point b) carries its own full condition (transfer outside the prison's office hours), which shows what a) was meant to say.
+
+Second reader: 139. § (1b) a) breaks off at 'ha az elkövető büntetés-végrehajtási intézetbe történő előállítására,' with no predicate completing the condition. Point b) carries the full condition (transfer outside the prison's office hours), from which a) is recoverable.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 144/A. § (6a); 144. § (9); 144. § (8) a)
+
+`wrong-reference`
+
+> a pártfogó felügyelő Bv. tvr. 64. § (1) bekezdése szerinti értesítése alapján
+> Ha az állami foglalkoztatási szervet a pártfogó felügyelő a Bv. tv. 284. § (1) bekezdése alapján értesítette
+> (a továbbiakban: Bv. tv.)
+
+First reader: 144. § (8) defines 'Bv. tv.' as Act CCXL of 2013, and 144. § (9) places the probation officer's notice to the employment office about designating a workplace under Bv. tv. 284. § (1). 144/A. § (6a) cites the same notice by the probation officer under 'Bv. tvr. 64. § (1)', a different and undefined instrument. Both describe the same act, so (6a) points at the wrong source.
+
+Second reader: 144/A. § (6a) cites the probation officer's notice under 'Bv. tvr. 64. § (1)', an abbreviation used nowhere else in the Act and not defined, whereas 144. § (8) a) defines 'Bv. tv.' as Act CCXL of 2013 and 144. § (9) places the same notice under Bv. tv. 284. § (1). The reference points at the old, undefined decree; the notice meant is clear from 144. § (9).
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 141. § (12); 143/A. § (2)
+
+`wording-slip`
+
+> a bíróság az elzárásra átváltozatásról tárgyaláson dönt
+> A határozattal szemben benyújtott meghallgatás tartás iránti kérelemnek
+
+First reader: 'átváltozatásról' is a misspelling of 'átváltoztatásról' (conversion), the term used throughout; 'meghallgatás tartás iránti' lacks the possessive suffix ('meghallgatás tartása iránti'). The meaning is clear in both.
+
+Second reader: 141. § (12) has 'átváltozatásról' for 'átváltoztatásról', the form used throughout, and 143/A. § (2) has 'meghallgatás tartás iránti kérelemnek' where 103. § (4) has the correct 'meghallgatás tartása iránti'. Both are clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 177/A. § (2); 177/A. § (2) e)
+
+`wording-slip`
+
+> Az (1) bekezdés alkalmazásában közérdekű üzem:
+> a hadianyagot, haditechnikai eszközt termelő üzemet, energiát vagy üzemi felhasználásra szánt alapanyagot termelő üzem.
+
+First reader: 177/A. § (2) lists in the nominative what counts as a public-interest plant, but point e) puts the first item in the accusative ('termelő üzemet') instead of 'termelő üzem'. A broken case agreement; the meaning is clear.
+
+Second reader: 177/A. § (2) e) reads 'a hadianyagot, haditechnikai eszközt termelő üzemet, energiát vagy ... alapanyagot termelő üzem', an accusative 'üzemet' inside a nominative list of public-interest plants. The intended list (plants producing military material, equipment, energy or raw material) is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 156. §; 152. § (1) c)
+
+`wording-slip`
+
+> Ha az érintett adatait a szabálysértési eljárás alatt állók nyilvántartásából e törvény szerint törlik
+> a szabálysértési eljárás hatálya alatt állók nyilvántartása
+
+First reader: 156. § names the register as 'a szabálysértési eljárás alatt állók nyilvántartása', while 152. § (1) c), and 156. § itself later in the same sentence, call it 'a szabálysértési eljárás hatálya alatt állók nyilvántartása'. The word 'hatálya' is missing; it is clearly the same register.
+
+Second reader: 156. § first names 'a szabálysértési eljárás alatt állók nyilvántartása' and later in the same sentence, as does 152. § (1) c), 'a szabálysértési eljárás hatálya alatt állók nyilvántartása'. The register is obviously the same.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 160. § (1); 156/B. § (1)
+
+`wording-slip`
+
+> A közvetlen hozzáféréssel történő adatátvétel teljesítéshez
+> valamint az közvetlen hozzáféréssel történő adatigénylésre jogosult szerv
+
+First reader: In 160. § (1) 'teljesítéshez' lacks the possessive suffix ('teljesítéséhez', as in (1a)); in 156/B. § (1) the article 'az' stands before a consonant where 'a' is required. Both are grammatical slips with the meaning clear.
+
+Second reader: 160. § (1) has 'adatátvétel teljesítéshez' where (1a) has the correct 'teljesítéséhez', and 156/B. § (1) has 'az közvetlen hozzáféréssel' where the article before a consonant must be 'a'. Both are clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 182/A. §
+
+`wording-slip`
+
+> a korlátozott robbanóanyag-perkurzor birtoklására
+
+First reader: The offence speaks of a "robbanóanyag-perkurzor", a misspelling of "prekurzor", the form used in its own heading (136/A.) and in 177/B. §. The meaning is still clear.
+
+Second reader: 182/A. § has 'robbanóanyag-perkurzor', while its heading 136/A., 177/B. § and 253. § (2) a) use 'prekurzor'. A misspelling with clear meaning.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 178/B. § (5)
+
+`circular-definition`
+
+> életvitelszerű tartózkodásnak tekinthető minden olyan magatartás, amely alapján megállapítható, hogy a közterületen való életvitelszerű tartózkodás a lakó- és tartózkodási hely
+
+First reader: Paragraph (5) defines "életvitelszerű tartózkodás" as conduct from which it can be established that the "életvitelszerű tartózkodás" takes place without intent to return home. The first limb of the definition therefore presupposes the term it defines; only the second limb (sleeping, washing, eating there regularly) gives an independent test.
+
+Second reader: 178/B. § (5) defines 'életvitelszerű tartózkodás' as conduct showing that 'a közterületen való életvitelszerű tartózkodás' takes place without intent to return home, so the first limb uses the defined term. The limbs are joined by 'és' and the second (sleeping, washing, eating etc. regularly in the public space) gives an independent test, so the definition still works.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 170/A.
+
+`wording-slip`
+
+> Az Országgyűlési nemzetbiztonsággal foglalkozó állandó bizottsága
+
+First reader: The heading pairs the adjective "Országgyűlési" with the possessive "bizottsága", which needs a noun possessor; it should read "Az Országgyűlés nemzetbiztonsággal foglalkozó állandó bizottsága". The meaning is still clear.
+
+Second reader: The heading of 170/A. reads 'Az Országgyűlési nemzetbiztonsággal foglalkozó állandó bizottsága', an adjective where the possessive 'bizottsága' needs the noun possessor 'Az Országgyűlés'. The committee meant is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 201. § (3)
+
+`wording-slip`
+
+> ahonnan a sportról szóló törvényben, a sportrendezvényen történő részvételből kizárták
+
+First reader: The clause "a sportról szóló törvényben, ... kizárták" lacks the word that would link the Act to the exclusion (such as "meghatározottak szerint"); as written, the person was excluded "in the sports Act". The intended meaning, exclusion under the sports Act, is still clear.
+
+Second reader: 201. § (3) reads 'ahonnan a sportról szóló törvényben, a sportrendezvényen történő részvételből kizárták', lacking a word such as 'meghatározottak szerint' to link the Act to the exclusion. The meaning, exclusion under the sports Act, is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 216. § (2)
+
+`wording-slip`
+
+> vonatkozó jogszerű rendőri utasításának nem tesz eleget
+
+First reader: Paragraph (2) uses the possessive form "utasításának" with no possessor; in (1) the possessor is "a rendőr", but (2) has only the adjective "rendőri", so the form should be "utasításnak". The meaning is still clear.
+
+Second reader: 216. § (2) has 'jogszerű rendőri utasításának' with a possessive suffix but no possessor, unlike (1), where 'a rendőr ... utasításának' has one. The instruction meant is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 189. § (3a) e)
+
+`wording-slip`
+
+> a gyűlés szervezőjeként a nyilvános felhívásban nevét nem tünteti fel szabálysértést követ el.
+
+First reader: The closing words shared by points a) to e) are run into point e) without the comma that every other list in the piece places before "szabálysértést követ el", so they read as part of point e) alone. The meaning, that each point is an offence, is still clear.
+
+Second reader: In 189. § (3a) the closing predicate 'szabálysértést követ el' follows e) without the comma that separates the 'Aki' clause from the main clause, as in 199. § (1) b) and other lists in the piece. The closing words still evidently govern all points.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 206/C. § (2)
+
+`wording-slip`
+
+> illetve bármely nemzeti segélyhívó számra szabálysértést követ el.
+
+First reader: The long subject clause beginning "Az a ... vezetője ..., aki" runs into the predicate "szabálysértést követ el" without the closing comma. The meaning is still clear.
+
+Second reader: 206/C. § (2) runs the 'aki' clause into 'szabálysértést követ el' without the comma Hungarian punctuation requires before the main clause. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 252. § (4); 252. § (4a)
+
+`wording-slip`
+
+> a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartásról szóló 2012. évi II. törvény 253. § (3) bekezdése
+> a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartásról szóló 2012. évi II. törvény 253. § (2) bekezdésével
+
+First reader: Paragraphs (4) and (4a) cite this Act by the title "... a szabálysértési nyilvántartásról szóló", while (6) and (7) of the same section cite it as "... a szabálysértési nyilvántartási rendszerről szóló 2012. évi II. törvény". One of the two forms misstates the Act's own title; the Act meant is still clear from the number.
+
+Second reader: 252. § (4) and (4a) cite this Act as '... a szabálysértési nyilvántartásról szóló 2012. évi II. törvény', while (6) and (7) give its title as '... a szabálysértési nyilvántartási rendszerről', the Act's actual title. The Act meant is clear from its number.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 245. § (2)
+
+`wording-slip`
+
+> a hivatásos katsztrófavédelmi szerv erre felhatalmazott ügyintézője
+
+First reader: "katsztrófavédelmi" is a misspelling of "katasztrófavédelmi", the form used everywhere else in the piece. The meaning is still clear.
+
+Second reader: 245. § (2) has 'katsztrófavédelmi' for 'katasztrófavédelmi'. A misspelling with clear meaning.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 250. § (2) f); 250. § (2) e)
+
+`wording-slip`
+
+> az igazságügyért felelős miniszter az államháztartásért felelős miniszter egyetértésével
+> az igazságügyért felelős miniszter és az államháztartásért felelős miniszter egyetértésével
+
+First reader: Point f) omits the "és" between the two ministers that point e) has, so literally it reads as "the justice minister with the agreement of the finance minister" inside a mandate given to another minister. The meaning, the agreement of both, is still clear from e).
+
+Second reader: 250. § (2) f) reads 'az igazságügyért felelős miniszter az államháztartásért felelős miniszter egyetértésével', missing the 'és' that e) has between the two ministers. Given the parallel with e), the agreement of both is evidently meant.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 250. § (1) g)
+
+`wording-slip`
+
+> az ingóságok tárolására és megsemmisítésére vonatkozó részletes szabályokat.
+
+First reader: Point g) of the list in 250. § (1) ends with a full stop although point h) follows; the list's other points end with a comma. The meaning is still clear.
+
+Second reader: 250. § (1) g) ends with a full stop although h) follows; points a) to f) end with commas. Punctuation only.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 250. § (2) h); 250. § (2) i); 250. § (2) j)
+
+`wording-slip`
+
+> a szabálysértési statisztikai adatgyűjtés, adatfeldolgozás és adatszolgáltatás,
+> a jogkövetkezmények alkalmazása során értékelendő szempontok,
+> részletes szabályait rendeletben szabályozza.
+
+First reader: Every point of 250. § (2) has to attach to the closing "részletes szabályait rendeletben szabályozza" and so takes the genitive ("rendjének", "megtérítésének"); points h) and i) stand in the nominative ("adatszolgáltatás", "szempontok"), breaking the agreement. The meaning is still clear.
+
+Second reader: In 250. § (2) every point attaches to the closing 'részletes szabályait rendeletben szabályozza' and the other points use the -nak/-nek possessor ('rendjének', 'megtérítésének', 'kezelésének'), but h) and i) end in the nominative ('adatszolgáltatás', 'szempontok'), which is admissible only directly before the possessed noun. The mandates are clear.
+
+Read as written, it favours **nobody**: 
+
+### 2012. évi II. törvény a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről, 244. §
+
+`wording-slip`
+
+> Aki a természeti területek a védett természeti területek és értékek, az erdő
+
+First reader: A comma is missing between "a természeti területek" and "a védett természeti területek", so the list items run together. The meaning, natural areas and protected natural areas, is still clear.
+
+Second reader: 244. § reads 'a természeti területek a védett természeti területek és értékek', missing the comma between the list items. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 7. § 9a.
+
+`wording-slip`
+
+> szerint meghatározott pénzügyi eszközöket végrehajtó szervezet.
+
+First reader: Definition 9a. ends with a full stop although the list of definitions in 7. § continues to 10.; the other definitions end with a comma. The meaning is still clear.
+
+Second reader: Point 9a. of 7. § ends with a full stop while the list of definitions continues to 52. and every other non-final point ends with a comma. The definition's content is unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 24. § (3)
+
+`wording-slip`
+
+> Az a vezető tisztségviselő, cégvezető, tag vagy részvényes, akire tekintettel
+> ha az állami adó- és vámhatóság az adózó kérelmének helyt ad
+
+First reader: Paragraph (3) gives the right to file the excuse request to the officer, manager, member or shareholder, but then speaks of granting "the taxpayer's request". The request meant is plainly the officer's or member's, so the meaning is still clear.
+
+Second reader: In 24. § (3) the request is filed by the officer, manager, member or shareholder, and 'az adózót' earlier in the same paragraph means the company, yet the closing clause speaks of granting 'az adózó kérelme'. The only request in play is the officer's or member's, so the meaning is recoverable.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 26. § (5) b)
+
+`wording-slip`
+
+> befektetési vállalkozás által kiállított garancialevél benyújtásával
+> A biztosíték befizetését vagy a bankgarancialevél benyújtását
+
+First reader: Point b) allows a guarantee letter issued by a financial institution, payment institution or investment firm, but the 30-day deadline that follows names only the deposit and the "bankgarancialevél". The deadline is plainly meant for any guarantee letter allowed by b).
+
+Second reader: 26. § (5) b) allows a guarantee letter from a financial institution, payment institution or investment firm, but the deadline sentence names only the deposit and the 'bankgarancialevél'. The deadline plainly governs every means of performance allowed by (5), so the narrower term is a slip.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 37. § (2)
+
+`wording-slip`
+
+> 28. pontjának hatálya alá tartózó adózó
+
+First reader: "tartózó" is a misspelling of "tartozó" ("falling under"). The meaning is still clear.
+
+Second reader: 37. § (2) reads 'hatálya alá tartózó'; the correct form is 'tartozó', and 'tartózó' is not a Hungarian word form. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 38. § (1) h)
+
+`wording-slip`
+
+> adószámát az állami adó- és vámhatóság a 246. § alapján véglegesen törölte.
+
+First reader: Point h) of the list in 38. § (1) ends with a full stop although point i) follows; the other points end with a comma. The meaning is still clear.
+
+Second reader: Point h) of 38. § (1) ends with a full stop although point i) follows and the other non-final points end with commas. The meaning is unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 52. § (1) e); 52. § (2)
+
+`wording-slip`
+
+> (a továbbiakban együtt: soron kívüli bevallási kötelezettséget kiváltó esemény)
+> az (1) bekezdés c)–g) pontjában meghatározott esetekben a soron kívüli bevallási kötelezettséget kiváltó eseményt követő harminc napon
+
+First reader: The collective term "soron kívüli bevallási kötelezettséget kiváltó esemény" is defined at the end of point e), so by its placement it gathers points a) to e), yet (2) and (3) use it for the events of points f) and g) as well. The term is plainly meant to cover every point of the list, so the meaning is still clear.
+
+Second reader: The collective term in 52. § (1) is defined at the end of point e), so by its placement it gathers a)-e), while (2) and (3) use it for points f) and g) added later. The phrase is self-describing and plainly meant for every point, so the meaning is recoverable.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 50. § (2) 36.; 50. § (2) 37.
+
+`wording-slip`
+
+> tényleges szolgálatára tekintettel kifizetett juttatások összegét.
+> osztalék kifizetését, jóváírását a természetes személy részére adóazonosító jel hiányában is teljesíthet;
+
+First reader: In the list of return contents in 50. § (2), point 36 ends with a full stop and point 37 with a semicolon although the list continues; the other points end with a comma. The meaning is still clear.
+
+Second reader: In 50. § (2) point 36 ends with a full stop and point 37 with a semicolon although the list continues to 38, and the other points end with commas. The meaning is unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 50. § (2) 31.; 50. § (2)
+
+`wording-slip`
+
+> az a munkáltató, amely a tárgyhóban az egyszerűsített foglalkoztatásról szóló törvény rendelkezései szerint foglalkoztat munkavállalót, e foglalkoztatási jogviszonnyal összefüggésben feltünteti
+> Az (1)–(1b) bekezdés szerinti bevallás tartalmazza:
+
+First reader: Every point of 50. § (2) names an item that the return contains, but point 31 is a whole sentence with its own subject and verb ("az a munkáltató ... feltünteti"), which does not fit the lead-in "a bevallás tartalmazza". The meaning, that the return contains these data for simplified employment, is still clear.
+
+Second reader: The lead-in of 50. § (2) ('a bevallás tartalmazza:') expects noun-phrase items, but point 31 is a full clause with its own subject and verb ('az a munkáltató ... feltünteti'). The content of the return is still clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 83. § (2)
+
+`wording-slip`
+
+> a kért adatok felhasználásnak célját
+
+First reader: The possessive suffix is missing: it should read 'felhasználásának célját' (the purpose of the use of the requested data). The meaning is still clear.
+
+Second reader: 83. § (2) reads 'a kért adatok felhasználásnak célját'; with 'adatok' as possessor, 'felhasználás' needs the possessive suffix ('felhasználásának'), so the form is wrong. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 87. § (2); 87. § (2) a); 87. § (2) b)
+
+`wording-slip`
+
+> az (1) bekezdés szerinti adattartalommal közli az állami adó- és vámhatósággal.
+
+First reader: Paragraph (2) is split into points a) and b), but point b) is not a second item of a list: it is the end of the sentence begun in a) (the verb and the content reference). The single obligation is printed as if it were two alternatives; the meaning is still clear.
+
+Second reader: In 87. § (2) point b) ('az (1) bekezdés szerinti adattartalommal közli az állami adó- és vámhatósággal') is the predicate of the sentence begun in a), not a second item, so one obligation is printed as two points. The meaning is recoverable.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 68/A. § (5)
+
+`wording-slip`
+
+> mint amennyit a bűnügyi számlára korábban befizetett
+
+First reader: Throughout 67–68/A. § the account is called the 'elkülönített számla' (segregated account), and the same sentence of (5) uses that term; here it is suddenly called the 'bűnügyi számla'. It is plainly the same account, so the meaning is clear, but the term is inconsistent.
+
+Second reader: 67.-68/A. § and the same sentence of 68/A. § (5) call the account 'elkülönített számla', and 'bűnügyi számla' appears nowhere else in the Act. It is plainly the same account.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 105. §
+
+`wording-slip`
+
+> elektronikus kereskedelemi szolgáltatásnak
+
+First reader: 'kereskedelemi' is a misspelling of 'kereskedelmi' (commercial), which the same sentence spells correctly twice. The meaning is clear.
+
+Second reader: 105. § reads 'elektronikus kereskedelemi szolgáltatásnak' while the same sentence spells 'kereskedelmi' correctly twice; 'kereskedelemi' is a misspelling. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 114/A. § (3)
+
+`wording-slip`
+
+> A csoportos társaság adóalany létrehozását engedélyező határozat
+
+First reader: The term used throughout the chapter is 'csoportos társasági adóalany'; here the adjective lost its suffix ('társaság'). The meaning is clear.
+
+Second reader: 114/A. § (3) reads 'csoportos társaság adóalany' where the term used elsewhere, for instance in 52. § (2), is 'csoportos társasági adóalany'. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 131. § (1) a); 131. § (1) b)
+
+`wording-slip`
+
+> ha az valamely ellátás vagy támogatás megállapítása, valamint a folyósítás és a jogviszonyok jogszerűségének ellenőrzése érdekében, idegenrendészeti feladatai ellátásához, továbbá
+> ha statisztikai célú adatfeldolgozás érdekében szükséges
+
+First reader: The condition in point a) has no predicate: 'ha az ... érdekében, ... ellátásához' lacks 'szükséges' (necessary), which point b) supplies in the parallel condition. The intended meaning (data supply if necessary for these purposes) is still clear.
+
+Second reader: In 131. § (1) a) the condition 'ha az ... ellenőrzése érdekében, idegenrendészeti feladatai ellátásához' has no predicate; the 'szükséges' in b) sits inside b)'s own 'ha' clause for a different recipient, so it is not a closing common predicate. The intended 'szükséges' is obvious.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 112/A. § (4) b)
+
+`wording-slip`
+
+> kedvezmények ellenőrzéshez
+
+First reader: The possessive suffix is missing: it should read 'kedvezmények ellenőrzéséhez' (for checking the allowances). The meaning is clear.
+
+Second reader: 112/A. § (4) b) reads 'kedvezmények ellenőrzéshez'; with 'kedvezmények' as possessor the correct form is 'ellenőrzéséhez'. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 124. § (1)
+
+`wording-slip`
+
+> kivéve a nyugdíjellátás megállapításhoz szükséges adatokat
+
+First reader: The possessive suffix is missing: it should read 'a nyugdíjellátás megállapításához' (for establishing the pension). The meaning is clear.
+
+Second reader: 124. § (1) reads 'a nyugdíjellátás megállapításhoz'; written as two words the possessive suffix is required ('megállapításához'). The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 131. § (8) b)
+
+`wording-slip`
+
+> felhasználásért felelős miniszter által vezetett minisztérium részére.
+
+First reader: Point b) ends with a full stop although the list continues with point c), and 'felhasználásért' lacks its possessive suffix ('felhasználásáért', as in (14) i)). The meaning is clear.
+
+Second reader: 131. § (8) b) ends with a full stop although c) follows, and 'az európai uniós források felhasználásért' lacks the possessive suffix that 131. § (14) i) has ('felhasználásáért'). The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 112/A. § (1) g)
+
+`wording-slip`
+
+> (fizetési számlaszám vagy postai utalási cím).
+
+First reader: Point g) ends with a full stop although the list continues with point h); the other points end with semicolons. The meaning is clear.
+
+Second reader: 112/A. § (1) g) ends with a full stop although h) follows and the other non-final points end with semicolons. The meaning is unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 132. § (5) b); 132. § (8) b)
+
+`wording-slip`
+
+> az adózónak a 2022/2472/EU bizottsági rendelet I. melléklete szerinti típusa
+> az adózónak a 2022/2473/EU bizottsági rendelet I. melléklete szerinti típusa
+
+First reader: Paragraphs (4) and (7) introduce the short names '(EU) 2022/2472 bizottsági rendelet' and '(EU) 2022/2473 bizottsági rendelet', but (5) b) and (8) b) cite the regulations in a different, non-defined form ('2022/2472/EU'). The regulation meant is clear.
+
+Second reader: 132. § (4) and (7) introduce the short names '(EU) 2022/2472 bizottsági rendelet' and '(EU) 2022/2473 bizottsági rendelet', yet (5) b) and (8) b) cite '2022/2472/EU' and '2022/2473/EU', a citation form that is neither the defined short name nor the correct form for post-2015 EU acts (contrast (9b) b), which uses '(EU) 2026/562'). The regulation meant is unambiguous.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 132. § (9c) a); 132. § (9c) b)
+
+`wording-slip`
+
+> de az félmillió eurónak megfelelő forintösszeget meg nem haladó
+> az félmillió eurónak megfelelő forintösszeget meghaladó
+
+First reader: The definite article before a consonant must be 'a', not 'az' ('a félmillió'), as in the parallel bands of (3) and (6). The meaning is clear.
+
+Second reader: 132. § (9c) a) and b) read 'az félmillió'; the article before a consonant must be 'a', as in the parallel bands of (3) b)-c), (6) a)-b) and (12) a). Nothing else in the Act makes this form correct.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 141. § (8)
+
+`wording-slip`
+
+> valamint a belföldi gépjárművek adóját esetében
+
+First reader: The accusative 'adóját' is wrong before 'esetében'; it should be 'adója esetében' (in the case of the tax on domestic vehicles). The meaning is clear.
+
+Second reader: 141. § (8) reads 'a belföldi gépjárművek adóját esetében'; the postposition 'esetében' requires the possessive 'adója', and the accusative '-t' is ungrammatical. The meaning, that the data report on the domestic vehicle tax can be amended, is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 146. § (1c)
+
+`wording-slip`
+
+> véglegessé válását megelőzőn jogerőre emelkedett
+
+First reader: 'megelőzőn' is a misspelling of the adverb 'megelőzően' (before). The meaning is clear.
+
+Second reader: 146. § (1c) reads 'véglegessé válását megelőzőn'; the adverbial form is 'megelőzően', and 'megelőzőn' is not a standard form. The time relation meant (the confiscation judgment became final before the decision) is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 153. § (3)
+
+`wording-slip`
+
+> az áfa-regisztált adóalanyiság kezdetétől
+
+First reader: 'áfa-regisztált' is a misspelling of 'áfa-regisztrált', the term used everywhere else, including earlier in the same sentence. The meaning is clear.
+
+Second reader: 153. § (3) writes 'áfa-regisztált' after using 'áfa-regisztrált' earlier in the same sentence; the Act's term (e.g. 150. §, 157. § (1)) is 'áfa-regisztrált'. A plain typo with clear meaning.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 182. § (2)
+
+`wording-slip`
+
+> Az (1) bekezdésétől eltérően
+
+First reader: The possessive suffix is superfluous: it should read 'Az (1) bekezdéstől eltérően'. The meaning is clear.
+
+Second reader: 182. § (2) reads 'Az (1) bekezdésétől eltérően' with a possessive suffix but no possessor; within the same section the Act writes 'A (2) bekezdéstől eltérően' (e.g. 157. § (3), 272. § (3)). The reference to 182. § (1) is still unmistakable.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 198. § (3) c)
+
+`wording-slip`
+
+> a kifizető által a természetes személytől levont járulék,
+
+First reader: The lead-in 'Nem engedélyezhető fizetési könnyítés' takes its objects in the sublative case, as points a) and b) do ('jövedelemadóra', 'a beszedett adóra'). Point c) lacks the suffix ('levont járulék' instead of 'levont járulékra'), a broken agreement whose meaning is still clear.
+
+Second reader: 198. § (3) 'Nem engedélyezhető fizetési könnyítés' takes its objects in the sublative ('előlegére', 'jövedelemadóra', 'a beszedett adóra'); point c) 'a kifizető által a természetes személytől levont járulék' lacks '-ra'. The list is still read as barring relief for withheld contributions.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 211. § (3) b)
+
+`wording-slip`
+
+> az elektronikus havi adó- és járulékbevallást a természetes személy hibás nyilatkozata miatt önellenőrzéssel helyesbíti.
+
+First reader: Point b) of a list closes with a full stop although point c) follows; the preceding point ends with a comma. The punctuation is wrong but the list is still read as three alternatives.
+
+Second reader: 211. § (3) b) ends with a full stop although c) follows, while a) ends with a comma. The lead-in 'Nem kell önellenőrzési pótlékot felszámítani, ha' still governs c), so the meaning is unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 205. § (2)
+
+`wording-slip`
+
+> Az (1) bekezdésétől eltérően
+
+First reader: The reference to a paragraph of the same section is written with a possessive suffix ('bekezdésétől', 'of its paragraph') where the normal form is 'bekezdéstől'. The meaning, a departure from 205. § (1), is still clear.
+
+Second reader: 205. § (2) reads 'Az (1) bekezdésétől eltérően', a possessive form with no possessor where the Act's usual in-section reference is 'az (1) bekezdéstől'. The departure from 205. § (1) is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 246. § (1) h)
+
+`wording-slip`
+
+> és nem gondoskodott másik megfelelő székhely vagy székhelyszolgáltató bejelentéséről sem.
+
+First reader: Point h) of the list of grounds for deleting the tax number ends with a full stop although point i) follows; the other points end with commas. The punctuation is wrong but i) is still read as a further ground.
+
+Second reader: 246. § (1) h) ends with a full stop although i) follows; the preceding points end with commas. Point i) is still read as a further ground for deleting the tax number.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 248. § (2)
+
+`wording-slip`
+
+> ha legalább egy tagja vagy alkalmazottja – az (1) bekezdés szerinti bejelentést követően az adótanácsadói
+
+First reader: The sentence opens a parenthetical with a dash before 'az (1) bekezdés szerinti bejelentést követően' but never closes it. The meaning, that at least one member or employee must be entitled after notifying under (1), is still clear.
+
+Second reader: 248. § (2) opens a parenthetical with a dash before 'az (1) bekezdés szerinti bejelentést követően' and never closes it. The requirement (at least one member or employee entitled to act after notification under (1)) is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 237. § (3)
+
+`wording-slip`
+
+> Ha e törvény eltérően nem rendelkezik a kötelezettség nem jogszabályszerű teljesítése esetén a mulasztási bírság több alkalommal
+
+First reader: The conditional clause 'Ha e törvény eltérően nem rendelkezik' is not closed by a comma, so it runs into the main clause and momentarily reads as 'unless the Act provides otherwise on the non-compliant performance'. The intended meaning, that a fine may be imposed repeatedly and at a raised rate unless the Act says otherwise, is still clear.
+
+Second reader: 237. § (3) lacks the comma closing 'Ha e törvény eltérően nem rendelkezik'. Whether 'a kötelezettség nem jogszabályszerű teljesítése esetén' is read into the condition or the main clause, the outcome (repeated and raised fines unless the Act says otherwise) is the same.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 243. § (1)
+
+`wording-slip`
+
+> a kiszabott bírság, illetve a pénzkövetelés biztosítás megfizetéséig
+
+First reader: The phrase 'a pénzkövetelés biztosítás' lacks the possessive suffix ('a pénzkövetelés biztosítása', the security of the monetary claim). The meaning, that the vehicle may be held until the fine or the security is paid, is still clear.
+
+Second reader: 243. § (1) reads 'a pénzkövetelés biztosítás megfizetéséig'; the possessive 'biztosítása' is missing and 'pénzkövetelés biztosítás' is not a compound used by the Act. The vehicle is held until the fine or the security for the monetary claim is paid.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 256. § (1) 18.
+
+`wording-slip`
+
+> az állami adó- és vámhatóság az adózót érintő
+> az általános fogalmi adó bevallási kötelezettség teljesítésében
+
+First reader: Point 18 repeats the subject 'az állami adó- és vámhatóság' that the lead-in of (1) already supplies, and it misspells 'általános forgalmi adó' as 'általános fogalmi adó'. The meaning, the authority's help with the VAT return, is still clear.
+
+Second reader: 256. § (1) 18. repeats the subject 'az állami adó- és vámhatóság' already given by the lead-in of (1) and misspells 'általános forgalmi adó' as 'általános fogalmi adó'. The authority's help with the VAT return is clearly meant.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 256. § (1) 6.
+
+`wording-slip`
+
+> más kötelezettség teljesítéshez, illetve kérelem benyújtásához
+
+First reader: The phrase lacks the possessive suffix: 'kötelezettség teljesítéshez' should be 'kötelezettség teljesítéséhez', parallel to 'kérelem benyújtásához'. The meaning is still clear.
+
+Second reader: 256. § (1) 6. reads 'más kötelezettség teljesítéshez', lacking the possessive 'teljesítéséhez' required by 'kötelezettség' and paralleled by 'kérelem benyújtásához'. The meaning is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 260. § (1)
+
+`wording-slip`
+
+> közzétett, az az adózók nevét, elnevezését
+
+First reader: The definite article is doubled ('az az adózók'). The meaning of the definition of the database is unaffected.
+
+Second reader: 260. § (1) reads 'közzétett, az az adózók nevét', doubling the definite article. The definition of the database is unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 256. § (1) 15.
+
+`wording-slip`
+
+> honlapján az adózó az ügyfélszolgálat és az ügyintézés honlapon meghatározott típusa megjelölésével előzetesen időpontot foglalhat
+
+First reader: Every point of (1) continues the lead-in 'Az állami adó- és vámhatóság' as subject, but point 15 brings its own subject, the taxpayer, so the sentence reads 'the authority on its website the taxpayer may book'. The meaning, that the website lets taxpayers book appointments, is still clear.
+
+Second reader: Every point of 256. § (1) continues the lead-in subject 'Az állami adó- és vámhatóság', but point 15 introduces 'az adózó' as subject of 'foglalhat', so the sentence does not parse with the lead-in. The service meant (online appointment booking for taxpayers) is clear.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 270. § (3)
+
+`wording-slip`
+
+> A 256. § 10. pontja 2019. január 1-jén lép hatályba.
+
+First reader: Section 256 has two paragraphs and the numbered points sit in paragraph (1), so the reference should read '256. § (1) bekezdés 10. pontja'. The point meant, the online filing interface, is still identifiable.
+
+Second reader: 270. § (3) cites '256. § 10. pontja', but 256. § now has paragraphs (1) and (2) and the numbered points sit in (1), so the full reference is '256. § (1) bekezdés 10. pontja'. Only (1) has numbered points, so the point meant is identifiable; the provision is a spent commencement rule.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 274/X. §; 274/Y. § (1)
+
+`term-two-meanings`
+
+> 2026. évi LXXIV. törvénnyel (a továbbiakban: Módtv.15.)
+> 2026. évi LXXX. törvénnyel (a továbbiakban: Módtv.15.)
+
+First reader: Section 274/X introduces 'Módtv.15.' for Act LXXIV of 2026 'hereinafter', and 274/Y introduces the same abbreviation, also 'hereinafter', for Act LXXX of 2026. From 274/Y onward both definitions are in scope, so 'Módtv.15.' stands for two different amending Acts; the local context still shows which one 274/Y means.
+
+Second reader: 274/X. § defines 'Módtv.15.' as Act LXXIV of 2026 'a továbbiakban', and 274/Y. § (1) defines the same abbreviation as Act LXXX of 2026, also 'a továbbiakban'. The local definition in 274/Y. § and its use in (2) of the same section leave no doubt which Act is meant there.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 274/O. § (2)
+
+`wording-slip`
+
+> 52. § (1a) bekezdés hatálybelépése előtt szűnt meg
+
+First reader: 'hatálybelépése' is a misspelling of 'hatálybalépése' (entry into force). The meaning is still clear.
+
+Second reader: 274/O. § (2) writes 'hatálybelépése'; the standard form, used throughout the Act (e.g. 274/V., 274/W., 274/X. §), is 'hatálybalépése', and this is the only occurrence of the variant in the Act. Meaning unaffected.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 274/O. § (4); 274/O. § (5)
+
+`wording-slip`
+
+> Az Art. 1. melléklet 3.2. pontja alapján
+> Az Art. 1. melléklet 3.4. pontja és 3.7. pontja alapján
+
+First reader: These transitional rules sit in the Art. itself but refer to its own Annex 1 as 'Az Art. 1. melléklet', as if citing another Act; elsewhere the Act refers to its own annexes as 'az 1. melléklet' or 'e törvény ... melléklet'. Annex 1 of this Act is still plainly meant.
+
+Second reader: 274/O. § (4) and (5) refer to 'Az Art. 1. melléklet', although these provisions sit in the Art. itself and the Act defines no abbreviation 'Art.' for itself; these are its only two uses of 'Art.'. Annex 1 of this Act is plainly meant.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 274/R. §; 275. § (8)
+
+`wording-slip`
+
+> egyes adótörvények módosításáról szóló LXXXIV. törvényben meghatározott kötelezettségek
+> egyes adótörvények módosításáról szóló LXXXIV. törvény által megállapított
+
+First reader: Both units cite the global minimum tax Act as 'LXXXIV. törvény' without its year, so the citation is incomplete. The title quoted alongside still identifies the Act.
+
+Second reader: 274/R. § and 275. § (8) cite the global minimum tax Act as 'LXXXIV. törvény' without its year, contrary to the Act's own citation practice (e.g. '2025. évi LXXXIII. törvény' in 274/W. §). The full title quoted alongside identifies the Act.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 1. melléklet 5.
+
+`wording-slip`
+
+> (e § alkalmazásában a továbbiakban: további foglalkoztató)
+
+First reader: Point 5 of Annex 1 limits its definition to 'e §' (this section), but an annex point is not a section. The definition is plainly meant for this point or the annex.
+
+Second reader: Annex 1 point 5 limits its short name with '(e § alkalmazásában ...)', but the provision is an annex point, not a section. The definition is plainly meant for this point.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 1. melléklet 3.3.
+
+`wording-slip`
+
+> a bejelentendő adatok körére e bekezdést kell alkalmazni
+
+First reader: Point 3.3 of Annex 1 sends the reader to 'e bekezdés' (this paragraph) for the data to be reported, but the annex has numbered points, not paragraphs; the data are listed in point 3. Point 3 is still plainly meant.
+
+Second reader: Annex 1 point 3.3 sends the reader to 'e bekezdés' for the data to be reported, but the annex is divided into points and the data are listed in point 3. Point 3 is plainly meant.
+
+Read as written, it favours **nobody**: 
+
+### 2017. évi CL. törvény az adózás rendjéről, 3. melléklet 4.
+
+`wording-slip`
+
+> szociális hozzájárulási adót járulékot, egészségügyi szolgáltatási járulékot
+
+First reader: In the list of payments exempt from rounding, the comma between 'szociális hozzájárulási adót' and 'járulékot' is missing, so the two items run together. The list is still read as two separate items.
+
+Second reader: Annex 3 Part I, General provisions, point 4 (RR7460) lists 'szociális hozzájárulási adót járulékot' without the comma separating the two items, unlike every other item of the same list. The list is still read as two separate exempt items.
+
+Read as written, it favours **nobody**: 
