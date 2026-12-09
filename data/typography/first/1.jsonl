@@ -1,0 +1,110 @@
+{"case": 1, "verdict": "noise", "reason": "The ')' in 'ha a b) alatt említett ügynökség' is a point designation followed by 'alatt' instead of 'pont', which the check does not recognise."}
+{"case": 2, "verdict": "slip", "reason": "'(pl. részvételi díj), biztosíték, ... nyújtott tájékoztatás);' closes twice: either the ')' after 'díj' or the one after 'tájékoztatás' is stray. The reach is ambiguous, since it decides whether 'biztosíték' and the 'tájékoztatás' are examples inside the 'pl.' aside or separate conditions."}
+{"case": 3, "verdict": "noise", "reason": "'sorszámát a) a díj megfizetése esetén ..., b) ..., c) ...' is an inline enumeration in the paragraph; 'a)' is an enumerator, not a closer."}
+{"case": 4, "verdict": "noise", "reason": "'telephely: a) az adóalany ...' opens an inline point list; the parentheses '(ingatlana)', '(szélkereket)' and '(bérbe vagy lízingbe adott)' all pair."}
+{"case": 5, "verdict": "noise", "reason": "'baa)' and 'bab)' are inline sub-point designations; every gloss such as '(vezeték nélküli távközlési tevékenységet végző vállalkozó)' pairs."}
+{"case": 6, "verdict": "noise", "reason": "'állapítja meg: a) Közvetlenül ...' starts an inline a)/b)/c) enumeration; the parentheses such as '(közvilágítás, temető- és útfenntartás, lakásgazdálkodás)' pair."}
+{"case": 7, "verdict": "noise", "reason": "Range 'e)—f) pontjaiban' with an em dash; both are point designations."}
+{"case": 8, "verdict": "noise", "reason": "Range 'd)—e) pontjaiban'; point designations."}
+{"case": 9, "verdict": "noise", "reason": "Range 'a)—b) pontjában'; point designations."}
+{"case": 10, "verdict": "noise", "reason": "Range 'b)—f) pontjában'; point designations."}
+{"case": 11, "verdict": "noise", "reason": "Range 'c)—d) pontjában'; the check took the first designation of the range for a closer."}
+{"case": 12, "verdict": "noise", "reason": "Range 'az a)—c) pontban'; the check took 'a)' for a closer."}
+{"case": 13, "verdict": "noise", "reason": "Range 'd)—e) pontjában'; point designations."}
+{"case": 14, "verdict": "slip", "reason": "'alkalmas okmány személyazonosító igazolvány, érvényes útlevél, kártyaformátumú vezetői engedély)' closes the list of documents but the '(' before 'személyazonosító' is missing."}
+{"case": 15, "verdict": "slip", "reason": "Inside '[munkavállaló neve, ..., TAJ száma, állampolgársága), felmondási idő ...]' the ')' after 'állampolgársága' has no opener; it should be a comma or go."}
+{"case": 16, "verdict": "noise", "reason": "'maa)', 'mab)' and 'mac)' are inline sub-point designations."}
+{"case": 17, "verdict": "noise", "reason": "Range 'e)—g) pontjában'; the later 'az e), az f), majd a g) pontban' are designations too."}
+{"case": 18, "verdict": "noise", "reason": "Range 'a d)—g) pontban'; the check took 'd)' for a closer."}
+{"case": 19, "verdict": "noise", "reason": "Range 'a)—m) pontjaiban'; point designations."}
+{"case": 20, "verdict": "noise", "reason": "Range 'a)—n) pontjaiban'; '(1961: V. tv. 184. §, Btk. 244. §)' pairs."}
+{"case": 21, "verdict": "noise", "reason": "Range 'a)—c) pontjában'; point designations."}
+{"case": 22, "verdict": "noise", "reason": "'d), f)—t) pontjaiban' is a list with a range; point designations."}
+{"case": 23, "verdict": "noise", "reason": "Range 'b)—e) pontjában'; point designations."}
+{"case": 24, "verdict": "noise", "reason": "Range 'a)—c) pontjaiban'; point designations."}
+{"case": 25, "verdict": "noise", "reason": "Range 'az a)—c) pontokba'; the check took 'a)' for a closer."}
+{"case": 26, "verdict": "slip", "reason": "'juttatásánál (XVIII. Művelődési és Közoktatási Minisztérium fejezet, 21. cím, 4. alcím, 1. előirányzat-csoport' opens a budget reference and never closes it."}
+{"case": 27, "verdict": "noise", "reason": "Range 'a)—e) pontjaiban'; point designations."}
+{"case": 28, "verdict": "noise", "reason": "Range 'az a)—b) pontban'; the check took 'a)' for a closer."}
+{"case": 29, "verdict": "noise", "reason": "The words begin with the point's own designation, 'a) központi költségvetésről ...', as in cases 47 and 48; no bracket is opened."}
+{"case": 30, "verdict": "slip", "reason": "The flagged ” after '„Bányászat (bányászati tevékenység)' does pair, but the unit has three closers with no „: 'Cél-kitermelőhely”', 'Magas inertgáz tartalmú földgáz”' and 'Szénhidrogén mező”'."}
+{"case": 31, "verdict": "noise", "reason": "Range 'az a)—c) pontban'; the check took 'a)' for a closer."}
+{"case": 32, "verdict": "unclear", "reason": "'fióktelepe útján folytatja.]' closes a square bracket the point's own words never open; the '[' may stand in the stem of 38. § (2), which the words do not show."}
+{"case": 33, "verdict": "noise", "reason": "Range 'az a)—b) pontokba'; the check took 'a)' for a closer."}
+{"case": 34, "verdict": "slip", "reason": "'rekonstrukciója (XIII. Közlekedési, Hírközlési és Vízügyi Minisztérium fejezet, ... 2 kiemelt előirányzat;' never closes the '('."}
+{"case": 35, "verdict": "noise", "reason": "Range 'az a)—c) pontokban'; the check took 'a)' for a closer."}
+{"case": 36, "verdict": "noise", "reason": "Range 'a)—d) pontjaiban'; point designations."}
+{"case": 37, "verdict": "noise", "reason": "Range 'a)—k) pontjaiban'; point designations."}
+{"case": 38, "verdict": "noise", "reason": "Range 'a 165. § a)—e) pontjai'; point designations."}
+{"case": 39, "verdict": "unclear", "reason": "'hivatalos elérhetőségét),' closes a '(' that cd)'s own words never open; as the last sub-point of c) it may close a parenthesis opened in c)'s stem before 'ca)', which the words do not show."}
+{"case": 40, "verdict": "noise", "reason": "'(pl. lábon álló fa)' pairs; the check took 'fa)' for a point designation and left the '(' alone."}
+{"case": 41, "verdict": "noise", "reason": "'(pl. lábon álló fa)' pairs; the check took 'fa)' for a point designation and left the '(' alone."}
+{"case": 42, "verdict": "slip", "reason": "'az adóév napjainak (a tevékenységet megkezdő, illetőleg megszüntető egyéni vállalkozó esetében az adóévben fennálló tevékenység naptári napjainak számával' never closes; the ')' belongs after 'naptári napjainak', before 'számával'."}
+{"case": 43, "verdict": "noise", "reason": "'(ideértve az értékcsökkenési leírást is)' pairs; the check read 'is)' as a point designation."}
+{"case": 44, "verdict": "noise", "reason": "'a)—e), g)—h) pontjában' are ranges of point designations."}
+{"case": 45, "verdict": "noise", "reason": "'c)—d), h) pontjában' is a range and a list of point designations."}
+{"case": 46, "verdict": "noise", "reason": "Range 'a b)—e) pontokban'; the check took 'b)' for a closer."}
+{"case": 47, "verdict": "noise", "reason": "The words begin with the point's own designation, 'a) a kifejezetten atomenergiával ...'; no bracket is opened."}
+{"case": 48, "verdict": "noise", "reason": "The words begin with the point's own designation, 'b) az olyan közzé nem tett ...'; no bracket is opened."}
+{"case": 49, "verdict": "slip", "reason": "'tervezetét, (amennyiben a kidolgozó központi államigazgatási szerv – ... előterjesztés előtt.' opens a parenthesis that never closes, and the 'amennyiben' clause has no verb, so the bracket's reach and the condition itself are ambiguous."}
+{"case": 50, "verdict": "noise", "reason": "Range 'a c)—f) pontokban'; the check took 'c)' for a closer."}
+{"case": 51, "verdict": "noise", "reason": "Range 'az a)—d) pont'; the check took 'a)' for a closer."}
+{"case": 52, "verdict": "noise", "reason": "'5. §-a b)1. pontjában' is the designation 'b)1.' (point b, item 1), not a closer."}
+{"case": 53, "verdict": "noise", "reason": "'[c) a társadalombiztosítási tevékenységgel kapcsolatos egyéb bevételek közül]' is a bracketed stem whose 'c)' is a point designation; the square brackets pair."}
+{"case": 54, "verdict": "noise", "reason": "'[d) a társadalombiztosítási tevékenységgel kapcsolatos egyéb bevételek közül]' is a bracketed stem whose 'd)' is a point designation; the square brackets pair."}
+{"case": 55, "verdict": "unclear", "reason": "'e tevékenysége körében.);' closes a '(' that point f)'s own words never open; it may close a parenthesis from the 23. § stem, though the '.);' ending looks garbled either way."}
+{"case": 56, "verdict": "noise", "reason": "'a) a hitelező által megküldött számlát ...' is an inline enumerator in the paragraph."}
+{"case": 57, "verdict": "noise", "reason": "'(11,4 mm)' pairs; the check read 'mm)' as a point designation."}
+{"case": 58, "verdict": "noise", "reason": "'dzs) pont b) alpontja' uses the point designation 'dzs)'; '[ideértve ... összeget is]' pairs."}
+{"case": 59, "verdict": "noise", "reason": "'dzs) pontjának a) alpontjában' is a point designation."}
+{"case": 60, "verdict": "noise", "reason": "'b), cs), d), dz), dzs), g), gy),h)' is a list of point designations; 'dzs)' is one of them."}
+{"case": 61, "verdict": "noise", "reason": "'a), b), d), dzs), e)' is a list of point designations."}
+{"case": 62, "verdict": "noise", "reason": "'a 7. § (1) bekezdés dzs) és a 8. § (1) bekezdés dzs) pontja' uses the point designation 'dzs)'."}
+{"case": 63, "verdict": "noise", "reason": "'3. fejezete 1/c) pontjában' is the designation '1/c)'."}
+{"case": 64, "verdict": "noise", "reason": "'6. számú melléklet E) és F) fejezetét' uses upper-case chapter letters as designations."}
+{"case": 65, "verdict": "noise", "reason": "The ” after 'kamatfizetési feltételrendszer.' closes the inserted text of the budget act's new 22/A. §; its „ stands before the '22/A. §' designation, which the words leave out, and the amending clauses that follow ('Az 1997. évi Költségvetési Törvény 41. §-a ...') lie outside the quote."}
+{"case": 66, "verdict": "noise", "reason": "'mellékletének 5., 6/b), 6/c), 8–23. pontjaiban' uses the designations '6/b)' and '6/c)'."}
+{"case": 67, "verdict": "noise", "reason": "'Kiegészítő szabályok 1/f) pontjában' is the designation '1/f)'."}
+{"case": 68, "verdict": "slip", "reason": "'– 3–4. alcím (kifizetőhelyeket megillető költségtérítés, postaköltség és egyéb kiadások, – 5. alcím' never closes; the ')' belongs after 'egyéb kiadások'."}
+{"case": 69, "verdict": "noise", "reason": "'finanszírozása a) az ellátást indokoló fődiagnózis,' is an inline enumerator."}
+{"case": 70, "verdict": "slip", "reason": "The section ends 'hatósági tanú közreműködését kéri.”' with no „ in it; the Fgytv's own 47/B. § is not quoted text, so the ” is a leftover from the amending act."}
+{"case": 71, "verdict": "slip", "reason": "'[(az a)–e) pontban foglaltak a továbbiakban együtt: a szolgáltatást igénybe vevő]' opens '[' and '(' but closes only with ']', so the '(' has no partner."}
+{"case": 72, "verdict": "noise", "reason": "'a zsj) pontban' is a point designation."}
+{"case": 73, "verdict": "noise", "reason": "'4. § (2) bekezdés zsk) pontja' is a point designation."}
+{"case": 74, "verdict": "noise", "reason": "'zs) pont zsj) alpontjában' are point designations."}
+{"case": 75, "verdict": "noise", "reason": "'a 4. § (2) bekezdés zsk) pontjában' is a point designation."}
+{"case": 76, "verdict": "noise", "reason": "'a 4. § (2) bekezdésének zsj) pontjában' is a point designation."}
+{"case": 77, "verdict": "noise", "reason": "'a 4. § (2) bekezdésének zsj) pontjában' is a point designation."}
+{"case": 78, "verdict": "slip", "reason": "'aza) bekezdésben meghatározottak' is a paragraph reference that has lost its '(' and probably a number, leaving a stray ')'; which paragraph is meant cannot be read off, so the reference is ambiguous."}
+{"case": 79, "verdict": "noise", "reason": "'(az Észak-atlanti ... Megállapodás (NATO-SOFA Megállapodás) III. Cikk 2/b) pontjában meghatározott okmány)' pairs; the check took '2/b)' for a closer, so the final ')' after 'okmány' looked unpaired."}
+{"case": 80, "verdict": "noise", "reason": "'a 11. számú melléklet II. 3. c) Egyéb célú eszközvásárlások' uses the annex item designation 'c)'."}
+{"case": 81, "verdict": "noise", "reason": "'A 11. számú melléklet II. 3. d) a Richter Gedeon Rt. ...' uses the annex item designation 'd)'."}
+{"case": 82, "verdict": "slip", "reason": "'előirányzatnál (XIII. Honvédelmi Minisztérium fejezet, 8. cím, 2. alcím, 4. előirányzat-csoport,' never closes the '('."}
+{"case": 83, "verdict": "noise", "reason": "'6. számú melléklete C) címének' uses an upper-case title letter as a designation."}
+{"case": 84, "verdict": "noise", "reason": "'kötelezettségek b) az állami vagyon utáni részesedés' and 'c) pontjának' are annex line designations."}
+{"case": 85, "verdict": "noise", "reason": "'d) az ÁPV Rt. működési költségei' is an annex line designation; '[23. § (1) a), d) és f) pontok]' and '(HM, MTV)' pair."}
+{"case": 86, "verdict": "slip", "reason": "Paragraph (3) ends 'a kamarát is írásban tájékoztatni.)' with no '(' to close."}
+{"case": 87, "verdict": "noise", "reason": "'a) (iii)' is a Charter clause reference; 'a)' is a designation."}
+{"case": 88, "verdict": "noise", "reason": "'9. Cikk 1. a) (ii), (iii), (iv)' is a Charter clause reference."}
+{"case": 89, "verdict": "noise", "reason": "The bare 'c)' is a Charter clause letter."}
+{"case": 90, "verdict": "noise", "reason": "'a), c) 11. Cikk 1. a) (ii)' are Charter clause references."}
+{"case": 91, "verdict": "noise", "reason": "'13. Cikk 1. a), c) 2. c) 14. Cikk' are Charter clause references."}
+{"case": 92, "verdict": "noise", "reason": "', b)' is a Charter clause letter."}
+{"case": 93, "verdict": "noise", "reason": "'a) (iv)' is a Charter clause reference."}
+{"case": 94, "verdict": "noise", "reason": "'9. Cikk 1. a) (ii), (iii), (iv)' is a Charter clause reference."}
+{"case": 95, "verdict": "noise", "reason": "The bare 'c)' is a Charter clause letter."}
+{"case": 96, "verdict": "noise", "reason": "'a), c) 11. Cikk 1. a) (iii)' are Charter clause references."}
+{"case": 97, "verdict": "noise", "reason": "'13. Cikk 1. a) 2. c) 14. Cikk' are Charter clause references."}
+{"case": 98, "verdict": "noise", "reason": "', b)' is a Charter clause letter."}
+{"case": 99, "verdict": "noise", "reason": "'(ideértve ... az előlegként adott összegeket is)' pairs; the check read 'is)' as a point designation."}
+{"case": 100, "verdict": "slip", "reason": "'kormányhivatal járási (fővárosi kerületi hivatalát (a továbbiakban: ...)' never closes '(fővárosi kerületi'; it should read 'járási (fővárosi kerületi) hivatalát'."}
+{"case": 101, "verdict": "noise", "reason": "'a 11. számú melléklet I/2/e) pontja' is the designation 'I/2/e)'."}
+{"case": 102, "verdict": "noise", "reason": "'I/1/c), II/1. és II/4. előirányzatok' uses the designation 'I/1/c)'."}
+{"case": 103, "verdict": "noise", "reason": "'I/1/c) és II/1. előirányzataiban' uses the designation 'I/1/c)'."}
+{"case": 104, "verdict": "noise", "reason": "'(ideértve ... gazdálkodó intézményeket is)' pairs; the check read 'is)' as a point designation."}
+{"case": 105, "verdict": "noise", "reason": "'(3) bekezdésének g) 4. pontja' is a point designation; the stem '(az egészségbiztosítási tevékenységgel kapcsolatos egyéb bevételek, ideértve)' pairs."}
+{"case": 106, "verdict": "noise", "reason": "',,B) PEDAGÓGUS ÉS SZAKVIZSGÁZOTT PEDAGÓGUS MUNKAKÖRÖK''' quotes a subtitle whose 'B)' is an upper-case designation."}
+{"case": 107, "verdict": "noise", "reason": "'baa) az a tagállam' and 'bab)' are inline sub-point designations."}
+{"case": 108, "verdict": "noise", "reason": "'140. pont bab) alpont' is a sub-point designation."}
+{"case": 109, "verdict": "noise", "reason": "'140. pont bab) alpont' is a sub-point designation."}
+{"case": 110, "verdict": "slip", "reason": "'(„depositary“)' opens with the Hungarian „ and closes with the German “ instead of ”."}

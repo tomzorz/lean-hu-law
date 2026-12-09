@@ -1,0 +1,110 @@
+{"case": 111, "verdict": "noise", "reason": "\"a) 2001. évi\" is the designation of the point being replaced, quoted inside the bracketed lead-in \"[Az Országgyűlés … a) 2001. évi]\"; the square brackets pair."}
+{"case": 112, "verdict": "noise", "reason": "\"a) 2001. évi\" is a point designation inside the bracketed lead-in \"[Az Országgyűlés az Ny. Alap a) 2001. évi]\"; the square brackets pair."}
+{"case": 113, "verdict": "noise", "reason": "\"a) 2001. évi\" is a point designation inside the bracketed lead-in \"[Az Országgyűlés az E. Alap a) 2001. évi]\"; the square brackets pair."}
+{"case": 114, "verdict": "noise", "reason": "\"a) osztalék-befizetési kötelezettség\" is a point designation of the cited annex (\"2. Ráfordítások egyéb kötelezettségek alapján a)\")."}
+{"case": 115, "verdict": "noise", "reason": "\"a) Foglalkoztató:\" is a point designation inside the bracketed lead-in \"[E törvény alkalmazásában: a) Foglalkoztató:]\"; the square brackets pair."}
+{"case": 116, "verdict": "slip", "reason": "The defined-term bracket reads \"[EU) 2016/794 európai parlamenti és tanácsi rendelet]\": the \"(\" of \"(EU)\" is missing, leaving a stray \")\" after \"EU\"."}
+{"case": 117, "verdict": "noise", "reason": "\"I/2/e)\" is an annex point designation in slash notation (\"13. számú melléklet I/2/e), II/1.\")."}
+{"case": 118, "verdict": "noise", "reason": "\"I/1/a) pont\" is an annex point designation in slash notation."}
+{"case": 119, "verdict": "noise", "reason": "\"I/1/c) pontja\" is an annex point designation; \"(4) bekezdés e) pontjában\" pairs and designates."}
+{"case": 120, "verdict": "noise", "reason": "\"11. bd), 12. a), b), c), 13–16., 17/a), valamint 18. b)\" are annex point designations."}
+{"case": 121, "verdict": "noise", "reason": "\"12. a), b), c), 13–16. és 17/a) pontjában\" are annex point designations."}
+{"case": 122, "verdict": "noise", "reason": "\"a) osztalék-befizetési kötelezettség\" is a point designation of the cited annex (\"2. Ráfordítások egyéb kötelezettségek alapján, a)\")."}
+{"case": 123, "verdict": "slip", "reason": "\"(a továbbiakban: Ptk. megfelelő rendelkezéseit\" opens the abbreviation bracket and never closes it; the \")\" belongs after \"Ptk.\"."}
+{"case": 124, "verdict": "noise", "reason": "\"I/1/a) pontja\" and \"I/1/d) pontja\" are annex point designations."}
+{"case": 125, "verdict": "noise", "reason": "\"I/1/c), II/1., II/2., II/3. pontjai\" are annex point designations."}
+{"case": 126, "verdict": "noise", "reason": "\"I/1/c) pontja\" is an annex point designation; \"(Római Szerződés)\" pairs."}
+{"case": 127, "verdict": "noise", "reason": "\"az I/1/d) és II/4. pontok\" is an annex point designation."}
+{"case": 128, "verdict": "noise", "reason": "The unit's text begins with its enumerator \"a) A XXII. Pénzügyminisztérium fejezet\"; no bracket is open."}
+{"case": 129, "verdict": "noise", "reason": "The unit's text begins with its enumerator \"a) A XXII. Pénzügyminisztérium fejezet, 6. Vám- és Pénzügyőrség cím\"; no bracket is open."}
+{"case": 130, "verdict": "noise", "reason": "\"G) Hatósági adatszolgáltatás\" designates a part of the annex, followed by \"2. b) pontjában\"; nothing is unpaired."}
+{"case": 131, "verdict": "slip", "reason": "\"az európai felügyeleti hatóság (Európai Bankhatóság, az európai felügyeleti hatóság (Európai Biztosítás- …)\" never closes the first bracket; a \")\" is missing after \"Európai Bankhatóság\"."}
+{"case": 132, "verdict": "noise", "reason": "\"aa) alpont 5.) pontjában\" cites the item \"5.)\" in the law's own \"1.) … 2.)\" numbering of 23. § (1) a) aa)."}
+{"case": 133, "verdict": "noise", "reason": "\"1.) az állami elismerés időpontját … 2.) …\" are numbered list items; \"(év, hónap, nap)\" and \"(cégnév, adószám, székhely, telephely)\" pair."}
+{"case": 134, "verdict": "noise", "reason": "\"1.) kérelemre a nemesítő nevét, valamint 2.) a fajta\" are numbered list items."}
+{"case": 135, "verdict": "noise", "reason": "\"(ideértve az E. Alapot is)\" pairs; the check took \"is)\" for a point designation."}
+{"case": 136, "verdict": "noise", "reason": "\"g) pont ge ) és gf) alpontját\" is a point designation; the stray space in \"ge )\" (should be \"ge)\") defeated the designation rule, but no bracket is unpaired."}
+{"case": 137, "verdict": "noise", "reason": "\"(ideértve az E. Alapot is)\" pairs; the check took \"is)\" for a point designation."}
+{"case": 138, "verdict": "noise", "reason": "\"I/1/a) pontja\" is an annex point designation."}
+{"case": 139, "verdict": "noise", "reason": "\"I/1/c), II/1., II/2., II/3. pontjai\" are annex point designations."}
+{"case": 140, "verdict": "noise", "reason": "\"I/1/a) pontja\" is an annex point designation."}
+{"case": 141, "verdict": "noise", "reason": "\"19. a), 20/aa), ba), c), d) és 21/aa), b) pontjaiban\" are annex point designations."}
+{"case": 142, "verdict": "noise", "reason": "\"19. a), 20/aa), ba), c), d) és 21/aa), b) pontjaiban\" are annex point designations; \"(10)–(12)\" pairs."}
+{"case": 143, "verdict": "noise", "reason": "\"melléklete B) I. és B) II. c) pontja\" designates annex parts and points; nothing is unpaired."}
+{"case": 144, "verdict": "noise", "reason": "\"dzs) ponttal\" is a point designation (the letter dzs)."}
+{"case": 145, "verdict": "noise", "reason": "The definition's text begins with the enumerator \"a) magyar filmalkotás:\"; no bracket is open."}
+{"case": 146, "verdict": "slip", "reason": "\"a megrontás [1978. évi IV. törvény 201–202/A. §)\" opens with \"[\" and closes with \")\"."}
+{"case": 147, "verdict": "noise", "reason": "\"14. számú melléklet I/1/a) pontja\" is an annex point designation."}
+{"case": 148, "verdict": "noise", "reason": "\"I/1/c), II/1. és II/2. pontjai\" are annex point designations."}
+{"case": 149, "verdict": "noise", "reason": "\"I/1/a) pontja\" is an annex point designation."}
+{"case": 150, "verdict": "noise", "reason": "Inline enumeration \"amelyik a) nincs fizikai összeköttetésben … vagy b) fizikai összeköttetésben van\"."}
+{"case": 151, "verdict": "noise", "reason": "Inline enumeration \"hozzáférésre jogosult: a) … b) … c) … d)\"."}
+{"case": 152, "verdict": "noise", "reason": "Inline enumeration \"vasúti pályahálózat működtetése a) … b) … g)\"."}
+{"case": 153, "verdict": "noise", "reason": "Inline enumeration \"amelynek esetében: a) … b) … c) … vagy d)\"."}
+{"case": 154, "verdict": "noise", "reason": "Inline enumeration \"a következőkre terjed ki: a) … f)\"."}
+{"case": 155, "verdict": "noise", "reason": "Inline enumeration \"egyikét végző szervezet: a) … b) … c)\"."}
+{"case": 156, "verdict": "noise", "reason": "Inline enumeration \"esetében a) … d)\"; \"(ide értve a vagyonkezelési, vagyonműködtetési tevékenységeket is)\" pairs."}
+{"case": 157, "verdict": "noise", "reason": "\"15. számú melléklet I/1/a) pontja\" is an annex point designation."}
+{"case": 158, "verdict": "noise", "reason": "\"I/1/c) és II/1. pontjai\" are annex point designations."}
+{"case": 159, "verdict": "noise", "reason": "\"I/1/a) pontja\" is an annex point designation."}
+{"case": 160, "verdict": "noise", "reason": "\"daa) 70%-a … dab) 30%-a\" are sub-point designations."}
+{"case": 161, "verdict": "noise", "reason": "\"dba) 50%-ának … dbb) 50%-ának\" are sub-point designations; \"(IV. 20.)\" pairs."}
+{"case": 162, "verdict": "noise", "reason": "\"(top up)\" pairs; the check took \"up)\" for a point designation."}
+{"case": 163, "verdict": "slip", "reason": "\"„szerkezetátalakítás alatt („sz. a.”)\" opens „ and never closes it; ” is missing after \"alatt\", unlike every other pair in the list (\"„kényszertörlés alatt” („kt. a.”)\")."}
+{"case": 164, "verdict": "slip", "reason": "\"le kell vonni a „36. § (1)–(2) és (4)–(4a)…\" has a stray „ that nothing in the section closes, a leftover of the amending text."}
+{"case": 165, "verdict": "noise", "reason": "\"4. számú mellékletének B) III/7. pontja\" designates an annex part."}
+{"case": 166, "verdict": "noise", "reason": "\"4. számú mellékletének B) III/8. pontjában\" designates an annex part."}
+{"case": 167, "verdict": "noise", "reason": "\"az „a), c) és e) pontjában” … az „a), valamint c)–e) pontjában”\" quotes point designations; the \"a)\" right after „ is a designation and both quotes pair."}
+{"case": 168, "verdict": "noise", "reason": "\"(ideértve a közigazgatási pert is)\" pairs; the check took \"is)\" for a point designation."}
+{"case": 169, "verdict": "noise", "reason": "\"24/A. a) utalvány:\" is an enumerator of the next definition."}
+{"case": 170, "verdict": "noise", "reason": "\"4. számú mellékletének B) III/7. pontja\" designates an annex part."}
+{"case": 171, "verdict": "slip", "reason": "\"a visszaélés robbanóanyaggal vagy robbantószerrel 1978. évi IV. törvény 263. §)\" lacks the \"(\" before \"1978\", unlike every neighbouring citation."}
+{"case": 172, "verdict": "noise", "reason": "\"a zsk) alpontban\" is a sub-point designation."}
+{"case": 173, "verdict": "noise", "reason": "\"zs) pont zsc) alpontja\" is a sub-point designation."}
+{"case": 174, "verdict": "noise", "reason": "\"zs) pont zsd) alpontja\" is a sub-point designation."}
+{"case": 175, "verdict": "noise", "reason": "\"zs) pont zsa) alpontján\" and \"zsd) alpontján\" are sub-point designations."}
+{"case": 176, "verdict": "noise", "reason": "\"zsc) alpontja vagy zsd) alpontja\" are sub-point designations."}
+{"case": 177, "verdict": "noise", "reason": "\"daa) 60%-a … dab) 40%-a\" are sub-point designations."}
+{"case": 178, "verdict": "noise", "reason": "\"dba) 50%-a … dbb) 50%-a\" are sub-point designations; \"(a továbbiakban: OGY határozat)\" pairs."}
+{"case": 179, "verdict": "slip", "reason": "\"nyilvánításáról szóló, (2014. június 25-i 702/2014/EU bizottsági rendelet;\" opens a \"(\" that never closes; the bracket should not be there."}
+{"case": 180, "verdict": "noise", "reason": "\"[Az (1) bekezdésb) pontjában …]\": \"b)\" is a point designation glued to \"bekezdés\" (missing space); the square brackets pair."}
+{"case": 181, "verdict": "noise", "reason": "\"4. számú mellékletének B) III/7. pontja\" designates an annex part."}
+{"case": 182, "verdict": "noise", "reason": "\"4. számú mellékletének B) III/8. pontjában\" designates an annex part."}
+{"case": 183, "verdict": "noise", "reason": "\"(3) bekezdés a-c) pontjában\" is a range of points, written with a hyphen and one bracket instead of \"a)–c)\", but no bracket is unpaired."}
+{"case": 184, "verdict": "noise", "reason": "\"4. számú mellékletének B) III/7. pontja\" designates an annex part."}
+{"case": 185, "verdict": "noise", "reason": "\"4. számú mellékletének B) III/8. pontjában\" designates an annex part."}
+{"case": 186, "verdict": "noise", "reason": "The point's text begins with the enumerator \"a) nemzetgazdasági ág:\"; no bracket is open."}
+{"case": 187, "verdict": "noise", "reason": "\"(ide nem értve … akik tisztséget nem töltenek be)\" pairs; the check took \"be)\" for a point designation."}
+{"case": 188, "verdict": "slip", "reason": "87. § ends \"elnökének megválasztásáig.”\" with a closing ” and no opening „ anywhere in the section, a leftover of the amending act."}
+{"case": 189, "verdict": "slip", "reason": "\"a Nemzeti Fejlesztési Központ (az e § alkalmazásában a továbbiakban együtt: ellenőrző szerv az (1) bekezdés\" never closes; a \")\" is missing after \"ellenőrző szerv\", so the defined term's end has to be inferred."}
+{"case": 190, "verdict": "slip", "reason": "A stray \")\" after \"a) pontja\" in \"az (1) bekezdés a) pontja) szerinti célból\"."}
+{"case": 191, "verdict": "slip", "reason": "A stray ” mid-section in \"nem számolható el.” Az (1) bekezdés c) pontja\" with no opening „, a leftover of an amendment."}
+{"case": 192, "verdict": "slip", "reason": "\"273/2004/EK rendeletet (e bekezdés alkalmazásában a továbbiakban: 273/2004/EK rendelet, illetve\" never closes; a \")\" is missing after the first \"273/2004/EK rendelet\" (the second definition closes properly)."}
+{"case": 193, "verdict": "slip", "reason": "\"[kivéve az állam elleni bűncselekmény feljelentésének elmulasztása (263. § (1) bekezdés]\" opens \"(263. § (1) bekezdés\" and closes it with \"]\"; a \")\" is missing before \"]\"."}
+{"case": 194, "verdict": "noise", "reason": "\"védelemre;d) a polgári személy\" is point d)'s designation run into point c)'s text (missing break); the bracket is a designation, not an unpaired mark."}
+{"case": 195, "verdict": "noise", "reason": "\"vásárolhat (szerezhet be);\" pairs; the check took \"be)\" for a point designation."}
+{"case": 196, "verdict": "slip", "reason": "\"megállapítja„ hogy\" has a „ typed where a comma belongs; nothing closes it."}
+{"case": 197, "verdict": "slip", "reason": "\"rendelhető ki (a továbbiakban: MNB által kirendelt nonprofit gazdasági társaság. A felügyeleti\" never closes; a \")\" is missing before the full stop."}
+{"case": 198, "verdict": "slip", "reason": "\"rendelet (a továbbiakban: (EU) 2022/2554 európai parlamenti és tanácsi rendelet.\" closes the inner \"(EU)\" but never the outer \"(a továbbiakban:\"."}
+{"case": 199, "verdict": "slip", "reason": "\"[Kártérítési felelősség ingyenes szerződéseknél] ]\" carries a second \"]\" with no partner after the bracketed title."}
+{"case": 200, "verdict": "noise", "reason": "\"(ideértve a kölcsönzött munkavállalót is, … oktatását, képzését is)\" pairs; the check took \"is)\" for a point designation."}
+{"case": 201, "verdict": "noise", "reason": "\"1.) 100. §-a … 2.) 100/A. §-a … 11.) 306. §\" are numbered list items."}
+{"case": 202, "verdict": "noise", "reason": "\"1.) 155. § … 2.) 156. § … 4.) 161. §\" are numbered list items."}
+{"case": 203, "verdict": "noise", "reason": "\"(ideértve a kompot is)\" pairs; the check took \"is)\" for a point designation."}
+{"case": 204, "verdict": "slip", "reason": "\"[a továbbiakban: (EU) 2026/562 bizottsági rendelet)]\" has a stray \")\" before \"]\"; \"(EU)\" is already closed."}
+{"case": 205, "verdict": "noise", "reason": "\"2022. évi XXIV. törvényhez]\" is the tail of the section's bracketed title; the check's words start inside the title, so its \"[\" falls outside them (the same cut appears in 139/D. § of 2017. évi CLI.)."}
+{"case": 206, "verdict": "noise", "reason": "\"2022. évi XXIV. törvényhez] A Magyarország 2023. évi…\" begins with the tail of the section's bracketed title; its \"[\" lies before the words the check read (same cut as 274/N. § of 2017. évi CL.)."}
+{"case": 207, "verdict": "unclear", "reason": "The oath \"Én, … Isten engem úgy segéljen!”\" closes with ” but has no „, yet the words also lack the whole pénzügyőri oath after \"A pénzügyőri eskü szövege a következő:\", so the extract lost material and the missing „ may be part of that loss."}
+{"case": 208, "verdict": "slip", "reason": "\"“felülvizsgálat alatt”\" opens with an English-style “ instead of „, so the closing ” is matched by the wrong kind."}
+{"case": 209, "verdict": "slip", "reason": "37. § ends \"2022. január 20-áig teljesíti.”\" with a closing ” and no opening „ in the section, a leftover of the amending act."}
+{"case": 210, "verdict": "slip", "reason": "44. § (3) begins with a stray \")\" before \"Az időleges honvédelmi munkakötelezettség nem terjed ki\"."}
+{"case": 211, "verdict": "slip", "reason": "\"(a továbbiakban: építtető))\" doubles the closing bracket."}
+{"case": 212, "verdict": "noise", "reason": "\"a b) a pontban meg nem nevezett\": \"b)\" is a point designation; the wording around it looks garbled, but no bracket is unpaired."}
+{"case": 213, "verdict": "noise", "reason": "\"a)–c,), e), f), h) és i) pontjában\" is a run of point designations with a stray comma in \"c,)\" (should be \"c)\"); no bracket is unpaired."}
+{"case": 214, "verdict": "noise", "reason": "\"bekezdésb) és c) pontjában\": \"b)\" is a point designation glued to \"bekezdés\" (missing space)."}
+{"case": 215, "verdict": "noise", "reason": "The point's text begins with its own designation \"a) a 2021. december 31-ét követő\"; no bracket is open."}
+{"case": 216, "verdict": "noise", "reason": "Inline points \"a) vezeti … b) működteti … c) a 19/B. § szerint\" inside the quoted new 3/A. §; the „…” pair and every round bracket pairs."}
+{"case": 217, "verdict": "noise", "reason": "Inline points \"a) a nyilvántartást vezető szerv útján vagy b) elektronikus azonosítást követően\" inside the quoted text."}
+{"case": 218, "verdict": "noise", "reason": "Inline points \"ha a) a teljesítésigazolás kiadása nem történt meg, b) … c) … d)\" inside the quoted text."}
+{"case": 219, "verdict": "noise", "reason": "Inline points \"kéri, a) az eljárást kezdeményező fél … b) a szerződéses biztosítékot nyújtó fél\" inside the quoted text."}
+{"case": 220, "verdict": "noise", "reason": "Inline points \"betekinthet a) a Teljesítésigazolási Szakértői Szerv vezetője … b) … c)\" inside the quoted text."}

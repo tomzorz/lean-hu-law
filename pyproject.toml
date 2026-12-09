@@ -1,0 +1,6 @@
+[project]
+name = "lean-hu-law-tools"
+version = "0.1.0"
+description = "Generators that turn Hungarian law from the Nemzeti Jogszabálytár into Lean"
+requires-python = ">=3.11"
+dependencies = []

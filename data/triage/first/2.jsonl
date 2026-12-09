@@ -1,0 +1,47 @@
+{"case": 48, "verdict": "leftover", "means": "", "reason": "Kttv. 228. § still sets the grading rule with an exception for 233. §, which has since been repealed; the exception clause was never updated."}
+{"case": 49, "verdict": "leftover", "means": "", "reason": "The cardinality clause still in force rests on Alaptörvény 38. cikk (6), which a later amendment repealed; the clause was not updated."}
+{"case": 50, "verdict": "leftover", "means": "", "reason": "Áht. 11/A. § (1) no longer has points a) and b) after restructuring, but the Nftv. interpretive rule still in force cites them."}
+{"case": 51, "verdict": "leftover", "means": "", "reason": "Cardinality clause in the Nftv. still cites Alaptörvény 38. cikk (6), which has been repealed."}
+{"case": 52, "verdict": "leftover", "means": "", "reason": "Alaptörvény 47. cikk was rewritten into a single unnumbered paragraph, but this operative definition still cites its paragraphs (1)–(3)."}
+{"case": 53, "verdict": "leftover", "means": "", "reason": "Same as the preceding case: Alaptörvény 47. cikk no longer has paragraphs (1)–(3), yet the provision in force still cites them."}
+{"case": 54, "verdict": "unclear", "means": "", "reason": "2. § of the NKE founding act is entirely absent and the surrounding text is sparse; it cannot be told whether the citing 14. § is still in force or the act is a hollowed-out remnant."}
+{"case": 55, "verdict": "mislink", "means": "the preamble of whichever law is being interpreted (generic, no fixed target)", "reason": "Article 28 speaks of the preamble of the law under interpretation in general; the publisher linked it to a preamble anchor of the Fundamental Law that does not exist."}
+{"case": 56, "verdict": "mislink", "means": "Article 18(2) of the Protocol promulgated by this Act", "reason": "The entry-into-force rule ties 2–4. § to the date set in Article 18(2) of the Protocol; the link instead points at a non-existent 2. § (2) of the promulgating act."}
+{"case": 57, "verdict": "mislink", "means": "Kttv. 9. § (3)", "reason": "The list enumerates provisions of the Kttv.; the link for '(3) bekezdés' after 9. § was resolved against the ÁSZ Act's own 9. § instead of the Kttv."}
+{"case": 58, "verdict": "mislink", "means": "Szja tv. 7. számú melléklet 6. pont (ME7@MP6.)", "reason": "Point 6 of Annex 7 exists, but the link identifier lacks the trailing dot used in the annex's point identifiers."}
+{"case": 59, "verdict": "mislink", "means": "Pft. 2. § 22. pont (SZ2@BE0@PO22)", "reason": "Point 22 (pénzforgalmi szolgáltató) exists under the unnumbered lead-in; the link path omits the BE0 level."}
+{"case": 60, "verdict": "mislink", "means": "Pft. 2. § 28. pont (SZ2@BE0@PO28)", "reason": "The Pft. definitions sit under the unnumbered lead-in (BE0); the link path omits that level, the same defect as the neighbouring Pft. citations."}
+{"case": 61, "verdict": "mislink", "means": "Tpt. 5. § (1) 130. pont (SZ5@BE1@PO130)", "reason": "Tpt. 5. § definitions are points of paragraph (1); the link omits the paragraph level."}
+{"case": 62, "verdict": "mislink", "means": "Pft. 2. § 2. pont (SZ2@BE0@PO2)", "reason": "Point 2 (beszedés) exists under the unnumbered lead-in; the link path omits the BE0 level."}
+{"case": 63, "verdict": "mislink", "means": "Pft. 2. § 8. pont (SZ2@BE0@PO8)", "reason": "Point 8 (fizetési számla) exists; the link path omits the BE0 level."}
+{"case": 64, "verdict": "mislink", "means": "Pft. 2. § 9. pont (SZ2@BE0@PO9)", "reason": "Point 9 (fizető fél) exists; the link path omits the BE0 level."}
+{"case": 65, "verdict": "mislink", "means": "Pft. 2. § 12. pont (SZ2@BE0@PO12)", "reason": "Point 12 (kedvezményezett) exists; the link path omits the BE0 level."}
+{"case": 66, "verdict": "mislink", "means": "Bszt. 6. § a)–c) (SZ6@BE0@POA–POC)", "reason": "Bszt. 6. § points a)–c) exist under the unnumbered lead-in; the link path omits the BE0 level."}
+{"case": 67, "verdict": "spent", "means": "", "reason": "The citing rule fixes that chamber membership arose on 1 January 2014 under the amending act's 15–16. §; it is a dated one-off, and the amending sections lapsed as amending acts do."}
+{"case": 68, "verdict": "historical", "means": "", "reason": "The compensation rule deliberately refers to 65. § of a 2015 amending act as it operated after 20 May 2016; amending provisions lapse once executed, so the gap is expected."}
+{"case": 69, "verdict": "leftover", "means": "", "reason": "The EU criminal cooperation act, still in force, stresses Nbjt. 14. § (1a), which has been repealed; the citation was not updated."}
+{"case": 70, "verdict": "mislink", "means": "Vgtv. 1. melléklet 1. pont (ME1@MP1.)", "reason": "Point 1 of Annex 1 exists (it defines the floodplain, ártér, inside the árvízmentesítés definition), but the link identifier lacks the trailing dot used for annex points."}
+{"case": 71, "verdict": "leftover", "means": "", "reason": "Ht. 32/A. § (7) still regulates the data supply 'defined in (4)', but (4) has been repealed."}
+{"case": 72, "verdict": "leftover", "means": "", "reason": "Ht. 91. § (2a) still requires certification of compliance with (2b), which has been repealed without updating the list."}
+{"case": 73, "verdict": "spent", "means": "", "reason": "The provision governs the 2013 state takeover of municipal schools and the agreements made then; that one-off transfer is complete, so the repealed Nkt. 74. § (6a) no longer matters."}
+{"case": 74, "verdict": "spent", "means": "", "reason": "Settlement of project investments in the 2013 takeover agreements is a completed one-off; nothing turns on the repealed Nkt. 74. § (6a) now."}
+{"case": 75, "verdict": "spent", "means": "", "reason": "The definition serves the one-off 2013 takeover act; Nkt. 4. § 1. pont has since been repealed, but the takeover it delimited is complete."}
+{"case": 76, "verdict": "spent", "means": "", "reason": "Same definition in the one-off 2013 takeover act; the repealed Nkt. 4. § 1. pont c)–q) no longer has work to do there."}
+{"case": 77, "verdict": "spent", "means": "", "reason": "The disapplication of the old 1993 Public Education Act 88. § (6) concerned reorganisations during the 2012–2013 takeover; the old act is repealed and the operation is over."}
+{"case": 78, "verdict": "spent", "means": "", "reason": "Same one-off 2013 reorganisation rule disapplying the repealed 1993 Act 88. § (6); nothing turns on it today."}
+{"case": 79, "verdict": "spent", "means": "", "reason": "Same one-off 2013 takeover rule disapplying the repealed 1993 Act 88. § (6)."}
+{"case": 80, "verdict": "mislink", "means": "Mttv. (2010. évi CLXXXV. törvény) 136. § (15)", "reason": "The sentence cites the Mttv.'s 134. § (2) and 136. § (15); the link for 136. § (15) was resolved against the 2013 NMHH budget act itself."}
+{"case": 81, "verdict": "leftover", "means": "", "reason": "The Ogytv. cardinality clause still in force rests on Alaptörvény 38. cikk (6), which was repealed."}
+{"case": 82, "verdict": "leftover", "means": "", "reason": "The scope rule of the passenger transport act still in force cites Vkt. 2/A. §, which no longer exists in the Vkt."}
+{"case": 83, "verdict": "leftover", "means": "", "reason": "37/A. § still extends fare discounts to staff of the body under 5. § (6) a)–d), but 5. § (6) has been repealed."}
+{"case": 84, "verdict": "spent", "means": "", "reason": "The transitional duty ran only until 30 August 2026; that date has passed, so the reference to the repealed 5. § (6) no longer matters."}
+{"case": 85, "verdict": "historical", "means": "", "reason": "The transitional rule deals with agreements concluded under the old 1992 Labour Code 117/C. §, deliberately citing the repealed law."}
+{"case": 86, "verdict": "leftover", "means": "", "reason": "Fgytv. 2. § definitions were renumbered from letters to numbers, but the market surveillance act still cites point q)."}
+{"case": 87, "verdict": "leftover", "means": "", "reason": "Fgytv. 2. § now uses numbered points; the citation of point g) was not updated."}
+{"case": 88, "verdict": "leftover", "means": "", "reason": "Fgytv. 2. § now uses numbered points; the citation of point a) (fogyasztó) was not updated."}
+{"case": 89, "verdict": "leftover", "means": "", "reason": "Kötv. 7. § was renumbered: point 10 now defines 'gyűjtemény', not 'kulturális javak', so the definition in force cites a stale number."}
+{"case": 90, "verdict": "mislink", "means": "the preamble of 2013. évi CXXII. törvény", "reason": "The Land Transactions Act has a preamble stating the land policy principles; the publisher's preamble anchor does not resolve to it."}
+{"case": 91, "verdict": "leftover", "means": "", "reason": "Mt. 204. § now has only (1) and (2); the MNB Act's disapplication of 204. § (3) was not updated."}
+{"case": 92, "verdict": "spent", "means": "", "reason": "The transfer of PSZÁF assets to the MNB on 30 September 2013 was a one-off that has taken effect; the repealed exception in (2) no longer matters."}
+{"case": 93, "verdict": "leftover", "means": "", "reason": "The EU-implementation clause still lists 87. § of the MNB Act, which has been repealed."}
+{"case": 94, "verdict": "leftover", "means": "", "reason": "57/A. § still disapplies Kkvtv. 12/A. §, which has been repealed; the provision was left in place."}
