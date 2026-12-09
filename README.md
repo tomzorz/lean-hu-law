@@ -188,4 +188,8 @@ The fetches run in parallel, one per list; three workers at njt_fetch's half-sec
 - **The law-repealed faults.** 263 unscreened faults cite a provision of a repealed law and have no triage verdict.
 - **The Magyar Közlöny.** Nothing has been checked against the official gazette, so no finding here tells a slip of the legislature from one of the publisher.
 
+## Licence
+
+CC0 1.0 (`LICENSE`), like lean-us-law and GitJog. The fonts in `film/fonts/` keep their own SIL OFL licences.
+
 IANAL, nyilvánvalóan :) - tom
