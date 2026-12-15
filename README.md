@@ -1,5 +1,7 @@
 # lean-hu-law
 
+> This is/was a fun experiment, inspired by some twitter posts and a few people on /r/hungary. If anyone wants to take it over or try the formalizing part of this more seriously (and with lawyers involved) please do so - I'm personally done with this.
+
 Hungarian law written as Lean 4 data, so that Lean's kernel checks what the text says about its own structure: that every cross-reference names a provision that exists and is in force, and, where one does not, that it does not. Modelled on [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) (CC0), without its Gödel part.
 
 On top of the proved layer sit read layers, done by language models and checked by programs where a program can check them: a reading of twelve core Acts for faults of logic and wording (with, for the tax and petty-offence Acts, who gains if the text is applied as written), a triage of the reference faults nothing explains, a look at names of bodies that no longer exist, and a sort of brackets and quotation marks that do not pair.
